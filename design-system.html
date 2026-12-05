@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Editorial design system | Jared Goldberg</title>
+  <link rel="icon" href="assets/favicon-32.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/editorial-system.css">
+  <style>
+    /* Documentation only; all showcased components use the shared system. */
+    .guide-intro { padding-block: var(--jg-space-16); }
+    .guide-section { padding-block-end: var(--jg-section-space); }
+    .guide-section .prose { margin-block-end: var(--jg-space-8); }
+    .guide-cell { grid-column: span 1; background: var(--jg-media); min-block-size: 5rem; display: grid; place-items: center; font-size: var(--jg-type-label); }
+    .guide-grid { margin-block: var(--jg-space-6); }
+    .guide-example { padding-block: var(--jg-space-6); border-block: 1px solid var(--jg-line); }
+    .guide-example > div { background: var(--jg-surface); }
+    .guide-swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--jg-grid-gap); }
+    .guide-swatch { display: block; block-size: 5rem; margin-block-end: var(--jg-space-3); border: 1px solid var(--jg-line); }
+    .guide-swatch--ink { background: var(--jg-ink); }
+    .guide-swatch--muted { background: var(--jg-muted); }
+    .guide-swatch--accent { background: var(--jg-accent); }
+    .guide-swatch--paper { background: var(--jg-paper); }
+    .guide-table { width: 100%; border-collapse: collapse; }
+    .guide-table caption { text-align: start; margin-block: var(--jg-space-6) var(--jg-space-3); font-weight: var(--jg-weight-link); }
+    .guide-table th, .guide-table td { border-block-end: 1px solid var(--jg-line); padding-block: var(--jg-space-4); padding-inline-end: var(--jg-space-6); text-align: start; vertical-align: top; }
+    .guide-table td:last-child { padding-inline-end: 0; }
+    .guide-table th:first-child { width: 36%; }
+    .guide-code { white-space: pre-wrap; overflow-wrap: anywhere; padding: var(--jg-space-6); background: var(--jg-surface); font-size: var(--jg-type-label); }
+    .guide-type-list > * + * { margin-block-start: var(--jg-space-6); }
+    .guide-type-display { font-size: var(--jg-type-display); font-weight: var(--jg-weight-heading); line-height: var(--jg-leading-heading); letter-spacing: var(--jg-tracking-heading); }
+    @media (max-width: 48rem) {
+      .guide-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--jg-space-2); }
+      .guide-grid .guide-cell { grid-column: auto; }
+      .guide-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body class="editorial" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="landing-prototype.html">jaredgoldberg<span>.ca</span></a>
+    <nav class="site-nav" aria-label="Design reference"><a href="#layout">Layout</a><a href="#type">Type</a><a href="#components">Components</a><a href="landing-prototype.html">Preview</a></nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="guide-intro stack">
+      <p class="eyebrow">Editorial system · Version 1</p>
+      <h1>One grid. Shared edges.</h1>
+      <p>White space, Raleway, dark ink, and a restrained red accent. The grid owns the width; every image, heading, paragraph, and action inherits its place within it.</p>
+      <a class="text-link" href="assets/css/editorial-system.css">Open the system stylesheet</a>
+    </section>
+    <section class="guide-section" id="layout" aria-labelledby="layout-title">
+      <div class="section-heading"><h2 id="layout-title">Layout &amp; alignment</h2><p>Frame → column → component → content</p></div>
+      <div class="prose">
+        <p>Use <code>.wrap</code> once for each full-width section. Its maximum width is 80rem (1280px at the default font size), with a shared fluid inset of 20–56px. Nested blocks inherit their column width; they do not get another container.</p>
+        <p>The desktop grid has 12 equal tracks. A single gutter is used everywhere: 32px above 1024px, 24px at smaller widths. At 768px and below, content becomes one column. Text remains left aligned with a natural rag; “edge to edge” means matching block boundaries, not stretching word spacing.</p>
+      </div>
+      <div class="layout-grid guide-grid" aria-label="Twelve equal desktop grid tracks; shown in rows of four on mobile">
+        <span class="guide-cell">1</span><span class="guide-cell">2</span><span class="guide-cell">3</span><span class="guide-cell">4</span><span class="guide-cell">5</span><span class="guide-cell">6</span><span class="guide-cell">7</span><span class="guide-cell">8</span><span class="guide-cell">9</span><span class="guide-cell">10</span><span class="guide-cell">11</span><span class="guide-cell">12</span>
+      </div>
+      <div class="layout-split guide-example"><div class="stack"><p class="eyebrow">5 tracks</p><h3>Portrait or section title</h3></div><div class="stack"><p class="eyebrow">7 tracks</p><h3>Introduction or supporting copy</h3><p>Every text block fills this entire column. The heading and body share both edges. Hero and About use the same division.</p></div></div>
+      <table class="guide-table">
+        <caption>Layout contracts</caption>
+        <thead><tr><th scope="col">Pattern</th><th scope="col">Rule</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Projects</th><td>6 + 6 tracks. Image, category, title, body, and link share five intrinsic rows across each pair. Keep multiple paragraphs inside one <code>.project-body.prose</code>.</td></tr>
+          <tr><th scope="row">Essays</th><td>4 + 4 + 4 tracks. Illustrated essays use <code>.essay.essay--illustrated</code>: image, category, title, summary, and action share five rows. Text-only essays use <code>.essay</code> with four rows. Use the same variant throughout a grid. Long titles increase the shared title row.</td></tr>
+          <tr><th scope="row">Contact</th><td>8 + 4 tracks. Title and copy fill the same eight tracks; the action aligns to the outer right edge.</td></tr>
+          <tr><th scope="row">Section introduction</th><td>Use <code>.section-heading-copy</code> to group a title and its subtitle in the left column. The supporting statement occupies the right column and stacks below on mobile.</td></tr>
+          <tr><th scope="row">Professional work</th><td>The About section uses the shared 5 + 7 split. Separate paragraphs with <code>.prose</code>; use <code>nav.work-links</code> for a two-column index with ruled, generously spaced links. Follow the index with a primary action.</td></tr>
+          <tr><th scope="row">Narrow screens</th><td>All content becomes one full-width column. Intrinsic row sharing resets so cards have no empty space borrowed from a neighbour.</td></tr>
+          <tr><th scope="row">Text width</th><td>No child-level <code>max-width</code>, manual line breaks, or fixed text heights. To narrow a passage, assign a narrower parent column.</td></tr>
+          <tr><th scope="row">Media</th><td>Project and essay frames use 16:10, with identical column edges for image and text. Portraits use 4:5 on desktop and 5:4 on mobile. Software screenshots use <code>object-fit: contain</code> inside the same frame.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="guide-section" id="type" aria-labelledby="type-title">
+      <div class="section-heading"><h2 id="type-title">Typography &amp; rhythm</h2><p>One local variable font</p></div>
+      <div class="guide-type-list">
+        <p class="guide-type-display">Display · 38–60px / 500</p>
+        <h2>Section · 32–44px / 500</h2>
+        <h3>Project · 28–34px / 500</h3>
+        <p class="eyebrow">Category · 14px / 650 · 0.1em tracking</p>
+        <p>Body · 18px / 400 · 1.65 line height. Introductory copy uses 20px on desktop and 18px on mobile. Font sizes use rem units and respect the reader’s settings.</p>
+      </div>
+      <table class="guide-table">
+        <caption>Spacing scale, at a 16px root</caption>
+        <thead><tr><th scope="col">Tokens</th><th scope="col">Use</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">4 · 8 · 12px</th><td>Small adjustments, label and media separation, focus offsets.</td></tr>
+          <tr><th scope="row">16 · 24 · 32px</th><td>Paragraph rhythm, stacks, component gaps, and shared grid gutters.</td></tr>
+          <tr><th scope="row">48 · 64 · 80px</th><td>Card groups and section spacing. Standard section spacing is 80px on desktop and 48px on mobile.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="guide-section" aria-labelledby="palette-title">
+      <div class="section-heading"><h2 id="palette-title">Palette</h2><p>Colour has a role</p></div>
+      <div class="guide-swatches">
+        <div><span class="guide-swatch guide-swatch--ink"></span><strong>Ink</strong><p>#191919 · primary text</p></div>
+        <div><span class="guide-swatch guide-swatch--muted"></span><strong>Muted</strong><p>#626262 · body copy</p></div>
+        <div><span class="guide-swatch guide-swatch--accent"></span><strong>Accent</strong><p>#B52D20 · emphasis &amp; focus</p></div>
+        <div><span class="guide-swatch guide-swatch--paper"></span><strong>Paper</strong><p>#FFFFFF · background</p></div>
+      </div>
+    </section>
+    <section class="guide-section" id="components" aria-labelledby="components-title">
+      <div class="section-heading"><h2 id="components-title">Components &amp; states</h2><p>Content sets the height</p></div>
+      <div class="prose"><p>Use <code>.stack</code> for a 24px vertical flow and <code>.prose</code> for 16px paragraph spacing. Actions use at least 44px of height; primary buttons use at least 48px. Keyboard focus gets a visible red outline. Reduced motion disables image zoom.</p></div>
+      <div class="hero-links guide-example"><a class="button" href="landing-prototype.html">View the landing page</a><a class="text-link" href="#layout">Read the grid rules</a></div>
+      <pre class="guide-code"><code>&lt;link rel="stylesheet" href="assets/css/editorial-system.css"&gt;
+&lt;body class="editorial"&gt;
+  &lt;section class="wrap layout-split"&gt;
+    &lt;div class="stack"&gt;…5-track content…&lt;/div&gt;
+    &lt;div class="stack"&gt;…7-track content…&lt;/div&gt;
+  &lt;/section&gt;
+&lt;/body&gt;</code></pre>
+      <div class="prose"><p>The stylesheet is opt-in through <code>body.editorial</code>. Keep it separate from the legacy site styles. Reuse the landing page’s project and essay markup when adding entries; do not add padding to text alone or use fixed heights to compensate for wrapping.</p><p>Modern browsers share rows with CSS subgrid. Browsers without subgrid retain the column layout and readable content, but do not share text row heights. No JavaScript is required for the design.</p></div>
+    </section>
+    <section class="guide-section" aria-labelledby="checks-title">
+      <div class="section-heading"><h2 id="checks-title">Verification</h2><p>Measure the edges</p></div>
+      <div class="prose"><p><a href="scripts/audit-landing-layout.js">audit-landing-layout.js</a> checks the rendered landing page for shared edges, aligned card rows, loaded assets, valid anchors, and overflow. Paste the function into the browser console, then run <code>await auditLandingLayout()</code>. It returns a list of failures; an empty list passes.</p><p>Run at 320, 390, 768, 1024, 1440, and 1920px. Also check enlarged text, keyboard focus, and reduced motion. The check allows one pixel for fractional grid rounding; it never changes page styles.</p></div>
+    </section>
+  </main>
+  <footer class="wrap"><p>Jared Goldberg · Editorial system v1</p><div><a href="landing-prototype.html">Landing page</a><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
