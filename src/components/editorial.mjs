@@ -1,0 +1,30 @@
+import {readFileSync} from 'node:fs';
+import {navigation, writing, contactCopy} from '../content/editorial.mjs';
+export const projects=JSON.parse(readFileSync(new URL('../content/projects.json',import.meta.url)));
+export const escapeHTML = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const e=escapeHTML;
+export function header(currentPath='/') {
+  return `<a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="wordmark" href="/" aria-label="Jared Goldberg, home">jaredgoldberg<span>.ca</span></a><nav class="site-nav" aria-label="Main navigation">${navigation.map(n=>`<a href="${n.href}"${currentPath.startsWith(n.href)&&n.href!=='/#projects'?' aria-current="page"':''}>${n.label}</a>`).join('')}</nav></header>`;
+}
+export function footer() {
+  return `<footer class="wrap"><p>© 2026 Jared Goldberg</p><div><a href="https://jaredgoldberg.org/">The wider practice: jaredgoldberg.org</a><a href="#top">Back to top</a></div></footer>`;
+}
+export function page({title,description,path='/',body,originalMetadata=''}) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>${e(title)}</title>${originalMetadata || `<meta name="description" content="${e(description)}"><link rel="canonical" href="https://jaredgoldberg.ca${path}">`}<link rel="icon" href="/assets/favicon-32.png"><link rel="stylesheet" href="/assets/css/redesign.css"></head><body class="editorial" id="top">${header(path)}<main id="main">${body}</main>${footer()}</body></html>\n`;
+}
+export function sectionHeading(title,{id,subtitle,action}={}) {
+  return `<div class="section-heading"><div class="section-heading-copy"><h2${id?` id="${e(id)}"`:''}>${e(title)}</h2>${subtitle?`<p>${e(subtitle)}</p>`:''}</div>${action?`<a class="text-link" href="${e(action.href)}">${e(action.label)}</a>`:''}</div>`;
+}
+export function image(image,{eager=false}={}) {
+  return `<img src="${e(image.src)}" width="${image.width}" height="${image.height}" alt="${e(image.alt)}" loading="${eager?'eager':'lazy'}" decoding="async"${eager?' fetchpriority="high"':''}>`;
+}
+export function projectGrid({compact=false,ids=projects.map(p=>p.id)}={}) {
+  const selected=ids.map(id=>{const p=projects.find(p=>p.id===id);if(!p)throw new Error(`Unknown project: ${id}`);return p;});
+  return `<section class="projects wrap${compact?' projects--compact':''}" id="projects" aria-labelledby="projects-title">${sectionHeading('Selected Projects',{id:'projects-title',subtitle:compact?undefined:'Ideas taking shape in the world.'})}<div class="project-grid layout-grid">${selected.map(p=>`<article class="project"><a class="project-link" aria-labelledby="${p.id}" href="${p.href}"><div class="project-image${p.software?' project-image--software':''}">${image(p.image)}</div><p class="eyebrow">${e(p.category)}</p><h3 id="${p.id}">${e(p.title)}</h3>${compact?'':`<div class="project-body prose">${p.paragraphs.map(t=>`<p>${e(t)}</p>`).join('')}</div>`}<span class="project-domain">${e(p.label)}</span></a></article>`).join('')}</div></section>`;
+}
+export function essayGrid(items=writing) {
+  return `<section class="writing" aria-labelledby="writing-title"><div class="wrap">${sectionHeading('From the field guide',{id:'writing-title',action:{href:'/writing/',label:'All essays'}})}<div class="essay-grid layout-grid${items.length===2?' essay-grid--pair':''}">${items.map(w=>`<article class="essay essay--illustrated"><div class="essay-image">${image({...w,src:'/assets/landing-prototype/'+w.image})}</div><p class="eyebrow">${e(w.category)}</p><h3><a href="/writing/${w.slug}/">${e(w.title)}</a></h3><p>${e(w.summary)}</p><a class="text-link" href="/writing/${w.slug}/" aria-label="Read ${e(w.title)}">Read the essay</a></article>`).join('')}</div></div></section>`;
+}
+export function contact(heading='Have a problem to solve?') {
+  return `<section class="contact layout-contact wrap" id="contact" aria-labelledby="contact-title"><div class="stack"><p class="eyebrow">Get in touch</p><h2 id="contact-title">${e(heading)}</h2><p>${e(contactCopy)}</p></div><a class="button" href="/contact/">Start a conversation</a></section>`;
+}

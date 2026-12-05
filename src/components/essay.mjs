@@ -1,0 +1,30 @@
+import {escapeHTML as e,image,projectGrid,essayGrid,contact,page} from './editorial.mjs';
+import {writing} from '../content/editorial.mjs';
+// Narrow adapter for the existing wiki-format sources; fail if their structure changes.
+// Keep the essay's original HTML sections, citations, IDs and sequence verbatim.
+export function extractEssay(source) {
+  const main=source.match(/<main class="wiki-main">([\s\S]*?)<\/main>/)?.[1];
+  if(!main)throw new Error('Missing source essay main');
+  const boundary=main.indexOf('<section class="essay-footer-links');
+  if(boundary<0)throw new Error('Missing continuation boundary');
+  const titleMatch=main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
+  const content=main.slice(0,boundary).trim();
+  const body=content.replace(titleMatch[0],'');
+  const continuation=main.slice(boundary).match(/^<section\b[\s\S]*?<\/section>/)?.[0];
+  const structured=source.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
+  if(!titleMatch||!continuation||!structured)throw new Error('Incomplete source');
+  const schema=JSON.parse(structured);
+  const words=body.replace(/<[^>]+>/g,' ').match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length||0;
+  const head=source.match(/<head>([\s\S]*?)<\/head>/)[1];
+  const metadata=(head.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)||[]).join('\n');
+  return {title:titleMatch[1],body,content,continuation,schema,metadata,words,readingMinutes:Math.max(1,Math.ceil(words/220))};
+}
+export function essayPage(source,entry) {
+  const essay=extractEssay(source);
+  const date=new Date(essay.schema.datePublished+'T12:00:00Z').toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
+  const headings=[...essay.body.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map(m=>m[1]);
+  const ids=[...essay.body.matchAll(/<section id="([^"]+)"/g)].map(m=>m[1]).slice(1);
+  const illustration={...entry,src:'/assets/landing-prototype/'+entry.image};
+  const body=`<article class="longform"><header class="essay-hero wrap"><div class="essay-hero-copy stack"><p class="eyebrow">${e(entry.category)}</p><h1>${essay.title}</h1><p class="essay-deck">${e(entry.summary)}</p><p class="essay-meta"><span>By ${e(essay.schema.author.name)}</span><time datetime="${e(essay.schema.datePublished)}">${date}</time><span>${essay.readingMinutes} min read</span></p></div><figure class="essay-hero-image">${image(illustration,{eager:true})}</figure></header><div class="essay-layout wrap"><aside class="essay-aside"><p class="eyebrow">In this essay</p><nav aria-label="On this page"><ol>${headings.map((h,i)=>`<li><a href="#${ids[i]}">${h}</a></li>`).join('')}</ol></nav><p class="essay-series">${e(essay.schema.isPartOf?.name||'From the field guide')}</p></aside><div class="essay-reading"><div class="essay-body">${essay.body}</div><nav class="essay-continuation" aria-label="Essay series">${essay.continuation}</nav></div></div></article>${projectGrid({compact:true})}${essayGrid(writing.filter(w=>w.slug!==entry.slug))}${contact()}`;
+  return page({title:essay.title+' | Jared Goldberg',path:`/writing/${entry.slug}/`,body,originalMetadata:essay.metadata});
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "project-money-club",
+    "href": "https://the-money-club.org/",
+    "image": {
+      "src": "/assets/landing-prototype/the-money-club.webp",
+      "width": 1280,
+      "height": 585,
+      "alt": "Young people exploring a project together on a tablet"
+    },
+    "category": "Not-for-profit · Education",
+    "title": "The Money Club",
+    "paragraphs": [
+      "I've always wondered why we spend so much time teaching children how to earn a living and so little time teaching them how money actually works. The Money Club is a Toronto-based not-for-profit that brings financial literacy, design, technology, and entrepreneurship together. Rather than teaching economics from a textbook, we get kids to make things, sell things, and figure out the economics along the way."
+    ],
+    "label": "The-Money-Club.org",
+    "software": false
+  },
+  {
+    "id": "project-duchamped",
+    "href": "https://duchamped.com/",
+    "image": {
+      "src": "/assets/landing-prototype/duchamped-fountain.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Sepia photograph of Fountain, a porcelain urinal signed R. Mutt 1917"
+    },
+    "category": "Conceptual art · Theatrical writing",
+    "title": "Duchamped",
+    "paragraphs": [
+      "I've long been fascinated by the peculiar economics of the art world. How does an otherwise unremarkable object become extraordinarily valuable? Who gets to decide? And why shouldn't the artist have a little more fun with the process? Duchamped is an ongoing theatrical experiment that weaves together art history, media theory, economics, and entrepreneurial absurdity. The business of being an artist becomes the art itself."
+    ],
+    "label": "Duchamped.com",
+    "software": false
+  },
+  {
+    "id": "project-picarty",
+    "href": "https://picarty.com/",
+    "image": {
+      "src": "/assets/landing-prototype/picarty.jpg",
+      "width": 1024,
+      "height": 664,
+      "alt": "The original Mashup app, showing how to crop and combine portraits; the project continues on the web as Picarty"
+    },
+    "category": "Software development · Participatory art",
+    "title": "Picarty",
+    "paragraphs": [
+      "I've never been particularly interested in leaving an audience on the other side of the frame. Picarty grew out of Mashup, a software application I developed that enabled people to cut up, rearrange, and recombine photographic portraits. Part creative tool, part artistic experiment, Picarty continues my fascination with using technology to turn passive consumers of media into active participants in its production."
+    ],
+    "label": "Picarty.com",
+    "software": true
+  },
+  {
+    "id": "project-photography",
+    "href": "/photography/",
+    "image": {
+      "src": "/assets/landing-prototype/photography.webp",
+      "width": 1200,
+      "height": 675,
+      "alt": "Commercial lifestyle photograph of two models with colourful swimming rings beside the water"
+    },
+    "category": "Commercial photography · Art direction",
+    "title": "Behind the Camera",
+    "paragraphs": [
+      "I spent over a decade in China working in international product development, design, and marketing. Somewhere between developing products and figuring out how to sell them, I found myself behind the camera, orchestrating people, products, colour, and composition.",
+      "Photography became another creative outlet and an opportunity to indulge my fascination with the visual language of consumer culture. This is a selection of commercial work from those years, when making the mundane look extraordinary was part of the job."
+    ],
+    "label": "View the photography portfolio",
+    "software": false
+  }
+]
