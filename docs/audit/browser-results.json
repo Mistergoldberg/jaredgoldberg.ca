@@ -1,0 +1,77 @@
+[
+  {
+    "route": "/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "galleryNavigation": true,
+    "slideAdvance": true,
+    "browserErrors": []
+  }
+]

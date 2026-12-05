@@ -1,18 +1,51 @@
-# jaredgoldberg.ca
+# jaredgoldberg.ca · JG-REDESIGN-01
 
-Personal website project for jaredgoldberg.ca.
+An evolutionary redesign of Jared Goldberg’s editorial and creative hub. The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. No `landing-prototype(1).html` was found in the checkout or searched Desktop/Downloads locations. Use the current reference until a different file is supplied.
+
+## Local development
+
+Requires Node 22+ (verified with 24.12.0), Git, and the existing local `photography/` application. The build uses Node built-ins; no install is needed to preview.
+
+```sh
+npm run dev
+# http://127.0.0.1:4173/
+# http://127.0.0.1:4173/writing/if-luck-is-structural/
+# http://127.0.0.1:4173/photography/
+# http://127.0.0.1:4173/landing-prototype.html — frozen reference
+```
+
+The server binds to loopback, serves only `dist/`, watches `src/` and `writing/`, and rebuilds with fresh modules. Refresh after the build message. Restart the server after changing build/server scripts. Stop with Ctrl-C. To use another port: `PORT=4174 npm run dev`. `npm run preview` builds and serves without watching. Do not run another build while a watcher is rebuilding; a lock rejects concurrent builds. Remove `.build.lock` only after confirming a crashed build has exited.
+
+```sh
+npm run build           # preview-only artifact; never overwrites published source
+npm test                # content/reference preservation and publication guards
+npm ci                  # pinned Playwright, only needed for browser tests
+npm run test:browser     # keep the preview server running; requires installed Google Chrome
+npm run audit:content   # regenerate local inventory using Python 3 standard library
+```
+
+Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
+
+## Architecture
+
+- Existing root HTML, `writing/`, `work/`, `about/`, `contact/`, assets, sitemap and Nginx configuration remain the publication baseline. Do not edit them casually during design work.
+- `src/content/`: homepage fragments, single shared project dataset and manual writing selections.
+- `src/components/`: shared navigation, footer, project/essay grids, contact CTA and essay renderer.
+- `src/styles/`: a copy of the prototype stylesheet plus additive long-form styles. Edit this copy, never the frozen reference CSS.
+- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the generated homepage and one essay at its existing URL. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
+- `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
+- No framework, database, CMS, client-side rendering or production deployment command was introduced.
+
+The first essay is read directly from its existing HTML. The adapter retains body markup, section IDs, dates, citations and previous/next links. The hero adds existing prototype summary/category/imagery; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
+
+**Local dependency:** `photography/` (~98 MB excluding node_modules) was already untracked when this cycle began. It is still untracked and required for a complete preview; do not assume a fresh clone contains it. Its file checksums are recorded in `docs/audit/photography-manifest.json`. Decide archive/LFS/asset hosting in a later increment before release. `money/` is also pre-existing untracked content and is not a build input.
+
+## Preview and release boundary
+
+Every generated HTML document has `noindex, nofollow`; the server supplies `X-Robots-Tag`, robots disallows crawling, and local analytics initialization is disabled. `BUILD_ENV=production npm run build` intentionally fails. This is not a deployable production artifact. A later reviewed release builder must explicitly validate indexability, metadata, redirects, analytics and asset completeness. Never upload `dist/` as it stands.
+
+Production release requires Jared’s explicit authorization. No remote push or deployment occurs in these scripts. See `docs/ROADMAP.md`, `docs/DECISIONS.md`, `docs/SITE-MAP.md`, and `docs/audit/ARCHITECTURE.md`.
 
 ## Secrets
 
-This project is prepared for a contact form or other server-side integration that needs secrets.
-
-Use `.env.example` as the committed template. Put real values in `.env.local` locally, and configure production values in the hosting provider's secret/environment variable settings.
-
-Do not commit `.env`, `.env.local`, API keys, form secrets, email provider tokens, or anti-spam secret keys.
-
-The repository uses `.githooks/pre-commit` to block common accidental secret commits. Enable it with:
-
-```sh
-git config core.hooksPath .githooks
-```
-
+Keep real credentials in `.env.local` or the hosting provider, never in Git. `.env.example` is the placeholder template. The existing `.githooks/pre-commit` prevents common secret commits; enable with `git config core.hooksPath .githooks` (already enabled in this checkout).
