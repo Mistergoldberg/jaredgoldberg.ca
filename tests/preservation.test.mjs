@@ -42,10 +42,12 @@ test('gallery data/markup stays intact and recovered behavior matches original G
 
 test('editorial inventory retains all 26 source titles, dates, URLs and published arc order',async()=>{
  const guide=JSON.parse(await read('src/content/field-guide.json'));const oldIndex=await read('writing/index.html');
- assert.equal(guide.essays.length,26);assert.equal(guide.arcs.length,5);
+ const registrations=JSON.parse(await read('src/content/essay-publications.json')).essays;
+ const added=new Set(registrations.map(e=>e.slug));
+ assert.equal(guide.essays.filter(e=>!added.has(e.slug)).length,26);assert.equal(guide.essays.length,26+registrations.length);assert.equal(guide.arcs.length,5);
  assert.deepEqual(guide.arcs.flatMap(a=>a.slugs),guide.essays.map(e=>e.slug));
  const sections=[...oldIndex.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].map(m=>m[0]).filter(s=>/<div class="section-title">[^<]*Arc /.test(s));
- for(const [i,section] of sections.entries())assert.deepEqual([...section.matchAll(/<a href="([^"/]+)\/"/g)].map(m=>m[1]),guide.arcs[i].slugs);
+ for(const [i,section] of sections.entries())assert.deepEqual([...section.matchAll(/<a href="([^"/]+)\/"/g)].map(m=>m[1]),guide.arcs[i].slugs.filter(slug=>!added.has(slug)));
  for(const essay of guide.essays){
   const source=await read(essay.source);assert.equal(hash(Buffer.from(source)),essay.sourceSHA256);
   const schema=JSON.parse(source.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
@@ -114,8 +116,8 @@ test('resolved prototype provenance matches the independently supplied Git blob 
 test('authoritative collection has exactly one image per essay and all derivative checksums are valid',async()=>{
  const {imageManifest,essayImage}=await import('../src/content/editorial-images.mjs');
  const {guide}=await import('../src/components/field-guide.mjs');
- assert.deepEqual(imageManifest.selections.map(s=>s.essay),guide.essays.map(e=>e.slug));
- assert.equal(new Set(imageManifest.selections.map(s=>s.source)).size,26);
+ assert.deepEqual(imageManifest.selections.map(s=>s.essay).sort(),guide.essays.map(e=>e.slug).sort());
+ assert.equal(new Set(imageManifest.selections.map(s=>s.source)).size,guide.essays.length);
  assert.deepEqual(imageManifest.collectionAudit.missing,[]);
  assert.deepEqual(imageManifest.collectionAudit.duplicates,[]);
  assert.deepEqual(imageManifest.collectionAudit.unmatched.map(s=>s.source),['Maiden Voyage, The-Money-Club.Org.png']);
@@ -148,12 +150,12 @@ test('every shared illustrated card links its image, title and read action to th
  }
 });
 
-test('legacy essay imagery is media-only and preserves each original main and metadata',async()=>{
+test('unapproved migration fallback preserves source main and metadata',async()=>{
  const {guide}=await import('../src/components/field-guide.mjs');
  const main=s=>s.match(/<main class="wiki-main">[\s\S]*?<\/main>/)[0];
- const migration=JSON.parse(await read('src/content/essay-migration.json'));
- for(const e of guide.essays.filter(e=>!migration.activeSlugs.includes(e.slug))){
-  const source=await read(e.source),built=await read('dist/'+e.source);
+ const {addLegacyEssayHero}=await import('../src/components/essay.mjs');
+ for(const e of guide.essays.slice(0,1)){
+  const source=await read(e.source),built=addLegacyEssayHero(source,e.slug);
   assert.equal((built.match(/class="legacy-essay-hero"/g)||[]).length,1);
   assert.equal(main(built).replace(/<figure class="legacy-essay-hero">[\s\S]*?<\/figure>/,''),main(source));
   for(const metadata of source.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)||[])assert.ok(built.includes(metadata));
@@ -170,6 +172,7 @@ test('all active essay migrations preserve source content, IDs, metadata and con
   const entry=guide.essays.find(e=>e.slug===slug),source=await read(entry.source),essay=extractEssay(source),built=await read('dist/'+entry.source);
   assert.equal(restoreEssayBody(essay.adaptedBody),essay.body,slug);
   assert.ok(built.includes(essay.adaptedBody),slug);assert.ok(built.includes(essay.continuation),slug);assert.ok(built.includes(essay.metadata),slug);
+  assert.equal(built.match(/<title>(.*?)<\/title>/)[1],source.match(/<title>(.*?)<\/title>/)[1],slug+' title metadata');
   assert.ok(!built.includes('legacy-essay-hero'));assert.ok(built.includes('Have a problem to solve?'));
   assert.equal(hash(Buffer.from(source)),entry.sourceSHA256);
   for(const id of [...essay.body.matchAll(/id="([^"]+)"/g)].map(m=>m[1]))assert.ok(built.includes(`id="${id}"`),slug+' '+id);
@@ -194,4 +197,17 @@ test('source heading adapter handles opening h2, nested h3, flags and missing an
  assert.equal(restoreEssayBody(building.adaptedBody),building.body);
  assert.throws(()=>essayStructure('<section id="a"><h2>A</h2></section><section id="a"><h2>B</h2></section>'),/Duplicate/);
  assert.throws(()=>essayStructure('<section><h3>Orphan</h3></section>'),/without parent/);
+ assert.throws(()=>essayStructure('<section><h2>Chart</h2><canvas></canvas></section>'),/Unaudited/);
+});
+
+
+test('editorial relationships cite source evidence and only use shared project IDs',async()=>{
+ const relationships=JSON.parse(await read('src/content/relationships.json'));
+ for(const [slug,relationship] of Object.entries(relationships.essays)){
+  for(const id of relationship.projects)assert.ok(projects.some(p=>p.id===id),slug);
+  if(typeof relationship.evidence==='object'){
+   const source=await read(relationship.evidence.source);
+   const text=source.replace(/<[^>]*>/g,'');assert.ok(text.includes(relationship.evidence.excerpt),slug);
+  }else assert.ok(relationship.evidence.length>20);
+ }
 });

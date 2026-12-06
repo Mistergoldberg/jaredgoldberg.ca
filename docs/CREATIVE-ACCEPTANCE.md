@@ -15,3 +15,7 @@ The user-designated `Hero-Image-Collection` supersedes previous inferred essay/i
 Approval of the professional direction does not establish the contextual photograph’s client or commission. Its existing client-unspecified provenance remains intact.
 
 The frozen prototype, design-system HTML, original CSS and prototype assets remain immutable. Update working styles and this repository’s design-system documentation only. No bulk template migration, merge or production deployment is authorized. The user authorized commits, a push to `redesign/JG-REDESIGN-01`, and updating existing draft PR #1 for independent review.
+
+## JG-REDESIGN-02A extension
+
+The user authorized extending the accepted shared essay template to all 26 Field Guide essays, in validated batches. This supersedes the 01D restriction on bulk template migration for this increment. All approved compositions, authoritative imagery, shared project sections and contact CTA remain. No new creative direction is claimed as approved. The frozen reference, original sources, published routes and five original arcs remain preserved. Draft PR #1 remains the review vehicle; no merge or production deployment is authorized.

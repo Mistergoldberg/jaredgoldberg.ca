@@ -28,3 +28,7 @@ Image associations live exclusively in `src/content/image-associations.json`. In
 `src/content/relationships.json` contains explicit candidate essay/investigation/project links with evidence and confirmation status. The first essay connects to The Money Club; its related writing stays within The Civic Response arc. A media/Picarty pairing is recorded as a candidate, not bulk-applied. Duchamped and photography are left unassigned where the collection does not provide sufficient support.
 
 The homepage, Field Guide layout/themes, essay template and numbered headings are approved in 01D. Image confirmation comes from the user-designated collection; browsing themes remain distinct from unknown original categories. No automated classification or recommendation is introduced.
+
+## 02A migration and future additions
+
+All 26 original essays use the shared template. Migration status and source-structure audits live in `essay-migration.json`; the inventory generator reflects those statuses without modifying original metadata. Explicit future registrations in `essay-publications.json` append to an existing investigation and carry a separate editorial category/themes. Original source categories remain nullable. See [publishing](PUBLISHING.md) and [migration status](ESSAY-MIGRATION.md).

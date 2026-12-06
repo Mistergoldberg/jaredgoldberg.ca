@@ -10,7 +10,7 @@ const sizes={
 };
 export function essayImage(slug,context='card'){
  const s=byEssay.get(slug);
- if(!s)throw new Error('Missing authoritative essay image: '+slug);
+ if(!s||s.editorialConfirmation!=='user-confirmed'||!s.derivatives?.length)throw new Error('Missing authoritative essay image: '+slug);
  if(!sizes[context])throw new Error('Unknown editorial image context: '+context);
  const target=context==='card'?800:1200;
  const d=s.derivatives.find(d=>d.width>=target)||s.derivatives.at(-1);

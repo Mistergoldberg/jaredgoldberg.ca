@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-01D, 2026-12-06. Homepage, essay template, Field Guide/themes, professional/China direction, numbered headings and contents are user-approved. See CREATIVE-ACCEPTANCE.md. The imagery/functionality increment is prepared for independent review; merge/deployment remain unauthorized.
+Status: JG-REDESIGN-02A, 2026-12-06. All 26 Field Guide essays now use the accepted shared template after five validated batches. Original sources/metadata/URLs remain intact; no outstanding source structures. Publishing workflow and migration evidence are documented. Merge/deployment remain unauthorized.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -22,11 +22,19 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 - Applied heroes to the 25 unconverted essays with a media-only adapter; retained their templates, source prose, metadata and navigation. No bulk template migration.
 - Extended preservation/browser tests and captured desktop/mobile review views. See review/01D.md and EDITORIAL-IMAGES.md.
 
+## Phase 2A — Complete the Field Guide
+
+- Audited every source; migrated five representative essays, then four controlled batches of five, with incremental commits and per-batch preservation/browser receipts.
+- Derived contents from actual h2/h3 structure, including Roman Law's opening h2 and Systems Literacy's authored numbered subsections. Retained source section IDs and all continuation relationships.
+- Fixed a source localhost link only in generated output, with reversible provenance. Corrected enlarged-text list wrapping after batch validation exposed overflow.
+- Preserved authoritative imagery, shared contextual/general projects, investigation return routes and related reading. Added an explicit future-essay registration file and documented the source/import/build/review workflow in PUBLISHING.md.
+- See ESSAY-MIGRATION.md and review/02A.md for all passed essays, screenshots and citation-check limitations.
+
 ## Next increment — separately scoped
 
-1. Decide whether to add a source essay for Maiden Voyage; its unmatched image does not authorize a new route or invented text.
-2. Migrate a small next essay group under the accepted template, with source-preservation checks; no bulk conversion in 01D.
-3. Retain the approved design conventions and frozen reference. Review new content patterns only as actual sources require them.
+1. New source/content patterns follow PUBLISHING.md; rich media requires real source material and preservation tests before adapter expansion.
+2. Maiden Voyage remains unmatched until its corresponding Field Guide source is explicitly supplied and registered.
+3. Continue professional/photography work only within its separate scope; retain approved editorial design.
 
 ## Phase 2 — Extend the site
 

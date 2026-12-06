@@ -41,7 +41,7 @@ export async function build(){
     const source=await read(entry.source);
     const selection=writing.find(w=>w.slug===entry.slug);
     await put(entry.source,migration.activeSlugs.includes(entry.slug)
-      ?essayPage(source,{...essayEntry(entry.slug),...selection})
+      ?essayPage(source,{...essayEntry(entry.slug),...selection,category:selection?.category||entry.editorialCategory||entry.originalCategory||'From the field guide'})
       :restrictIndexing(addLegacyEssayHero(source,entry.slug)));
   }
   await put('writing/index.html',fieldGuidePage());

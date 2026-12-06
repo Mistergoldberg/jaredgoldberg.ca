@@ -2,7 +2,6 @@ import {essayImage} from '../content/editorial-images.mjs';
 import {readFileSync} from 'node:fs';
 import {essayEntry,guide} from './field-guide.mjs';
 import {escapeHTML as e,image,projectGrid,essayGrid,contact,page} from './editorial.mjs';
-import {writing} from '../content/editorial.mjs';
 import {essayStructure,repairSourceLinks} from './essay-structure.mjs';
 const relationships=JSON.parse(readFileSync(new URL('../content/relationships.json',import.meta.url)));
 // Narrow adapter for the existing wiki-format sources; fail if their structure changes.
@@ -13,13 +12,16 @@ export function extractEssay(source) {
   const boundary=main.indexOf('<section class="essay-footer-links');
   if(boundary<0)throw new Error('Missing continuation boundary');
   const titleMatch=main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
-  if(!titleMatch)throw new Error('Missing essay title');
+  if(!titleMatch||(main.match(/<h1\b/g)||[]).length!==1)throw new Error('Expected one source essay title');
   const content=main.slice(0,boundary).trim();
   const body=content.replace(titleMatch[0],'');
   const continuation=main.slice(boundary).match(/^<section\b[\s\S]*?<\/section>/)?.[0];
   const structured=source.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
   if(!titleMatch||!continuation||!structured)throw new Error('Incomplete source');
   const schema=JSON.parse(structured);
+  if(!schema.datePublished||!schema.author?.name)throw new Error('Missing publication date or author');
+  const tail=main.slice(boundary+continuation.length).trim();
+  if(tail&&(!/^<section id="adventure" class="wiki-section">[\s\S]*<\/section>$/.test(tail)||(tail.match(/<section\b/g)||[]).length!==1))throw new Error('Unmapped content after continuation');
   const words=body.replace(/<[^>]+>/g,' ').match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length||0;
   const head=source.match(/<head>([\s\S]*?)<\/head>/)[1];
   const metadata=(head.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)||[]).join('\n');

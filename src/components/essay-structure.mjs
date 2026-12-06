@@ -1,6 +1,7 @@
 import {splitHeading,quietEssayHeadings} from './source-headings.mjs';
 // Audit-backed source adapter. It edits no prose; unrecognized structure fails closed.
 export function essayStructure(body){
+ if(/<h[4-6]\b|<(?:table|img|svg|canvas|iframe|video|audio|blockquote|sup)\b/.test(body))throw new Error('Unaudited rich source structure; stop and add a source-backed adapter');
  const ids=[...body.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  if(new Set(ids).size!==ids.length)throw new Error('Duplicate source IDs');
  const used=new Set(ids),stack=[],headings=[],insertions=[];

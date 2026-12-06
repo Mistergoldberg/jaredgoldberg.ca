@@ -54,3 +54,13 @@ All essay imagery resolves by slug through `src/content/editorial-images.mjs` an
 The image, heading and read action are separate sibling links to the same essay URL. Image links have meaningful accessible names, descriptive image alt text, native keyboard navigation and the shared red focus outline. Hover/focus reduces image brightness to 96% over 180ms; reduced-motion disables the transition. No zoom, overlay, shadow or new geometry is introduced.
 
 Use card/hero/featured/legacy sizing contexts from the resolver. All images carry intrinsic dimensions, `srcset`, `sizes`, and async decoding. Cards default to lazy loading; the page hero and Field Guide feature are eager with high fetch priority. The 25 legacy pages receive a contained, intrinsically proportioned hero without adopting the new template.
+
+## 02A complete Field Guide
+
+The accepted split hero, numbered h2 sections, contents sidebar, intrinsic hero imagery, shared projects/related reading and “Have a problem to solve?” CTA apply across the collection. Source h2 headings are associated with their actual containing section, including a heading inside an opening section. Existing h3 numbering remains authored text; h3 entries nest beneath the correct contents item, with reversible generated anchors where source IDs are absent. Decorative flags receive the same quiet treatment as other heading symbols.
+
+All essay text stays in its original source wrappers. Lists receive the same long-word wrapping as paragraphs so 200% text does not overflow on narrow screens. General Selected Projects is used when no specific connection is established. Explicit Money Club mentions use the shared Money Club component/data; related writing otherwise stays within the source investigation. These connections do not claim historical collaboration or change image provenance.
+
+No tables, charts, inline illustrations, embedded media, blockquotes or footnotes occur in the current essay bodies. Do not add bespoke patterns for hypothetical content. Audit real new structures and preserve their markup before extending the shared adapter. The build must stop on unsafe heading structure; see [publishing](PUBLISHING.md) and [migration inventory](ESSAY-MIGRATION.md).
+
+Essay hero category labels reuse accepted manual framing, an explicit registration category or original metadata when available. When none exists, use the neutral “From the field guide” label; keep the original investigation in the separate linked series line. This does not populate unknown original categories.
