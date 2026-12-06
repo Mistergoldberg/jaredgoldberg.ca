@@ -1,0 +1,15 @@
+/* 01D: shared, complete-composition imagery; no card geometry changes. */
+@layer jg-components {
+  .editorial .essay-image { display:block; }
+  .editorial .essay-image img { object-fit:contain; transition:filter var(--jg-motion) ease; }
+  .editorial .guide-feature-image img { transition:filter var(--jg-motion) ease; }
+  .editorial :is(.essay-image,.guide-feature-image):is(:hover,:focus-visible) img { filter:brightness(.96); }
+}
+@layer jg-responsive {
+  @media (prefers-reduced-motion:reduce) {
+    .editorial :is(.essay-image,.guide-feature-image) img { transition:none; }
+  }
+}
+/* Media-only addition for unconverted source essays. Keep their existing shell. */
+.legacy-essay-hero { margin:1.5rem 0 2rem; max-width:800px; }
+.legacy-essay-hero img { display:block; width:100%; height:auto; }

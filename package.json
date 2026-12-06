@@ -13,6 +13,8 @@
     "test:browser": "node scripts/verify-browser.mjs",
     "audit:content": "python3 scripts/inventory.py",
     "audit:editorial": "python3 scripts/editorial-inventory.py",
+    "audit:images": "node scripts/verify-image-collection.mjs",
+    "assets:editorial": "node scripts/import-editorial-images.mjs",
     "images:review": "node scripts/prepare-editorial-images.mjs",
     "assets:photography": "node scripts/import-photography.mjs"
   },

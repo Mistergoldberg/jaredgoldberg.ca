@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "project": "JG-REDESIGN-01B",
+  "project": "JG-REDESIGN-01D",
   "seriesTitle": "The Complete Field Guide to How Systems Actually Work",
   "sourceIndex": "writing/index.html",
   "indexIntroduction": "An ongoing investigation into the systems we inhabit, the incentives that shape our behaviour, and the things we might build differently.",
-  "indexIntroductionStatus": "user-proposed; review candidate",
+  "indexIntroductionStatus": "user-approved, JG-REDESIGN-01D",
   "featuredSlug": "if-luck-is-structural",
   "selectedSlugs": [
     "real-systems-incentives",
@@ -223,7 +223,7 @@
       "themes": [
         "systems"
       ],
-      "imageId": null,
+      "imageId": "hero-what-do-the-wealthy",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -232,7 +232,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../baseball-bats/"
@@ -265,7 +265,7 @@
       "themes": [
         "systems"
       ],
-      "imageId": null,
+      "imageId": "hero-baseball-bats",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -274,7 +274,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../what-do-the-wealthy/",
@@ -308,7 +308,7 @@
       "themes": [
         "media"
       ],
-      "imageId": null,
+      "imageId": "hero-medium-is-the-message",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -317,7 +317,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../baseball-bats/",
@@ -351,7 +351,7 @@
       "themes": [
         "systems"
       ],
-      "imageId": null,
+      "imageId": "hero-we-behave-like-ants",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -360,7 +360,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../medium-is-the-message/",
@@ -394,7 +394,7 @@
       "themes": [
         "systems"
       ],
-      "imageId": null,
+      "imageId": "hero-what-does-it-all-mean",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -403,7 +403,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../we-behave-like-ants/",
@@ -437,7 +437,7 @@
       "themes": [
         "education"
       ],
-      "imageId": "IMG-042",
+      "imageId": "hero-if-luck-is-structural",
       "migrationReadiness": {
         "template": "review-candidate",
         "completeSource": true,
@@ -446,7 +446,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "Illustration association inferred; editorial confirmation pending."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../what-does-it-all-mean/",
@@ -481,7 +481,7 @@
         "education",
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-civic-design-failure",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -490,7 +490,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../if-luck-is-structural/",
@@ -525,7 +525,7 @@
         "systems",
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-compounding-bad-luck",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -534,7 +534,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../civic-design-failure/",
@@ -569,7 +569,7 @@
         "systems",
         "media"
       ],
-      "imageId": "IMG-040",
+      "imageId": "hero-real-systems-incentives",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -578,7 +578,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "Illustration association inferred; editorial confirmation pending."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../compounding-bad-luck/",
@@ -613,7 +613,7 @@
         "education",
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-building-infrastructure",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -622,7 +622,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../real-systems-incentives/",
@@ -656,7 +656,7 @@
       "themes": [
         "media"
       ],
-      "imageId": null,
+      "imageId": "hero-the-misaligned-compass",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -665,7 +665,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../building-infrastructure/",
@@ -699,7 +699,7 @@
       "themes": [
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-debt-slavery-treasury",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -708,7 +708,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../the-misaligned-compass/",
@@ -742,7 +742,7 @@
       "themes": [
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-why-roman-law-still-runs-the-world",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -751,7 +751,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../debt-slavery-treasury/",
@@ -786,7 +786,7 @@
       "themes": [
         "technology"
       ],
-      "imageId": null,
+      "imageId": "hero-ai-is-not-about-us",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -795,7 +795,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../why-roman-law-still-runs-the-world/",
@@ -831,7 +831,7 @@
         "education",
         "technology"
       ],
-      "imageId": null,
+      "imageId": "hero-schools-built-for-a-different-economy",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -840,7 +840,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../ai-is-not-about-us/",
@@ -876,7 +876,7 @@
         "education",
         "technology"
       ],
-      "imageId": "IMG-057",
+      "imageId": "hero-learning-labs-what-education-becomes-after-ai",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -885,7 +885,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "Illustration association inferred; editorial confirmation pending."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../schools-built-for-a-different-economy/",
@@ -920,7 +920,7 @@
       "themes": [
         "education"
       ],
-      "imageId": null,
+      "imageId": "hero-what-systems-literacy-looks-like-at-10",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -929,7 +929,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../learning-labs-what-education-becomes-after-ai/",
@@ -966,7 +966,7 @@
         "education",
         "technology"
       ],
-      "imageId": null,
+      "imageId": "hero-why-ai-belongs-inside-financial-literacy",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -975,7 +975,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../what-systems-literacy-looks-like-at-10/",
@@ -1012,7 +1012,7 @@
         "systems",
         "education"
       ],
-      "imageId": null,
+      "imageId": "hero-run-the-loop-early",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1021,7 +1021,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../why-ai-belongs-inside-financial-literacy/",
@@ -1057,7 +1057,7 @@
       "themes": [
         "education"
       ],
-      "imageId": null,
+      "imageId": "hero-the-maker-market-is-not-a-presentation",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1066,7 +1066,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../run-the-loop-early/",
@@ -1104,7 +1104,7 @@
         "education",
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-the-money-club-as-a-deployable-education-system",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1113,7 +1113,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../the-maker-market-is-not-a-presentation/",
@@ -1150,7 +1150,7 @@
       "themes": [
         "education"
       ],
-      "imageId": null,
+      "imageId": "hero-from-friction-to-first-test",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1159,7 +1159,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../the-money-club-as-a-deployable-education-system/",
@@ -1198,7 +1198,7 @@
         "technology",
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-shopify-for-youth-programs",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1207,7 +1207,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../from-friction-to-first-test/",
@@ -1245,7 +1245,7 @@
         "systems",
         "civic"
       ],
-      "imageId": null,
+      "imageId": "hero-closed-loops-why-communities-leak-value",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1254,7 +1254,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../shopify-for-youth-programs/",
@@ -1291,7 +1291,7 @@
       "themes": [
         "work"
       ],
-      "imageId": "IMG-066",
+      "imageId": "hero-the-future-of-work-is-a-design-problem",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1300,7 +1300,7 @@
       },
       "decisions": [
         "Original category not explicitly recorded; do not substitute proposed themes.",
-        "Illustration association inferred; editorial confirmation pending."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../closed-loops-why-communities-leak-value/",
@@ -1340,7 +1340,7 @@
         "civic",
         "work"
       ],
-      "imageId": null,
+      "imageId": "hero-dignity-is-a-systems-output",
       "migrationReadiness": {
         "template": "source-inventoried-not-migrated",
         "completeSource": true,
@@ -1348,7 +1348,7 @@
         "dateAvailable": true
       },
       "decisions": [
-        "No essay-specific illustration confirmed."
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
       ],
       "continuationLinks": [
         "../the-future-of-work-is-a-design-problem/",

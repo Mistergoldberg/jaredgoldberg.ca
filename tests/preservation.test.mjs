@@ -61,9 +61,9 @@ test('curated photography bundle is complete without the original working direct
  assert.ok(!/(?:landscape|portrait)\/image-\d+\.jpg/.test(generated));
  for(const path of Object.values(manifest.fallbacks))assert.ok(manifest.files.some(f=>f.output==='/photography/'+path));
 });
-test('image uncertainty and selected-project relationships remain explicit',async()=>{
+test('authoritative imagery and selected-project relationships remain explicit',async()=>{
  const associations=JSON.parse(await read('src/content/image-associations.json')).selections;
- for(const image of associations){assert.equal(image.editorialConfirmation,'pending');assert.equal(image.association,'inferred');assert.ok(image.evidence);assert.equal(hash(await readFile(image.asset)),image.assetSHA256);}
+ for(const image of associations){assert.equal(image.editorialConfirmation,'user-confirmed');assert.equal(image.association,'title-matched');assert.ok(image.evidence);assert.equal(hash(await readFile(image.asset)),image.assetSHA256);}
  const relationships=JSON.parse(await read('src/content/relationships.json'));
  const first=relationships.essays['if-luck-is-structural'];assert.deepEqual(first.projects,['project-money-club']);
  const built=await read('dist/writing/if-luck-is-structural/index.html');assert.ok(built.includes(first.introduction));
@@ -108,4 +108,54 @@ test('professional case retains all source sections, prose and metadata; index e
 
 test('resolved prototype provenance matches the independently supplied Git blob hash',()=>{
  assert.equal(execFileSync('git',['hash-object','landing-prototype.html'],{encoding:'utf8'}).trim(),'59a3e89ac97885928a8ee17554ba1e4241503d35');
+});
+
+
+test('authoritative collection has exactly one image per essay and all derivative checksums are valid',async()=>{
+ const {imageManifest,essayImage}=await import('../src/content/editorial-images.mjs');
+ const {guide}=await import('../src/components/field-guide.mjs');
+ assert.deepEqual(imageManifest.selections.map(s=>s.essay),guide.essays.map(e=>e.slug));
+ assert.equal(new Set(imageManifest.selections.map(s=>s.source)).size,26);
+ assert.deepEqual(imageManifest.collectionAudit.missing,[]);
+ assert.deepEqual(imageManifest.collectionAudit.duplicates,[]);
+ assert.deepEqual(imageManifest.collectionAudit.unmatched.map(s=>s.source),['Maiden Voyage, The-Money-Club.Org.png']);
+ for(const s of imageManifest.selections){
+  assert.ok(s.alt.length>15);assert.ok(s.titleMatchEvidence);assert.match(s.sourceSHA256,/^[a-f0-9]{64}$/);
+  for(const d of s.derivatives){assert.ok(d.width<=s.originalWidth);assert.ok(Math.abs(d.width/d.height-s.originalWidth/s.originalHeight)<.01);assert.equal(hash(await readFile(d.asset)),d.sha256);assert.equal(hash(await readFile('dist/'+d.asset)),d.sha256);}
+  for(const context of ['card','hero','featured','legacy']){const media=essayImage(s.essay,context);assert.equal(media.essay,s.essay);assert.ok(media.srcset);assert.ok(media.sizes);}
+ }
+ assert.throws(()=>essayImage('not-an-essay'),/Missing authoritative/);
+});
+
+test('title matching normalizes punctuation, case, spacing and extensions but rejects ambiguity',async()=>{
+ const {matchCollection}=await import('../scripts/editorial-image-matching.mjs');
+ const essays=[{slug:'one',title:'A Title: Why?'}],selections=[{essay:'one'}];
+ assert.deepEqual(matchCollection(essays,selections,['a TITLE - why.PNG']).matches,[{essay:'one',source:'a TITLE - why.PNG'}]);
+ assert.equal(matchCollection(essays,selections,['A Title Why.png','a title why.jpg']).duplicates.length,1);
+ assert.deepEqual(matchCollection(essays,selections,['A Similar Title.png']).missing,['one']);
+ assert.equal(matchCollection([...essays,{slug:'two',title:'A Title Why'}],selections,['A Title Why.png']).duplicates.length,1);
+});
+
+test('every shared illustrated card links its image, title and read action to the same essay',async()=>{
+ const {essayCard}=await import('../src/components/editorial.mjs');
+ const {guide,essayEntry}=await import('../src/components/field-guide.mjs');
+ for(const entry of guide.essays){
+  const html=essayCard({...essayEntry(entry.slug),image:{src:'/incorrect.webp'}});
+  assert.equal((html.match(new RegExp(`href="${entry.path}"`,'g'))||[]).length,3);
+  assert.match(html,/<a class="essay-image"[^>]+aria-label="Read /);
+  assert.ok(html.includes(`data-essay-image="${entry.slug}"`));assert.ok(!html.includes('incorrect.webp'));
+  const plain=essayCard(essayEntry(entry.slug),{illustrated:false});assert.ok(!plain.includes('<img'));assert.ok(!plain.includes('essay-image'));
+ }
+});
+
+test('legacy essay imagery is media-only and preserves each original main and metadata',async()=>{
+ const {guide}=await import('../src/components/field-guide.mjs');
+ const main=s=>s.match(/<main class="wiki-main">[\s\S]*?<\/main>/)[0];
+ for(const e of guide.essays.filter(e=>e.slug!=='if-luck-is-structural')){
+  const source=await read(e.source),built=await read('dist/'+e.source);
+  assert.equal((built.match(/class="legacy-essay-hero"/g)||[]).length,1);
+  assert.equal(main(built).replace(/<figure class="legacy-essay-hero">[\s\S]*?<\/figure>/,''),main(source));
+  for(const metadata of source.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)||[])assert.ok(built.includes(metadata));
+  assert.ok(built.includes(`data-essay-image="${e.slug}"`));
+ }
 });

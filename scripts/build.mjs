@@ -1,11 +1,12 @@
 import {readFile,writeFile,mkdir,rm,cp,access,open} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
-import {fieldGuidePage,forewordPage} from '../src/components/field-guide.mjs';
+import {imageManifest} from '../src/content/editorial-images.mjs';
+import {fieldGuidePage,forewordPage,guide,essayEntry} from '../src/components/field-guide.mjs';
 import {professionalIndex,professionalCase,professional} from '../src/components/professional.mjs';
 import {execFileSync} from 'node:child_process';
-import {page,projectGrid,essayGrid,contact} from '../src/components/editorial.mjs';
-import {essayPage} from '../src/components/essay.mjs';
+import {page,projectGrid,essayGrid,essayCard,contact} from '../src/components/editorial.mjs';
+import {essayPage,addLegacyEssayHero} from '../src/components/essay.mjs';
 import {writing,navigation} from '../src/content/editorial.mjs';
 const root=resolve(new URL('..',import.meta.url).pathname);
 export const output=resolve(root,'dist');
@@ -27,11 +28,19 @@ export async function build(){
   await put('landing-prototype.html',await read('landing-prototype.html'));
   await put('assets/css/editorial-system.css',await read('assets/css/editorial-system.css'));
   await put('design-system.html',await read('design-system.html'));
-  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css')));
+  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css'))+'\n'+(await read('src/styles/editorial-images.css')));
+  // Validate all tracked derivatives before using the authoritative image manifest.
+  for(const selection of imageManifest.selections)for(const d of selection.derivatives){
+    if(createHash('sha256').update(await readFile(resolve(root,d.asset))).digest('hex')!==d.sha256)throw new Error('Editorial asset checksum changed: '+d.asset);
+  }
+  await put('assets/css/editorial-images.css',await read('src/styles/editorial-images.css'));
   const home=(await read('src/content/home-intro.html'))+projectGrid()+(await read('src/content/practice.html'))+essayGrid()+contact('Need a hand?');
   await put('index.html',page({title:'Jared Goldberg — Selected work & ideas',description:'Jared Goldberg is a designer, writer, and builder working across education, art, software, and photography.',body:home}));
   const first=writing[0];
   await put(`writing/${first.slug}/index.html`,essayPage(await read(`writing/${first.slug}/index.html`),first));
+  for(const entry of guide.essays.filter(e=>e.slug!==first.slug)){
+    await put(entry.source,restrictIndexing(addLegacyEssayHero(await read(entry.source),entry.slug)));
+  }
   await put('writing/index.html',fieldGuidePage());
   await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));
   await put('work/index.html',professionalIndex());
@@ -54,6 +63,7 @@ export async function build(){
   await put('assets/js/photography-gallery.js',await read('src/legacy/photography-gallery.js'));
   // Review-only asset contact sheets. Never linked from product navigation.
   await cp(resolve(root,'docs/review/image-library'),resolve(output,'review/images'),{recursive:true});
+  await put('review/images/index.html',page({title:'Authoritative editorial imagery · 01D',path:'/review/images/',body:`<section class="wrap guide-introduction"><h1>Editorial image inventory</h1><p>26 user-confirmed title matches. Original source files remain unchanged. Maiden Voyage has no source essay in this inventory.</p><div class="essay-grid layout-grid">${guide.essays.map(w=>essayCard(essayEntry(w.slug))).join('')}</div></section>`}));
   // Do not send development traffic into production analytics. Only generated copies change.
   for(const name of ['wiki.js','analytics-placeholders.js']){
     const file=`assets/js/${name}`;

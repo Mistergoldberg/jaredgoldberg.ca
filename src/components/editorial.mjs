@@ -1,3 +1,4 @@
+import {essayImage} from '../content/editorial-images.mjs';
 import {readFileSync} from 'node:fs';
 import {navigation, writing, contactCopy} from '../content/editorial.mjs';
 export const projects=JSON.parse(readFileSync(new URL('../content/projects.json',import.meta.url)));
@@ -16,17 +17,17 @@ export function sectionHeading(title,{id,subtitle,action}={}) {
   return `<div class="section-heading"><div class="section-heading-copy"><h2${id?` id="${e(id)}"`:''}>${e(title)}</h2>${subtitle?`<p>${e(subtitle)}</p>`:''}</div>${action?`<a class="text-link" href="${e(action.href)}">${e(action.label)}</a>`:''}</div>`;
 }
 export function image(image,{eager=false}={}) {
-  return `<img src="${e(image.src)}" width="${image.width}" height="${image.height}" alt="${e(image.alt)}" loading="${eager?'eager':'lazy'}" decoding="async"${eager?' fetchpriority="high"':''}>`;
+  return `<img src="${e(image.src)}" width="${image.width}" height="${image.height}" alt="${e(image.alt)}"${image.srcset?` srcset="${e(image.srcset)}" sizes="${e(image.sizes)}"`:""}${image.essay?` data-essay-image="${e(image.essay)}"`:""} loading="${eager?'eager':'lazy'}" decoding="async"${eager?' fetchpriority="high"':''}>`;
 }
 export function projectGrid({compact=false,ids=projects.map(p=>p.id),introduction,focused=false}={}) {
   const selected=ids.map(id=>{const p=projects.find(p=>p.id===id);if(!p)throw new Error(`Unknown project: ${id}`);return p;});
   return `<section class="projects wrap${compact?' projects--compact':''}${focused?' projects--focused':''}" id="projects" aria-labelledby="projects-title">${sectionHeading('Selected Projects',{id:'projects-title',subtitle:introduction||(compact?undefined:'Ideas taking shape in the world.'),action:focused?{href:'/#projects',label:'All projects'}:undefined})}<div class="project-grid layout-grid">${selected.map(p=>`<article class="project"><a class="project-link" aria-labelledby="${p.id}" href="${p.href}"><div class="project-image${p.software?' project-image--software':''}">${image(p.image)}</div><p class="eyebrow">${e(p.category)}</p><h3 id="${p.id}">${e(p.title)}</h3>${compact?'':`<div class="project-body prose">${p.paragraphs.map(t=>`<p>${e(t)}</p>`).join('')}</div>`}<span class="project-domain">${e(p.label)}</span></a></article>`).join('')}</div></section>`;
 }
 export function essayCard(w,{illustrated=true}={}) {
-  const media=typeof w.image==='string'?{...w,src:'/assets/landing-prototype/'+w.image}:w.image;
+  const media=illustrated?essayImage(w.slug):null;
   const showImage=illustrated&&media;
   const href=w.path||`/writing/${w.slug}/`;
-  return `<article class="essay${showImage?' essay--illustrated':''}">${showImage?`<div class="essay-image">${image(media)}</div>`:''}<p class="eyebrow">${e(w.category)}</p><h3><a href="${href}">${e(w.title)}</a></h3><p>${e(w.summary)}</p><a class="text-link" href="${href}" aria-label="Read ${e(w.title)}">Read the essay</a></article>`;
+  return `<article class="essay${showImage?' essay--illustrated':''}">${showImage?`<a class="essay-image" href="${e(href)}" aria-label="Read ${e(w.title)}">${image(media)}</a>`:''}<p class="eyebrow">${e(w.category)}</p><h3><a href="${href}">${e(w.title)}</a></h3><p>${e(w.summary)}</p><a class="text-link" href="${href}" aria-label="Read ${e(w.title)}">Read the essay</a></article>`;
 }
 export function essayGrid(items=writing,{illustrated=true}={}) {
   return `<section class="writing" aria-labelledby="writing-title"><div class="wrap">${sectionHeading('From the field guide',{id:'writing-title',action:{href:'/writing/',label:'All essays'}})}<div class="essay-grid layout-grid${items.length===2?' essay-grid--pair':''}">${items.map(w=>essayCard(w,{illustrated})).join('')}</div></div></section>`;

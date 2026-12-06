@@ -1,66 +1,1412 @@
 {
-  "library": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics",
-  "ownership": "User-provided editorial image library; original files remain untouched.",
+  "schemaVersion": 2,
+  "library": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/Hero-Image-Collection",
+  "ownership": "User-designated authoritative collection, JG-REDESIGN-01D, 2026-12-06. Originals remain external and read-only. Tracked derivatives make builds independent of the collection.",
   "selections": [
     {
+      "essay": "what-do-the-wealthy",
+      "title": "What Do the Wealthy, the Sun, and Popular Kids Have in Common?",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A blue compass between the solar system and a network of connected people",
+      "source": "What Do the Wealthy, the Sun, and Popular Kids Have in Common.png",
+      "sourceSHA256": "1d9ab46363d6397cb88bf42623b047e4a253daabab6109d027feec8209ec9cae",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-what-do-the-wealthy",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/what-do-the-wealthy-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 31966,
+          "sha256": "e45da9098ab537bd396d1ff4ac7dd5d18c685869f8749541fbe92401d3abcd6e"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-do-the-wealthy-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 72746,
+          "sha256": "3e7a2a9d5b2a2b54ebe37a6694b9bba507644d263818849dc06dea00fb74af6b"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-do-the-wealthy-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 130564,
+          "sha256": "7fd7ee384e96671cf0b7f0d5bd20070cc651eea39ead40d8ea9ae2df8c14fdea"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-do-the-wealthy-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 183306,
+          "sha256": "c72830f80184f4362704e1aef2e6ee240dfa533f208dac9eb7bf3c40eccccb3e"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/what-do-the-wealthy-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "3e7a2a9d5b2a2b54ebe37a6694b9bba507644d263818849dc06dea00fb74af6b"
+    },
+    {
+      "essay": "baseball-bats",
+      "title": "Baseball Bats and Dominance Hierarchies",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A luminous baseball bat and compass inside a blue triangle",
+      "source": "Baseball Bats and Dominance Hierarchies.png",
+      "sourceSHA256": "6538967b9bbcbd69fa1e2fb465af74e9265655edd6e8deb3ac9b025de4980237",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-baseball-bats",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/baseball-bats-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 37640,
+          "sha256": "830b379f8e725199095a682ac61398effdb4f90c588ba5c6b80393641f3eb8b3"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/baseball-bats-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 83174,
+          "sha256": "af401ec2ccdb63564e14816adfc5e577524fc489e56059543415b92ca2de2411"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/baseball-bats-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 148310,
+          "sha256": "76be9e88bad2cd7d4954bb19164639d30f0155a077f84a36fec821782ca8f3d2"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/baseball-bats-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 201508,
+          "sha256": "1d98b54046959a5b5d707b7894f5d3b0616035e7a3577670b0022aa6fffccf2d"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/baseball-bats-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "af401ec2ccdb63564e14816adfc5e577524fc489e56059543415b92ca2de2411"
+    },
+    {
+      "essay": "medium-is-the-message",
+      "title": "Why the Medium Is the Message",
+      "titleAliases": [
+        "Why is the Medium the Message"
+      ],
+      "titleMatchEvidence": "Published title variant in LinkedIn-Master.pdf; only this title adds “is”.",
+      "alt": "A blue compass surrounded by a radio, camera, microphone, telephone and television",
+      "source": "Why is the Medium the Message.png",
+      "sourceSHA256": "1f70d2801b580f6095443eeb9a2167f07de5d8bbdf47ead6f737e7afe1bfed10",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Published title variant in LinkedIn-Master.pdf; only this title adds “is”.",
+      "imageId": "hero-medium-is-the-message",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/medium-is-the-message-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 30776,
+          "sha256": "888fdc57cca43069eba72215f6ff24fed042c8319aee699f3ba0374c0d2b1b28"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/medium-is-the-message-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 74428,
+          "sha256": "0a88434290b0006dc22d615ef4d216e7a690bc25e1f2e46a03b3796eda484f9e"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/medium-is-the-message-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 142624,
+          "sha256": "e1b2dd7412c587767f45e87480343bac187480b1f3534d4726e64c4b606abe8a"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/medium-is-the-message-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 201284,
+          "sha256": "2e95e9278c6ca4598187825d3c161f630f08a7406bffcef29f5d7cc069cd2e14"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/medium-is-the-message-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "0a88434290b0006dc22d615ef4d216e7a690bc25e1f2e46a03b3796eda484f9e"
+    },
+    {
+      "essay": "we-behave-like-ants",
+      "title": "We Behave Like Ants: Feedback Loops and Collective Failure",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "Ants following a spiral around a blue compass",
+      "source": "We Behave Like Ants - Feedback Loops and Collective Failure.png",
+      "sourceSHA256": "553bc502dd2d82ad61d675dd01bc3858cc5a9e4762526b79943fb33cd625297d",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-we-behave-like-ants",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/we-behave-like-ants-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 57968,
+          "sha256": "96c9350e3435c114157dd637f6a22a135aad9910359b17ee28b4058d9e418ccd"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/we-behave-like-ants-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 145736,
+          "sha256": "3786a2aa0ca35021d406afdb0b1922a9aaf1460c3c29892ada2be43da5762008"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/we-behave-like-ants-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 284724,
+          "sha256": "8a4ba73cc0928726c1066fa5d76b91e328d4f2d01c3638a8fd401d39d559b329"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/we-behave-like-ants-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 408218,
+          "sha256": "0438546ba2b9a1ea70867e282191b5a6a36d7d743a995589a305bf97a8138282"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/we-behave-like-ants-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "3786a2aa0ca35021d406afdb0b1922a9aaf1460c3c29892ada2be43da5762008"
+    },
+    {
+      "essay": "what-does-it-all-mean",
+      "title": "What Does It All Mean?",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A blue compass among connected nodes, population symbols, currency and charts",
+      "source": "What Does It All Mean.png",
+      "sourceSHA256": "b8e4823c5dfa2edb3b2b30a973e45001edd233eac266b1734b912847c246189f",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-what-does-it-all-mean",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/what-does-it-all-mean-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 48164,
+          "sha256": "904b3b98787ce311aae8e753d7c6e86c1fab9756c6e8a1edc6e071e5b7421a0a"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-does-it-all-mean-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 109850,
+          "sha256": "6fd82b27b4034ae26061e771a10f4032c80576a23e926ac80fab63e4abc9a4fc"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-does-it-all-mean-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 193940,
+          "sha256": "10f4d92344b9817a21b6452293b7c18dd5db9068b28a55b1fc6b667fb2d02919"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-does-it-all-mean-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 264864,
+          "sha256": "730cd8bd5ff87486f10475c646ff16fac17ae06742192ff7242460f449db03cf"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/what-does-it-all-mean-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "6fd82b27b4034ae26061e771a10f4032c80576a23e926ac80fab63e4abc9a4fc"
+    },
+    {
       "essay": "if-luck-is-structural",
-      "source": "ChatGPT Image Mar 28, 2026, 01_56_53 PM.png",
-      "asset": "assets/landing-prototype/field-guide-education.webp",
-      "alt": "Compass illustration surrounded by schoolchildren, growth charts, and public infrastructure",
-      "confidence": "medium",
-      "evidence": "Prior prototype selection. Visual overlap with education, navigation, compounding and civic infrastructure. Timestamp does not establish publication association.",
-      "width": 1000,
-      "height": 667,
-      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/ChatGPT Image Mar 28, 2026, 01_56_53 PM.png",
-      "association": "inferred",
-      "editorialConfirmation": "pending",
-      "assetSHA256": "3cf0c93f88bd01af4cb196923f16021a51d9126e9d2b5331696b3dd1da5ec1b4",
-      "imageId": "IMG-042"
+      "title": "If Luck Is Structural, What Do We Teach Our Kids?",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A compass surrounded by a school, students, networks and public infrastructure",
+      "source": "If Luck Is Structural, What Do We Teach Our Kids.png",
+      "sourceSHA256": "953d620033d00e976c41836b6bad33d208d0f13a0976286c482d0f8eb0940b5c",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-if-luck-is-structural",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/if-luck-is-structural-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 44442,
+          "sha256": "7ea008fd204f3d90efef2df7728d12fd786f86d0827bcbd3d2beec0bcb16ba38"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/if-luck-is-structural-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 105036,
+          "sha256": "516e6896f3b02c2ec80112302648580a2e4f931b43aef751bf79ea5397d43c1f"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/if-luck-is-structural-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 206820,
+          "sha256": "7f4eb340df9655024fd772e3edb5790b4bdfd71308f68a6c83fbaee376fd7c7a"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/if-luck-is-structural-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 306228,
+          "sha256": "31c562de6a4f458188dab8cf1fff15f4f5183ea6c6ac63b235285b34ddf75bfa"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/if-luck-is-structural-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "516e6896f3b02c2ec80112302648580a2e4f931b43aef751bf79ea5397d43c1f"
+    },
+    {
+      "essay": "civic-design-failure",
+      "title": "Civic Design Failure: Why We Teach Money Too Late",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A compass between children learning and rising financial charts",
+      "source": "Civic Design Failure - Why We Teach Money Too Late.png",
+      "sourceSHA256": "dd5d3cef21214294a37cf1f58b6a64cd4c27079174c282d3bc008bef5f6ec0fe",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-civic-design-failure",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/civic-design-failure-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 33086,
+          "sha256": "6803f501007bfac9b29e01477e9fc218368d80755e4bd44a70ee7233090b133d"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/civic-design-failure-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 72994,
+          "sha256": "d119ac472dee63ac4267ef39afac07cf8955ba504ffce65edc9b7078543e49ef"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/civic-design-failure-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 130694,
+          "sha256": "489587db0f242cb79b54725f66e1c587d1788e1839190405cd62ebfb024a2ff5"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/civic-design-failure-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 181526,
+          "sha256": "0981c8a14d6501f33b6f70299e2479153c9f3ddbd374ac07b960529810eba0d4"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/civic-design-failure-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "d119ac472dee63ac4267ef39afac07cf8955ba504ffce65edc9b7078543e49ef"
+    },
+    {
+      "essay": "compounding-bad-luck",
+      "title": "Compounding Bad Luck Is Expensive for You Too",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A compass surrounded by shipping, solar panels, transport and energy infrastructure",
+      "source": "Compounding Bad Luck Is Expensive for You Too.png",
+      "sourceSHA256": "7fca421240bb386bea198b4927d5db96a586b88876837ba2ca27c68dd3ef2987",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-compounding-bad-luck",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/compounding-bad-luck-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 38168,
+          "sha256": "3255f4fe98e218743e3e2d34957d43ee23b0147fca002840bb2c1c9e915acf93"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/compounding-bad-luck-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 92204,
+          "sha256": "51c41e4867c8875d472ff7ddac3fe6d1b3be1b4b7f9b2bdd1dd9c3390634eb9d"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/compounding-bad-luck-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 175018,
+          "sha256": "c7a920305dd30fcb26b1ebe1c2c535638dfa5ee5e162d09c3cd815c510f69db5"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/compounding-bad-luck-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 256666,
+          "sha256": "44739c7e0b421e88fcd5d37d8cb111542a565570cd5a59e1901ab6f3f2910805"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/compounding-bad-luck-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "51c41e4867c8875d472ff7ddac3fe6d1b3be1b4b7f9b2bdd1dd9c3390634eb9d"
     },
     {
       "essay": "real-systems-incentives",
-      "source": "ChatGPT Image Mar 21, 2026, 11_48_19 AM.png",
-      "asset": "assets/landing-prototype/field-guide-incentives.webp",
-      "alt": "Compass illustration connecting shipping, retail shelves, and shopping data",
-      "confidence": "medium",
-      "evidence": "Prior prototype selection. Retail, logistics and measurement match the essay. No publication record verifies the pairing.",
-      "width": 1000,
-      "height": 667,
-      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/ChatGPT Image Mar 21, 2026, 11_48_19 AM.png",
-      "association": "inferred",
-      "editorialConfirmation": "pending",
-      "assetSHA256": "458c5f84a37ee59b76ef1d35157ebe0657681fababccc360884656bed4e81850",
-      "imageId": "IMG-040"
+      "title": "What Real Systems Taught Me About Incentives",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A compass connecting shipping, retail shelves and shopping data",
+      "source": "What Real Systems Taught Me About Incentives.png",
+      "sourceSHA256": "4591382aec4049a7c39c5d495a9770d6deed65e25d4d5b12b71e52211bbe7a33",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-real-systems-incentives",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/real-systems-incentives-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 42464,
+          "sha256": "187413b37c6c24813c9b08578c5d2497a7b8dbc772d1535ac66fe787e28b80ab"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/real-systems-incentives-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 97358,
+          "sha256": "93e9efbc152718efe00f597e095febbf6a4936776f3d55b6a4f923a15b413197"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/real-systems-incentives-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 173278,
+          "sha256": "94ab730bf4a039646c6a597759f0d6c5774e847fbc728819b7ec55476ffefadb"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/real-systems-incentives-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 240746,
+          "sha256": "84cd246642c7c04574a5626b13dc1ca70ac8ed94fe15396d423cf1d5cdd48533"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/real-systems-incentives-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "93e9efbc152718efe00f597e095febbf6a4936776f3d55b6a4f923a15b413197"
     },
     {
-      "essay": "the-future-of-work-is-a-design-problem",
-      "source": "part-4-1-AI/ch-4-6.png",
-      "asset": "assets/landing-prototype/field-guide-work.webp",
-      "alt": "Golden compass between traditional workshops and a network of people working together",
-      "confidence": "low",
-      "evidence": "Prior prototype selection only. The chapter filename points toward another arc; workshops and participation are thematic, not provenance. Keep pending review.",
-      "width": 1000,
-      "height": 563,
-      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/part-4-1-AI/ch-4-6.png",
-      "association": "inferred",
-      "editorialConfirmation": "pending",
-      "assetSHA256": "b30c8491e16ffa42a3563905bcb3359412ada97f0e33bebdd7f672210ea2dc2f",
-      "imageId": "IMG-066"
+      "essay": "building-infrastructure",
+      "title": "This Summer, We're Building Infrastructure",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A compass surrounded by students planning, making and presenting projects",
+      "source": "This Summer, We're Building Infrastructure.png",
+      "sourceSHA256": "6e234961ae5941d1076604237497788e42e83c25b4a2abc465680dceece397bd",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-building-infrastructure",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/building-infrastructure-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 54444,
+          "sha256": "01632d09f46cd59c38a478b83b30d60eb694da67bb9ea07e5852cdbf43e6d7c3"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/building-infrastructure-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 131198,
+          "sha256": "4f2baa8cbdc464bd499ffa0bdc3839e35891bf3d7ac87f2f9004caf5b19113ec"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/building-infrastructure-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 259658,
+          "sha256": "a38b0d18d14b609c5dce58a14264b3dd64620fa9e00d99c34e17fcbf265feb9a"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/building-infrastructure-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 383332,
+          "sha256": "0e30f4fa27390cb706f5577d12768151c9392c5df6de96ee511e9645d2a58edd"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/building-infrastructure-800.webp",
+      "width": 800,
+      "height": 533,
+      "assetSHA256": "4f2baa8cbdc464bd499ffa0bdc3839e35891bf3d7ac87f2f9004caf5b19113ec"
+    },
+    {
+      "essay": "the-misaligned-compass",
+      "title": "The Misaligned Compass",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A blue compass on a white background",
+      "source": "The Misaligned Compass.png",
+      "sourceSHA256": "97751a3aa61d1010bd8eda3ca99f62864cd7598a31177f662613147224710e6a",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-the-misaligned-compass",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/the-misaligned-compass-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 14232,
+          "sha256": "87129722e6b5f0c8190968acc2949f31a1680ec903d7660da1d5f8224be8559f"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-misaligned-compass-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 31666,
+          "sha256": "7f4b4a1c666b6dc0a800787475524724b5aaeda0e9156cfad5a0dc2840ca258b"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-misaligned-compass-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 57784,
+          "sha256": "d43ce530fe08b78a1f61089350bcaccc5e3ee3342b9fea3bc6b939ca4a3b530f"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-misaligned-compass-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 85926,
+          "sha256": "640d09a73b5107299e2ca2403b157b123f998c0d9846418158009456de87af2a"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/the-misaligned-compass-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "7f4b4a1c666b6dc0a800787475524724b5aaeda0e9156cfad5a0dc2840ca258b"
+    },
+    {
+      "essay": "debt-slavery-treasury",
+      "title": "Debt, Slavery, and the Treasury",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A gold pocket compass with a blue face on a white background",
+      "source": "Debt, Slavery, and the Treasury.png",
+      "sourceSHA256": "742dda39bda7404490e9adc57a09077e7e7f986d578f97ceb83636cbd54ea181",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-debt-slavery-treasury",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/debt-slavery-treasury-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 15622,
+          "sha256": "870d4f32991ace17854950996643593e58365a203f0f4eafd60479b0d596cf69"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/debt-slavery-treasury-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 36954,
+          "sha256": "016857948294bd6901f8b6c184dee4cf494413f921ed87bccd7ce14d11662f08"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/debt-slavery-treasury-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 70700,
+          "sha256": "5f98ad4ebbdedf50a399515908b306e0ec631e2980a4479084193c3eb6a75913"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/debt-slavery-treasury-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 107372,
+          "sha256": "25aaf825ef2a3d19bb10bae369324acfbcbf6afc39e3fecf3b415f8a86cfb4a9"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/debt-slavery-treasury-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "016857948294bd6901f8b6c184dee4cf494413f921ed87bccd7ce14d11662f08"
+    },
+    {
+      "essay": "why-roman-law-still-runs-the-world",
+      "title": "Why Roman Law Still Runs the World",
+      "titleAliases": [
+        "The Contract You Already Signed - Roman Law, Debt, and Power"
+      ],
+      "titleMatchEvidence": "Exact subtitle in the original source h2: The Contract You Already Signed | Roman Law, Debt, and Power.",
+      "alt": "A tilted gold pocket compass with a dark blue face",
+      "source": "The Contract You Already Signed - Roman Law, Debt, and Power.png",
+      "sourceSHA256": "9fc7d8ed3f2f217f43e6b9df9797a05cf8f18ac36f36f1c044f1bb93224ff615",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Exact subtitle in the original source h2: The Contract You Already Signed | Roman Law, Debt, and Power.",
+      "imageId": "hero-why-roman-law-still-runs-the-world",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/why-roman-law-still-runs-the-world-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 14136,
+          "sha256": "f7da4d3d040aeed903be75d70ca0bfde7f17017dd252b4adf3b29e332e6db5be"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/why-roman-law-still-runs-the-world-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 30398,
+          "sha256": "f7f0dde8a66ff37c9f513764e4bbf547250180f4b8b3e3bbb21a6f12050153ef"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/why-roman-law-still-runs-the-world-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 54276,
+          "sha256": "be12cf8354465415e06a39ab6714abf0d52657beedc39448b9d27ea110376377"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/why-roman-law-still-runs-the-world-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 78352,
+          "sha256": "c2c774a191b28e89f370a44e77cbffb8ca6a11dc8e8bce37fc392b2d6a276d10"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/why-roman-law-still-runs-the-world-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "f7f0dde8a66ff37c9f513764e4bbf547250180f4b8b3e3bbb21a6f12050153ef"
+    },
+    {
+      "essay": "ai-is-not-about-us",
+      "title": "AI: This Isn’t About Us",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A gold compass within orbital paths between a glowing sun and a dark eclipse",
+      "source": "AI - This Isn’t About Us.png",
+      "sourceSHA256": "c1dea5fbbf97a88aa04edfeabc29c76089c0d67b466d81680ec17693b3c75c88",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-ai-is-not-about-us",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/ai-is-not-about-us-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 15634,
+          "sha256": "f9fbbb302dd497cbe0093d6b3f359d0e588e3c5742e27f95e6e8cc7ec4a7e2e3"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/ai-is-not-about-us-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 42866,
+          "sha256": "23b89763ec562b26586a5bd23828aeeffa6901d979323f6ba6375fa17efbefc8"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/ai-is-not-about-us-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 92104,
+          "sha256": "f4d636c90f02777664b386a0280b9eab74b320bb9ed974380927d1eb2b411b86"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/ai-is-not-about-us-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 149222,
+          "sha256": "2dc51eae046e221a96a9507eb528ff3465888b489a82f42c7c08f4c9958401a6"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/ai-is-not-about-us-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "23b89763ec562b26586a5bd23828aeeffa6901d979323f6ba6375fa17efbefc8"
+    },
+    {
+      "essay": "schools-built-for-a-different-economy",
+      "title": "Schools Were Built for a Different Economy",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A gold compass between a warm classroom and a blue network with a human silhouette",
+      "source": "Schools Were Built for a Different Economy.png",
+      "sourceSHA256": "036b6022ce3114df24e187f9b1e78331fcd2b6ec5db7b3e4ea3cb8d5e5166771",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-schools-built-for-a-different-economy",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/schools-built-for-a-different-economy-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 27558,
+          "sha256": "6166f31d8586ed4c6e87d26c8b8f708daab726d3a5616c511618272341d485c6"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/schools-built-for-a-different-economy-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 82836,
+          "sha256": "51a1aa718303564f89472974791f43dac5be986f9d93cd118aeb953e4daf655b"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/schools-built-for-a-different-economy-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 192514,
+          "sha256": "550ecd5776d6c259b4e2e7a6acba118a0ee28aaa2bb0edee38f54634e7b406d6"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/schools-built-for-a-different-economy-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 314864,
+          "sha256": "5ff3e3e0a04c51894e572b3af9b618af97e8056b1f7f59a571873b048883d17c"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/schools-built-for-a-different-economy-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "51a1aa718303564f89472974791f43dac5be986f9d93cd118aeb953e4daf655b"
     },
     {
       "essay": "learning-labs-what-education-becomes-after-ai",
-      "source": "part-4-1-AI/ChatGPT Image May 16, 2026, 05_10_38 PM.png",
-      "asset": "assets/field-guide/learning-labs.webp",
-      "alt": "Illustrated Learning Labs diagram with a compass, learning environments, and a cyclical learning process",
-      "confidence": "high",
-      "evidence": "Image contains the Learning Labs title and matches the source publication date of May 16, 2026. Content association is strong; original publication usage and editorial approval remain unconfirmed.",
-      "width": 1200,
-      "height": 675,
-      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/part-4-1-AI/ChatGPT Image May 16, 2026, 05_10_38 PM.png",
-      "association": "inferred",
-      "editorialConfirmation": "pending",
-      "assetSHA256": "52445de43e012c4f82171fa44a8b45cb8d489f0db42f04219841dd1ce9434abc",
-      "imageId": "IMG-057"
+      "title": "Learning Labs: What Education Becomes After AI",
+      "titleAliases": [
+        "What Education Becomes After AI - Learning Labs"
+      ],
+      "titleMatchEvidence": "Same two title clauses in reversed order; LinkedIn-Master.pdf and its article URL confirm the order.",
+      "alt": "A gold compass between sunlit buildings and a connected blue city",
+      "source": "What Education Becomes After AI - Learning Labs.png",
+      "sourceSHA256": "d08b4265a5fb3da0725a669a54cd82a7d13a6c6a7081091999b3474585c42449",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Same two title clauses in reversed order; LinkedIn-Master.pdf and its article URL confirm the order.",
+      "imageId": "hero-learning-labs-what-education-becomes-after-ai",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/learning-labs-what-education-becomes-after-ai-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 29992,
+          "sha256": "3b6ef05336d906c76fe1992f80bdd82472cafe5dd323ab784fda2c743d2b07a1"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/learning-labs-what-education-becomes-after-ai-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 83216,
+          "sha256": "fb9c1113a0800644903442123c0516721a6458d38111a7fc60c36299399fcd33"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/learning-labs-what-education-becomes-after-ai-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 180882,
+          "sha256": "54bbee2351dc82e2c3721eedbfccf59435f6aec602243c654a25aaa5c44421f4"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/learning-labs-what-education-becomes-after-ai-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 285204,
+          "sha256": "bebd0d38aa6292105f28765e4c59aa899ad1ea1d6d08194e06c50a7aec61997c"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/learning-labs-what-education-becomes-after-ai-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "fb9c1113a0800644903442123c0516721a6458d38111a7fc60c36299399fcd33"
+    },
+    {
+      "essay": "what-systems-literacy-looks-like-at-10",
+      "title": "What Systems Literacy Looks Like at 10",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A simple gold compass between a sunlit study and a network of learning symbols",
+      "source": "What Systems Literacy Looks Like at 10.png",
+      "sourceSHA256": "ecebe6749362e7571abd1cc43cc88c2c979e1e62ed351a67d3de4397756fb189",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-what-systems-literacy-looks-like-at-10",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/what-systems-literacy-looks-like-at-10-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12500,
+          "sha256": "56697ad7fb16c331d7b85ef7b39332133471d21f20f849f4ade5bc3e855bb852"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-systems-literacy-looks-like-at-10-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 33218,
+          "sha256": "290dde7f510e5a558631b5071e20061a9e8f71933d9a6d066f2f3c0f5ee918cd"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-systems-literacy-looks-like-at-10-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 70468,
+          "sha256": "8b0afcedd7effb6b7489bee9e607a28eef88e152568f68b00c2794d6fe42e8e1"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/what-systems-literacy-looks-like-at-10-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 114138,
+          "sha256": "4ab766d7c8cbdf7172e322c11591eda605981e5898a296912b224f09ac762b43"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/what-systems-literacy-looks-like-at-10-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "290dde7f510e5a558631b5071e20061a9e8f71933d9a6d066f2f3c0f5ee918cd"
+    },
+    {
+      "essay": "why-ai-belongs-inside-financial-literacy",
+      "title": "Why AI Belongs Inside Financial Literacy",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A gold compass between an open book and a student facing a blue digital figure",
+      "source": "Why AI Belongs Inside Financial Literacy.png",
+      "sourceSHA256": "afef7e658ab36bf529f76a6d4d3a851498ceeed14da4743a4e056d7f1344b419",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-why-ai-belongs-inside-financial-literacy",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/why-ai-belongs-inside-financial-literacy-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 24740,
+          "sha256": "f608f43082065a204b83bac5ac21f6cf9142fb084783e0133f2e45ab92af4b40"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/why-ai-belongs-inside-financial-literacy-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 66856,
+          "sha256": "f50759914c5f2673ffb59a8c083b6110bed4a43de7a5abff648cc788246ed64e"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/why-ai-belongs-inside-financial-literacy-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 143490,
+          "sha256": "3eb7abe5a9e5d6d9167f2203b8fc0bdd0eebfe69f34dab99ae4b01be1ed65f83"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/why-ai-belongs-inside-financial-literacy-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 224666,
+          "sha256": "9a9f46e8a91589dcb6dc11e38b2bf481747d2e3f9225c2dd4767a2e665f46309"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/why-ai-belongs-inside-financial-literacy-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "f50759914c5f2673ffb59a8c083b6110bed4a43de7a5abff648cc788246ed64e"
+    },
+    {
+      "essay": "run-the-loop-early",
+      "title": "Run the Loop Early",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A gold compass between groups learning in warm and cool-lit classrooms",
+      "source": "Run the Loop Early.png",
+      "sourceSHA256": "814ba3952a1118753972fe2ae8582109cff0c008862b9028f1e7a5e1d67afeea",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-run-the-loop-early",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/run-the-loop-early-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 30140,
+          "sha256": "4e6a82842a8f091878b8cb640d289cce5cf29b68f2f25ea280ae89674322a8a5"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/run-the-loop-early-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 79178,
+          "sha256": "6c08f1f1dcd78a40b7b3aa595164c58a6b459b0d1cf51f620464cb0fb98c531d"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/run-the-loop-early-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 170718,
+          "sha256": "321e9747806b41af7565f1990ac6230e5a468de10af64e2867a6a4bbee27042a"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/run-the-loop-early-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 272824,
+          "sha256": "82be8fae843d7d9298085563c7b850a360155e59ef01268f1551eb8d3f5324f1"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/run-the-loop-early-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "6c08f1f1dcd78a40b7b3aa595164c58a6b459b0d1cf51f620464cb0fb98c531d"
+    },
+    {
+      "essay": "the-maker-market-is-not-a-presentation",
+      "title": "The Maker Market Is Not a Presentation",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A gold compass between traditional workshops and a network of people working together",
+      "source": "The Maker Market Is Not a Presentation.png",
+      "sourceSHA256": "efc10157302b078e00a09db190dcccaa1c73d9c3e95526cdccb40f7aef3eacd4",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-the-maker-market-is-not-a-presentation",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/the-maker-market-is-not-a-presentation-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 35908,
+          "sha256": "8089c292b6f55ffc889d1dc5122d407a1ea3e763fd499f269ee3553f92822d2c"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-maker-market-is-not-a-presentation-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 101086,
+          "sha256": "525e97c2372d22b25c9a1851f5febafe5c2faeb19374d27381dc0275c202cebb"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-maker-market-is-not-a-presentation-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 220058,
+          "sha256": "92f8cd285083a3fb8f64a1004dd91dd6be03d48fb398ea64af56b3c5d4454410"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-maker-market-is-not-a-presentation-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 354042,
+          "sha256": "bf425c2ca8ef97fc4e09045cff04f658703459f66311d0d23d1825319b470ff1"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/the-maker-market-is-not-a-presentation-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "525e97c2372d22b25c9a1851f5febafe5c2faeb19374d27381dc0275c202cebb"
+    },
+    {
+      "essay": "the-money-club-as-a-deployable-education-system",
+      "title": "The Money Club as a Deployable Education System",
+      "titleAliases": [
+        "The-Money-Club.Org as a Deployable Education System"
+      ],
+      "titleMatchEvidence": "Same title with the organization styled as its domain; original source names The-Money-Club.org.",
+      "alt": "An antique compass in an open wooden box on a pale background",
+      "source": "The-Money-Club.Org as a Deployable Education System.png",
+      "sourceSHA256": "3cfcd52e2e4468ed22aa704c6d6cc5a194e8f7d9dc58170be64b4e9bb72481f4",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Same title with the organization styled as its domain; original source names The-Money-Club.org.",
+      "imageId": "hero-the-money-club-as-a-deployable-education-system",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/the-money-club-as-a-deployable-education-system-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12138,
+          "sha256": "4c5d7dac5ec0aed4657d65cd591a9324e7226b18c217c7aed6464dec165dfbdf"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-money-club-as-a-deployable-education-system-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 29190,
+          "sha256": "9e9c72782b577e9c5aba31aacd62f34526311a09d01b16f2dddaff3c76aaa1e2"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-money-club-as-a-deployable-education-system-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 58266,
+          "sha256": "839e0234f65eeacc6e12a27174ff5a8b1c65d3d4e067a02db69a8e609ea6586e"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-money-club-as-a-deployable-education-system-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 90422,
+          "sha256": "b10050c6af93ad108a8e15e4b7dd84afdf298eb883ed51cbe69d9a4009771e1e"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/the-money-club-as-a-deployable-education-system-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "9e9c72782b577e9c5aba31aacd62f34526311a09d01b16f2dddaff3c76aaa1e2"
+    },
+    {
+      "essay": "from-friction-to-first-test",
+      "title": "From Friction to First Test",
+      "titleAliases": [
+        "From Friction to First Test, The-Money-Club.Org"
+      ],
+      "titleMatchEvidence": "Original title with the publication name appended; master PDF article URL confirms the suffix.",
+      "alt": "An open brass field compass with its lid raised",
+      "source": "From Friction to First Test, The-Money-Club.Org.png",
+      "sourceSHA256": "f1666d1a8c3d4fd8a205e3f3d052ecf568eceb64dfd7405b84c8d43c1e0096da",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original title with the publication name appended; master PDF article URL confirms the suffix.",
+      "imageId": "hero-from-friction-to-first-test",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/from-friction-to-first-test-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 8952,
+          "sha256": "26b3692453134db3f8f6d8204143f41fdc8fe98aa778bc47cb70f9ca2b00416b"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/from-friction-to-first-test-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 19906,
+          "sha256": "c8b4f87f6409c61c0609cf99c424c22ff7e0288801800893acb4d509727b6413"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/from-friction-to-first-test-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 37328,
+          "sha256": "7679bdad6c4f332c8e9dbd88b42ce8b0738d84e048a544fbcaaa5bd097b96557"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/from-friction-to-first-test-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 55484,
+          "sha256": "50257f6fd488fdfb427a6182ab9a8d4e11e81412ec573b1e805d00eb65eb4652"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/from-friction-to-first-test-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "c8b4f87f6409c61c0609cf99c424c22ff7e0288801800893acb4d509727b6413"
+    },
+    {
+      "essay": "shopify-for-youth-programs",
+      "title": "Shopify for Youth Programs",
+      "titleAliases": [
+        "Shopify for Youth Programs, The-Money-Club.Org"
+      ],
+      "titleMatchEvidence": "Original title with the publication name appended; master PDF article URL confirms the suffix.",
+      "alt": "A transparent baseplate compass with a black cord on a pale background",
+      "source": "Shopify for Youth Programs, The-Money-Club.Org.png",
+      "sourceSHA256": "466f369d307a8c3d9e8859897275ff8fb793e307568d28cff39d67ed4fcfd52f",
+      "originalWidth": 752,
+      "originalHeight": 422,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original title with the publication name appended; master PDF article URL confirms the suffix.",
+      "imageId": "hero-shopify-for-youth-programs",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/shopify-for-youth-programs-480.webp",
+          "width": 480,
+          "height": 269,
+          "bytes": 11302,
+          "sha256": "e6a8a1e8035fd7c266403378bd552adf3c55f833d5ce3e96ad21136394bbeb83"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/shopify-for-youth-programs-752.webp",
+          "width": 752,
+          "height": 422,
+          "bytes": 23708,
+          "sha256": "d7caca44d8852e1486ae449fd2fee1378df76dda65e373e693ef7d813c458297"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/shopify-for-youth-programs-752.webp",
+      "width": 752,
+      "height": 422,
+      "assetSHA256": "d7caca44d8852e1486ae449fd2fee1378df76dda65e373e693ef7d813c458297"
+    },
+    {
+      "essay": "closed-loops-why-communities-leak-value",
+      "title": "Closed Loops: Why Communities Leak Value",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "An antique brass compass mounted in a circular stand",
+      "source": "Closed Loops - Why Communities Leak Value.png",
+      "sourceSHA256": "490368524c704a3bfdfb69d2585141d70fb2acf3b09176593292ea6684eb11d8",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-closed-loops-why-communities-leak-value",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/closed-loops-why-communities-leak-value-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 13306,
+          "sha256": "c5f95c0dcd40bb107b11c636e9663aadc0b0447de783bc5e04f044997c549c96"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/closed-loops-why-communities-leak-value-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 30718,
+          "sha256": "a61c60781bb3bdae9f0d3dc9a39a2ba131a9c582e8e1164ccdb3ded367dc4e7f"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/closed-loops-why-communities-leak-value-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 58188,
+          "sha256": "e48775b9225de4c2527d368d3e45b87b682ce1e6a91c136bafb43aa1e190c21d"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/closed-loops-why-communities-leak-value-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 87248,
+          "sha256": "95938e8ea8cabb7a34cd0ebf2bd752163185af827b84ab230a53e04818f068d7"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/closed-loops-why-communities-leak-value-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "a61c60781bb3bdae9f0d3dc9a39a2ba131a9c582e8e1164ccdb3ded367dc4e7f"
+    },
+    {
+      "essay": "the-future-of-work-is-a-design-problem",
+      "title": "The Future of Work Is a Design Problem",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A dark mechanical compass mounted upright on a pale background",
+      "source": "The Future of Work Is a Design Problem.png",
+      "sourceSHA256": "bab1032b6c90b91a53e8cb30278748d3f0593b9948232717d69fd52e13cf36c6",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-the-future-of-work-is-a-design-problem",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/the-future-of-work-is-a-design-problem-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 10050,
+          "sha256": "751873e391130e17ad7bbeb468d1a6423acd8febec495ad0282c169007fd7e7d"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-future-of-work-is-a-design-problem-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 24778,
+          "sha256": "b2c1535e7332f402ba24ee1a04d5156f801ca6dda8f912c3f642e1802b20c2cf"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-future-of-work-is-a-design-problem-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 48968,
+          "sha256": "87f9d6a56e3b0bfe46fcc2757cbba6c0c2a9f9b3a3d171fef6544671df0ea23c"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/the-future-of-work-is-a-design-problem-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 76348,
+          "sha256": "4aaa62d8a0090db366fe1ffaa85eb22481d1d0fd9f7dd33571b709abc842abe1"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/the-future-of-work-is-a-design-problem-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "b2c1535e7332f402ba24ee1a04d5156f801ca6dda8f912c3f642e1802b20c2cf"
+    },
+    {
+      "essay": "dignity-is-a-systems-output",
+      "title": "The Conditions of Dignity Are a Systems Output",
+      "titleAliases": [],
+      "titleMatchEvidence": "Original essay title matches after case, punctuation and whitespace normalization.",
+      "alt": "A handheld GPS navigation device on a pale background",
+      "source": "The Conditions of Dignity Are a Systems Output.png",
+      "sourceSHA256": "e5be1ea0386097b68b0d99dc54c6b4c204341b9dc9a71a2810ad7616b0cc1634",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. Original essay title matches after case, punctuation and whitespace normalization.",
+      "imageId": "hero-dignity-is-a-systems-output",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/dignity-is-a-systems-output-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 4396,
+          "sha256": "5474930f4756e2e7b8af2f6734d3f2d585a6b9196077c7cd6c658088a168e456"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/dignity-is-a-systems-output-800.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 10438,
+          "sha256": "708653b1d615c2c7d340d1712bd5ef2feffdb16a0eec04eba76bb1e798be51b4"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/dignity-is-a-systems-output-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 19434,
+          "sha256": "d3b88179b572fd06cfe476e6283b8a3da335df48c6644f5079b80968f48009ce"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/dignity-is-a-systems-output-1600.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 30780,
+          "sha256": "a169b108afb27d6a877c2e5ef799e5223bf4422e77b19108899e89f4219c6348"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/dignity-is-a-systems-output-800.webp",
+      "width": 800,
+      "height": 450,
+      "assetSHA256": "708653b1d615c2c7d340d1712bd5ef2feffdb16a0eec04eba76bb1e798be51b4"
     }
-  ]
+  ],
+  "collectionAudit": {
+    "matches": [
+      {
+        "essay": "what-do-the-wealthy",
+        "source": "What Do the Wealthy, the Sun, and Popular Kids Have in Common.png"
+      },
+      {
+        "essay": "baseball-bats",
+        "source": "Baseball Bats and Dominance Hierarchies.png"
+      },
+      {
+        "essay": "medium-is-the-message",
+        "source": "Why is the Medium the Message.png"
+      },
+      {
+        "essay": "we-behave-like-ants",
+        "source": "We Behave Like Ants - Feedback Loops and Collective Failure.png"
+      },
+      {
+        "essay": "what-does-it-all-mean",
+        "source": "What Does It All Mean.png"
+      },
+      {
+        "essay": "if-luck-is-structural",
+        "source": "If Luck Is Structural, What Do We Teach Our Kids.png"
+      },
+      {
+        "essay": "civic-design-failure",
+        "source": "Civic Design Failure - Why We Teach Money Too Late.png"
+      },
+      {
+        "essay": "compounding-bad-luck",
+        "source": "Compounding Bad Luck Is Expensive for You Too.png"
+      },
+      {
+        "essay": "real-systems-incentives",
+        "source": "What Real Systems Taught Me About Incentives.png"
+      },
+      {
+        "essay": "building-infrastructure",
+        "source": "This Summer, We're Building Infrastructure.png"
+      },
+      {
+        "essay": "the-misaligned-compass",
+        "source": "The Misaligned Compass.png"
+      },
+      {
+        "essay": "debt-slavery-treasury",
+        "source": "Debt, Slavery, and the Treasury.png"
+      },
+      {
+        "essay": "why-roman-law-still-runs-the-world",
+        "source": "The Contract You Already Signed - Roman Law, Debt, and Power.png"
+      },
+      {
+        "essay": "ai-is-not-about-us",
+        "source": "AI - This Isn’t About Us.png"
+      },
+      {
+        "essay": "schools-built-for-a-different-economy",
+        "source": "Schools Were Built for a Different Economy.png"
+      },
+      {
+        "essay": "learning-labs-what-education-becomes-after-ai",
+        "source": "What Education Becomes After AI - Learning Labs.png"
+      },
+      {
+        "essay": "what-systems-literacy-looks-like-at-10",
+        "source": "What Systems Literacy Looks Like at 10.png"
+      },
+      {
+        "essay": "why-ai-belongs-inside-financial-literacy",
+        "source": "Why AI Belongs Inside Financial Literacy.png"
+      },
+      {
+        "essay": "run-the-loop-early",
+        "source": "Run the Loop Early.png"
+      },
+      {
+        "essay": "the-maker-market-is-not-a-presentation",
+        "source": "The Maker Market Is Not a Presentation.png"
+      },
+      {
+        "essay": "the-money-club-as-a-deployable-education-system",
+        "source": "The-Money-Club.Org as a Deployable Education System.png"
+      },
+      {
+        "essay": "from-friction-to-first-test",
+        "source": "From Friction to First Test, The-Money-Club.Org.png"
+      },
+      {
+        "essay": "shopify-for-youth-programs",
+        "source": "Shopify for Youth Programs, The-Money-Club.Org.png"
+      },
+      {
+        "essay": "closed-loops-why-communities-leak-value",
+        "source": "Closed Loops - Why Communities Leak Value.png"
+      },
+      {
+        "essay": "the-future-of-work-is-a-design-problem",
+        "source": "The Future of Work Is a Design Problem.png"
+      },
+      {
+        "essay": "dignity-is-a-systems-output",
+        "source": "The Conditions of Dignity Are a Systems Output.png"
+      }
+    ],
+    "missing": [],
+    "duplicates": [],
+    "unmatched": [
+      {
+        "source": "Maiden Voyage, The-Money-Club.Org.png",
+        "reason": "No corresponding source essay in the preserved 26-essay inventory; not assigned or published."
+      }
+    ],
+    "supportingFiles": [
+      "Image-Sources.csv"
+    ]
+  },
+  "optimization": {
+    "format": "webp",
+    "quality": 85,
+    "effort": 6,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "crop": false,
+    "enlarge": false,
+    "sharp": "0.34.2"
+  }
 }

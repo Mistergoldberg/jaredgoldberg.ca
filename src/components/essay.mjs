@@ -1,3 +1,4 @@
+import {essayImage} from '../content/editorial-images.mjs';
 import {readFileSync} from 'node:fs';
 import {essayEntry,guide} from './field-guide.mjs';
 import {escapeHTML as e,image,projectGrid,essayGrid,contact,page} from './editorial.mjs';
@@ -32,7 +33,15 @@ export function essayPage(source,entry) {
   const date=new Date(essay.schema.datePublished+'T12:00:00Z').toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
   const headings=[...essay.body.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map(m=>m[1]);
   const ids=[...essay.body.matchAll(/<section id="([^"]+)"/g)].map(m=>m[1]).slice(1);
-  const illustration={...entry,src:'/assets/landing-prototype/'+entry.image};
+  const illustration=essayImage(entry.slug,'hero');
   const body=`<article class="longform"><header class="essay-hero wrap"><div class="essay-hero-copy stack"><p class="eyebrow">${e(entry.category)}</p>${arc?`<p class="essay-hero-series"><a href="/writing/#${arc.id}">${e(arc.title)}</a> · ${inventory.orderWithinArc} of ${arc.slugs.length}</p>`:''}<h1>${essay.title}</h1><p class="essay-deck">${e(entry.summary)}</p><p class="essay-meta"><span>By ${e(essay.schema.author.name)}</span><time datetime="${e(essay.schema.datePublished)}">${date}</time><span>${essay.readingMinutes} min read</span></p></div><figure class="essay-hero-image">${image(illustration,{eager:true})}</figure></header><div class="essay-layout wrap"><aside class="essay-aside"><p class="eyebrow">In this essay</p><nav aria-label="On this page"><ol>${headings.map((h,i)=>`<li><a href="#${ids[i]}">${splitHeading(h).label}</a></li>`).join('')}</ol></nav><p class="essay-series">${e(essay.schema.isPartOf?.name||'From the field guide')}</p></aside><div class="essay-reading"><div class="essay-body">${quietEssayHeadings(essay.body)}</div><nav class="essay-continuation" aria-label="Essay series">${essay.continuation}</nav></div></div></article>${relation?projectGrid({ids:relation.projects,focused:relation.projects.length===1,introduction:relation.introduction}):projectGrid({compact:true})}${relation?essayGrid(relation.relatedWriting.map(essayEntry),{illustrated:false}):essayGrid(writing.filter(w=>w.slug!==entry.slug))}${contact()}`;
   return page({title:essay.title+' | Jared Goldberg',path:`/writing/${entry.slug}/`,body,originalMetadata:essay.metadata});
+}
+
+// Media-only adapter: the 25 unconverted essays retain their existing template and prose.
+export function addLegacyEssayHero(source,slug){
+  if(!/<main class="wiki-main">/.test(source))throw new Error('Unknown legacy essay shell: '+slug);
+  const title=/<h1 class="essay-title">[\s\S]*?<\/h1>/g;
+  if([...source.matchAll(title)].length!==1)throw new Error('Expected one essay title: '+slug);
+  return source.replace(title,heading=>heading+`<figure class="legacy-essay-hero">${image(essayImage(slug,'legacy'),{eager:true})}</figure>`).replace('</head>','<link rel="stylesheet" href="/assets/css/editorial-images.css"></head>');
 }
