@@ -490,7 +490,7 @@
       "imageId": "hero-civic-design-failure",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -535,7 +535,7 @@
       "imageId": "hero-compounding-bad-luck",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -580,7 +580,7 @@
       "imageId": "hero-real-systems-incentives",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -669,7 +669,7 @@
       "imageId": "hero-the-misaligned-compass",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -713,7 +713,7 @@
       "imageId": "hero-debt-slavery-treasury",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true

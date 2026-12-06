@@ -2,7 +2,7 @@
 
 Baseline: a53bf24. All original source files, dates, metadata, citations, section IDs and published URLs are preserved. Generated output alone adopts the accepted essay template.
 
-11 passed; 15 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
+16 passed; 10 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
 
 | Essay | Batch | Status | Source structures | Evidence / outstanding reason |
 |---|---|---|---|---|
@@ -12,12 +12,12 @@ Baseline: a53bf24. All original source files, dates, metadata, citations, sectio
 | [We Behave Like Ants: Feedback Loops and Collective Failure](https://jaredgoldberg.ca/writing/we-behave-like-ants/) | 02-foundations | passed | 7 h2, 2 ul | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
 | [What Does It All Mean?](https://jaredgoldberg.ca/writing/what-does-it-all-mean/) | 02-foundations | passed | 6 h2 | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
 | [If Luck Is Structural, What Do We Teach Our Kids?](https://jaredgoldberg.ca/writing/if-luck-is-structural/) | 00-accepted | passed-01D | 7 h2 | Accepted template baseline |
-| [Civic Design Failure: Why We Teach Money Too Late](https://jaredgoldberg.ca/writing/civic-design-failure/) | 03-civic-and-obligation | pending | 6 h2, 1 ul | Awaiting batch preservation and browser validation |
-| [Compounding Bad Luck Is Expensive for You Too](https://jaredgoldberg.ca/writing/compounding-bad-luck/) | 03-civic-and-obligation | pending | 6 h2 | Awaiting batch preservation and browser validation |
-| [What Real Systems Taught Me About Incentives](https://jaredgoldberg.ca/writing/real-systems-incentives/) | 03-civic-and-obligation | pending | 6 h2, 5 ul | Awaiting batch preservation and browser validation |
+| [Civic Design Failure: Why We Teach Money Too Late](https://jaredgoldberg.ca/writing/civic-design-failure/) | 03-civic-and-obligation | passed | 6 h2, 1 ul | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
+| [Compounding Bad Luck Is Expensive for You Too](https://jaredgoldberg.ca/writing/compounding-bad-luck/) | 03-civic-and-obligation | passed | 6 h2 | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
+| [What Real Systems Taught Me About Incentives](https://jaredgoldberg.ca/writing/real-systems-incentives/) | 03-civic-and-obligation | passed | 6 h2, 5 ul | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
 | [This Summer, We're Building Infrastructure](https://jaredgoldberg.ca/writing/building-infrastructure/) | 01-representative | passed | 8 h2, 2 a | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
-| [The Misaligned Compass](https://jaredgoldberg.ca/writing/the-misaligned-compass/) | 03-civic-and-obligation | pending | 9 h2 | Awaiting batch preservation and browser validation |
-| [Debt, Slavery, and the Treasury](https://jaredgoldberg.ca/writing/debt-slavery-treasury/) | 03-civic-and-obligation | pending | 9 h2 | Awaiting batch preservation and browser validation |
+| [The Misaligned Compass](https://jaredgoldberg.ca/writing/the-misaligned-compass/) | 03-civic-and-obligation | passed | 9 h2 | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
+| [Debt, Slavery, and the Treasury](https://jaredgoldberg.ca/writing/debt-slavery-treasury/) | 03-civic-and-obligation | passed | 9 h2 | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
 | [Why Roman Law Still Runs the World](https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/) | 01-representative | passed | 10 h2 | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
 | [AI: This Isn’t About Us](https://jaredgoldberg.ca/writing/ai-is-not-about-us/) | 04-learning | pending | 4 h2 | Awaiting batch preservation and browser validation |
 | [Schools Were Built for a Different Economy](https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/) | 01-representative | passed | 6 h2, 1 cite, 2 ul | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |

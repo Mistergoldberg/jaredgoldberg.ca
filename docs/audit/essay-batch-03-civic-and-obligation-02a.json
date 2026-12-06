@@ -1,0 +1,77 @@
+{
+  "batch": "03-civic-and-obligation",
+  "results": [
+    {
+      "slug": "civic-design-failure",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "compounding-bad-luck",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "real-systems-incentives",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "the-misaligned-compass",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 9,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "debt-slavery-treasury",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 9,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    }
+  ],
+  "browserErrors": [],
+  "externalLinks": []
+}
