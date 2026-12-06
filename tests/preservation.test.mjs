@@ -243,3 +243,48 @@ test('Maiden Voyage keeps its published project route and explicit image overrid
  assert.ok(built.includes('href="../"'));assert.ok(built.includes('href="../../capital-works/"'));
  assert.ok(built.includes('href="/writing/" aria-current="location"'));assert.ok(built.includes('Proposed investigation'));assert.ok(built.includes('The Money Club'));
 });
+
+test('all four professional accounts preserve prose, metadata, order, fragments and continuations',async()=>{
+ const {professional,extractProfessional,professionalCase}=await import('../src/components/professional.mjs');
+ const records=[professional.featured,...professional.accounts];
+ assert.deepEqual(records.map(r=>r.id),['china','loblaw','walmart','canadian-tire']);
+ for(const record of records){
+  const source=await read(record.source),original=extractProfessional(source),built=await read('dist/'+record.source);
+  const sourceIds=[...source.matchAll(/<section id="([^"]+)"/g)].map(m=>m[1]);
+  for(const id of sourceIds)assert.ok(built.includes(`id="${id}"`),record.id+' #'+id);
+  assert.deepEqual([...built.matchAll(/class="case-section(?: case-section--emphasis)?" id="([^"]+)"/g)].map(m=>m[1]),original.sections.map(s=>s.id));
+  for(const section of original.sections)assert.ok(built.includes(section.body),record.id+' '+section.id);
+  assert.ok(built.includes(original.metadata));assert.equal(built.match(/<title>(.*?)<\/title>/)[1],source.match(/<title>(.*?)<\/title>/)[1]);
+  assert.ok(built.includes('Have a problem to solve?'));
+  if(original.continuation){assert.ok(built.includes(`href="${original.continuation.href}"`));assert.ok(built.includes(original.continuation.title));}
+  for(const other of records)assert.ok(built.includes(`href="${other.path}"`));
+  assert.ok(built.includes('href="/about/"'));assert.ok(built.includes('href="/work/"'));
+  if(record.kind==='account'){
+   assert.equal(hash(Buffer.from(source)),record.sourceSHA256);
+   assert.ok(!built.includes('case-hero-image'));assert.ok(built.includes('essay-grid--single'));
+   assert.ok(built.includes(`data-essay-image="${record.relatedWriting[0]}"`));
+   assert.ok(!built.match(/<header class="case-hero[\s\S]*?<\/header>/)[0].includes('$'),'Portfolio responsibility must not become a hero results metric');
+  }
+ }
+ const ct=await read('dist/work/canadian-tire.html');assert.ok(ct.includes('Objectives &amp; ongoing work'));assert.ok(ct.includes("It's to build next-generation planning tools that:"));
+ const loblaw=await read('dist/work/loblaw.html'),walmart=await read('dist/work/walmart.html');
+ assert.ok(loblaw.includes("overseeing a $400 million portfolio across No Name and President's Choice"));assert.ok(walmart.includes('overseeing a $30M in-store media product portfolio'));
+ const original=await read('work/loblaw.html');
+ assert.throws(()=>professionalCase(original,{...professional.accounts[0],sections:[...professional.accounts[0].sections].reverse()}),/Unmapped/);
+ assert.throws(()=>extractProfessional(original.replace('<section id="next"','<section id="unexpected"')),/Incomplete/);
+ assert.throws(()=>extractProfessional(original.replace('➡️ Next drop: Walmart</a></h2>','➡️ Next drop: Walmart</a></h2><p>Unmapped prose</p>')),/Unmapped professional continuation/);
+});
+
+test('professional essay connections cite actual source passages without assigning employer imagery',async()=>{
+ const {professional}=await import('../src/components/professional.mjs');
+ const {guide}=await import('../src/components/field-guide.mjs');
+ for(const record of professional.accounts){
+  assert.equal(record.hero,null);assert.equal(record.imageDecision.status,'typography-led');
+  for(const evidence of record.relationshipEvidence){const text=(await read(evidence.source)).replace(/<[^>]*>/g,'');assert.ok(text.includes(evidence.excerpt),record.id+' relationship evidence');}
+  assert.equal(record.relationshipEvidence.length,2);
+  for(const slug of record.relatedWriting)assert.ok(guide.essays.some(e=>e.slug===slug));
+ }
+ assert.equal(guide.essays.length,27);
+ assert.equal(guide.essays.find(e=>e.slug==='maiden-voyage').placementStatus,'proposed');
+ assert.ok(JSON.parse(await read('src/content/about.json')).status.includes('proposals'));
+});

@@ -42,3 +42,7 @@ The China case and professional feature reuse `assets/landing-prototype/photogra
 The existing About portrait is preserved at `assets/jared-profile.png`. Two tracked 360/600px WebP derivatives retain transparency and composition; `src/content/about-assets.json` records source and derivative hashes. `npm run assets:about` regenerates them explicitly. Normal builds verify tracked derivative checksums and require no image tools. About reuses the client-unspecified China photograph with its existing contextual caveat.
 
 Maiden Voyage now has a recovered source and uses the exact user-designated `Maiden-Voyage-The-Money-Club-Org.png`. The older comma-separated filename remains external and untouched with a different hash. An explicit, evidenced filename override resolves the normalized-title collision; it does not weaken default duplicate rejection. The image manifest and current collection audit record that resolution.
+
+## 02C professional imagery
+
+No assets were added or remapped. Loblaw, Walmart and Canadian Tire use typographic heroes because their public sources and reviewed historical/approved records establish no employer-specific photograph with publication rights. Their essay recommendations resolve through the unchanged 27-essay authoritative manifest. China’s existing contextual image remains client-unspecified. See audit/professional-sources-02c.json.

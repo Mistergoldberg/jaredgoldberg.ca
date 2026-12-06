@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-02B, 2026-12-06. About editorial profile and recovered Maiden Voyage are implemented as a review candidate. All 27 essays and original sources remain preserved; new About copy and Maiden Voyage placement are explicitly proposed. Draft PR #1 retained; no merge/deployment authorized.
+Status: JG-REDESIGN-02C, 2026-12-06. All four professional accounts now use the shared editorial template. Source prose, metadata, URLs and continuation links are preserved. The 27-essay collection and 02B proposal states remain intact. Review candidate committed for draft PR #1; no merge, deployment or infrastructure changes authorized.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -34,11 +34,11 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 
 1. New source/content patterns follow PUBLISHING.md; rich media requires real source material and preservation tests before adapter expansion.
 2. Review Maiden Voyage’s proposed Arc IV placement and About’s proposed copy/image pairings before creative acceptance.
-3. Continue professional/photography work only within its separate scope; retain approved editorial design.
+3. Review the completed professional accounts and source-supported essay connections. Photography extensions remain separately scoped.
 
 ## Phase 2 — Extend the site
 
-- Professional index and China case are implemented in 01C. Their direction is accepted; About is implemented in 02B; scope further adaptations to Loblaw, Walmart or Canadian Tire separately; obtain actual intervention/outcome evidence where absent.
+- Professional index and China were implemented in 01C; their direction is accepted. About followed in 02B. All remaining professional accounts are adapted in 02C. Future new claims require source evidence; do not manufacture interventions or outcomes from reflective narratives.
 - Review long-form tables, pull quotes, captions, references and media against real essays. CSS support exists; complex-content visual fixtures remain to be added when required.
 - Finish photography regression coverage (touch/swipe, all image sets, slow-network and physical devices). Preserve its presentation. The curated runtime bundle is versioned; retain external originals and validate physical-device behavior before release.
 - Extend Field Guide selection/filtering beyond the current six themes only when the editorial need warrants it.
@@ -71,3 +71,11 @@ The builder uses `git ls-tree 142a22f` to enumerate the publication baseline; a 
 - Located Maiden Voyage in local project sources and historical branches; source main matches first publication `08b59fe`. Registered it at its existing project URL with proposed Arc IV placement and original project navigation intact.
 - Confirmed the newly designated hero filename, documented the superseded older image and explicit filename collision resolution, and added four responsive derivatives. The inventory now contains 27 images and 106 derivatives.
 - Extended publishing tooling for original project routes, preservation tests and browser validation. See review/02B.md for copy proposals, image evidence, screenshots and review routes.
+
+## Phase 2C — Complete the professional portfolio
+
+- Adapted Loblaw, Walmart and Canadian Tire through the existing professional renderer, with six original content sections each and typography-led heroes. No source prose, metrics or metadata rewritten.
+- Distinguished direct responsibilities, observations, strategic interpretations and objectives through restrained section labels. Portfolio amounts remain oversight statements, and Canadian Tire planning tools remain ongoing goals.
+- Preserved source next-account links, all historical IDs and China’s accepted continuation. Shared professional navigation replaces duplicated site directories.
+- Reviewed both accounts and actual essays before adding illustrated recommendations. Extended the shared card component with a responsive single-card composition, without new image assignments.
+- Validated all four accounts and retained the 27-essay collection, About proposals and proposed Maiden Voyage placement. See PROFESSIONAL-INVENTORY.md and review/02C.md for evidence and screenshots.

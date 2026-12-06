@@ -55,7 +55,7 @@ export async function build(){
     await put(asset.asset,bytes);
   }
   await put('work/index.html',professionalIndex());
-  await put(professional.featured.path.slice(1),professionalCase(await read(professional.featured.source)));
+  for(const account of [professional.featured,...professional.accounts])await put(account.path.slice(1),professionalCase(await read(account.source),account));
   await put('assets/js/field-guide.js',await read('src/scripts/field-guide.js'));
   await cp(resolve(root,'assets/field-guide'),resolve(output,'assets/field-guide'),{recursive:true});
   // Curated, tracked gallery bundle; no dependency on the original untracked workspace.

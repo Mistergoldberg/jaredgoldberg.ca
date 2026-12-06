@@ -1,6 +1,6 @@
 > Current review: [JG-REDESIGN-02A](review/02A.md). The record below is historical; its outstanding design/image questions are superseded by [creative acceptance](CREATIVE-ACCEPTANCE.md) and the authoritative image inventory.
 
-Current candidate: [02B About and Maiden Voyage](review/02B.md).
+Current candidate: [02C complete professional portfolio](review/02C.md). Previous increment: [02B About and Maiden Voyage](review/02B.md).
 
 # Phase 1 review · 2026-12-05
 

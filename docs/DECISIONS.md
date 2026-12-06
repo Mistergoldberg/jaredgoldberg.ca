@@ -94,3 +94,11 @@ Add Work to the single shared navigation dataset so the professional index is di
 About retains every original biographical paragraph and its distinctive title. Three new connective paragraphs and the narrative labels are explicit editorial proposals. Reuse the original portrait and existing client-unspecified China photograph; keep projects and essay imagery in shared components. Replace the copied directory with contextual routes and preserve `#intro`/`#adventure`. The institutional index informed narrative hierarchy and image scale, not a replacement visual system.
 
 Maiden Voyage exists at a published project route, with body identical to first publication `08b59fe`. Extend the publishing registration with an optional existing source path and derive routing from its canonical, rather than duplicating or moving the source. Append its proposed Arc IV placement visibly while retaining original project-series metadata and continuation. The user’s exact new image filename resolves two normalized-title matches with different hashes; record the older file as superseded and untouched. Default ambiguous matching still fails.
+
+## JG-REDESIGN-02C · 2026-12-06
+
+The three remaining professional narratives contain no source imagery and no substantiated employer-specific image association in the approved records or named historical materials. Use typography-led heroes. Keep China’s client-unspecified photograph unchanged. Do not introduce stock photography, private employer material or company logos as documentary evidence.
+
+Extract the real `#next` continuation as a separate source structure; preserve its href and quieted source label. Reject unmapped continuation prose or reordered content sections. Replace `#adventure` with shared cross-account navigation, retaining all source fragments.
+
+Keep original prose and portfolio amounts verbatim. Labels clarify source claim types; Canadian Tire’s challenge is an objective, not a delivered result. Essay connections were confirmed by reviewing the actual accounts and essays, with exact supporting excerpts stored in professional.json. Shared single-card rendering supplies responsive illustration without maintaining another image mapping.

@@ -1,0 +1,88 @@
+{
+  "project": "JG-REDESIGN-02C",
+  "date": "2026-12-06",
+  "sources": [
+    {
+      "source": "work/loblaw.html",
+      "sha256": "7d32e2e6b007a583a4603ba840afc167f6a94297f565db2dab1fce925caa6c96",
+      "sectionIds": [
+        "overview",
+        "marketplace",
+        "private-label",
+        "people",
+        "hierarchies",
+        "lessons",
+        "next",
+        "adventure"
+      ],
+      "sourceImages": [],
+      "claimBoundary": "The opening paragraph states oversight of a $400 million No Name / President's Choice portfolio, not personally generated revenue. Later sections describe observed allocation, private-label strategy, inclusion and personal lessons; no invented measured outcome."
+    },
+    {
+      "source": "work/walmart.html",
+      "sha256": "63f5d51c31bbf2a05dcaa1bda1e58f9aebb1b425f9cd6081d4560a53cb632de3",
+      "sectionIds": [
+        "overview",
+        "ritual",
+        "store-design",
+        "global-core",
+        "pantry",
+        "lessons",
+        "next",
+        "adventure"
+      ],
+      "sourceImages": [],
+      "claimBoundary": "The opening states oversight of a $30M in-store media product portfolio. Rituals, store design, global operations and grocery positioning are observations/interpretations; none is presented as a system Jared personally designed or revenue he personally generated."
+    },
+    {
+      "source": "work/canadian-tire.html",
+      "sha256": "dd6e8d190b9845d837f87d267c093f8ec89f02ad682a6b8660e14034942e3fae",
+      "sectionIds": [
+        "overview",
+        "century",
+        "dealer",
+        "media",
+        "challenge",
+        "why",
+        "next",
+        "adventure"
+      ],
+      "sourceImages": [],
+      "claimBoundary": "The opening establishes work on in-store media platforms. Dealer and banner analysis is interpretation of the retail ecosystem. The challenge section states goals for planning tools; no delivered launch, realized lift, unpublished metric or proprietary architecture is claimed."
+    }
+  ],
+  "historicalRefsInspected": [
+    "refs/heads/content/essay-updates-september-2026",
+    "refs/heads/diagnostic/ios-physical-qa",
+    "refs/heads/feature/640x480-app",
+    "refs/heads/feature/player-frame-navigation-desktop",
+    "refs/heads/feature/player-frame-navigation-mobile",
+    "refs/heads/fix/exact-archive-restoration",
+    "refs/heads/main",
+    "refs/heads/pixilation-app-main",
+    "refs/heads/project/seo-integration-09-2026",
+    "refs/heads/redesign/JG-REDESIGN-01",
+    "refs/heads/redesign/album-showcase-contact-sheet",
+    "refs/heads/redesign/archive-navigation-labels",
+    "refs/heads/refactor/year-windowed-archive",
+    "refs/heads/release/seo-integration-09-2026",
+    "refs/remotes/origin/HEAD",
+    "refs/remotes/origin/content/essay-updates-september-2026",
+    "refs/remotes/origin/feature/player-frame-navigation-desktop",
+    "refs/remotes/origin/feature/player-frame-navigation-mobile",
+    "refs/remotes/origin/main",
+    "refs/remotes/origin/project/seo-integration-09-2026",
+    "refs/remotes/origin/redesign/JG-REDESIGN-01",
+    "refs/remotes/origin/redesign/album-showcase-contact-sheet",
+    "refs/remotes/origin/redesign/archive-navigation-labels",
+    "refs/remotes/origin/refactor/year-windowed-archive"
+  ],
+  "namedHistoricalMaterials": {},
+  "approvedAssetsReviewed": [
+    "src/content/professional.json (existing China photograph is client-unspecified)",
+    "src/content/projects.json",
+    "assets/landing-prototype/",
+    "src/content/photography-assets.json"
+  ],
+  "imageDecision": "No employer-specific source/right evidence found. Use typographic heroes for the three new accounts; retain China imagery without new attribution. Only existing confirmed essay imagery is used on related cards."
+}

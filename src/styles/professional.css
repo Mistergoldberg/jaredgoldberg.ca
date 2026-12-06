@@ -65,3 +65,22 @@
     .editorial .case-prose { font-size:var(--jg-type-body); }
   }
 }
+
+/* 02C: typography-led accounts extend the same reading grid; no employer imagery inferred. */
+@layer jg-components {
+ .editorial .professional-case--account .case-hero {padding-block-start:var(--jg-space-12);}
+ .editorial .professional-case--account .case-hero h1 {font-size:clamp(2.375rem,5.6vw,4.5rem);}
+ .editorial .professional-case--account .case-context {grid-template-columns:repeat(3,minmax(0,1fr));margin-block-end:0;}
+ .editorial .professional-case--account .case-index {padding-block:var(--jg-space-6) var(--jg-space-12);}
+ .editorial .case-navigation {padding-block:var(--jg-space-8);border-block-start:1px solid var(--jg-line);}
+ .editorial .case-navigation>div {display:flex;flex-wrap:wrap;gap:var(--jg-space-2) var(--jg-space-6);margin-block-start:var(--jg-space-4);}
+ .editorial .case-navigation a {display:inline-flex;align-items:center;min-height:var(--jg-touch-min);font-size:var(--jg-type-label);}
+ .editorial .case-navigation [aria-current] {text-decoration-color:var(--jg-accent);text-underline-offset:.3em;}
+ .editorial .professional-case--account :where(h1,h2,p,li,a) {overflow-wrap:anywhere;}
+}
+@layer jg-responsive {
+ @media(max-width:48rem){
+  .editorial .professional-case--account .case-context {grid-template-columns:minmax(0,1fr);}
+  .editorial .professional-case--account .case-hero {padding-block-start:var(--jg-space-8);}
+ }
+}

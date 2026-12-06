@@ -70,3 +70,11 @@ Essay hero category labels reuse accepted manual framing, an explicit registrati
 About extends the accepted grid through an asymmetric portrait hero, question band, alternating narrative/image sections, a quiet surface for independent practice and a numbered three-part method. Existing Raleway, tokens, white/ink/red palette and focus states remain. Narrative sections are not cards or a résumé timeline. The compact Selected Projects component and illustrated essay cards retain their established behavior. Portrait and narrative imagery retain intrinsic proportions; no invented documentary photography. Mobile stacks in reading order; context links wrap at enlarged text sizes.
 
 These additions are a review candidate, not newly approved creative conventions. Source prose, metadata and historical fragments remain. Proposed copy/image connections are recorded in review/02B.md. Essays outside `/writing/` may retain their published canonical route while identifying Writing as their navigation section.
+
+## 02C professional accounts
+
+Loblaw, Walmart and Canadian Tire extend the accepted China template with typography-led heroes. The existing reading grid, numbered section navigation, white/ink/red palette, focus states and quiet surface emphasis remain. Source sections retain their sequence; contextual labels distinguish responsibilities, observations, interpretation and ongoing objectives rather than forcing intervention/result boxes. Portfolio amounts stay in the original responsibility paragraphs.
+
+A shared navigation strip connects the professional index, four accounts and About, retaining historical directory fragments. Source continuation links remain separate and prominent. One illustrated essay recommendation uses the shared card’s `essay-grid--single` composition: image/text columns above 48rem, stacked below. It keeps contained 16:10 imagery, lazy delivery, meaningful image-link labels and visible focus. Existing multi-card and typographic compositions are unchanged. China keeps its accepted hero, typography and typographic related reading.
+
+These are review-candidate extensions of the accepted system, not a new creative acceptance record.

@@ -25,7 +25,7 @@
     {
       "id": "loblaw",
       "name": "Loblaw",
-      "context": "Product management \u00b7 2016",
+      "context": "Product management · 2016",
       "source": "work/loblaw.html",
       "section": "overview",
       "paragraph": 0,
@@ -35,7 +35,7 @@
     {
       "id": "walmart",
       "name": "Walmart",
-      "context": "Walmart Connect \u00b7 2024",
+      "context": "Walmart Connect · 2024",
       "source": "work/walmart.html",
       "section": "overview",
       "paragraph": 0,
@@ -45,7 +45,7 @@
     {
       "id": "canadian-tire",
       "name": "Canadian Tire",
-      "context": "In-store media \u00b7 2025",
+      "context": "In-store media · 2025",
       "source": "work/canadian-tire.html",
       "section": "overview",
       "paragraph": 0,
@@ -132,10 +132,232 @@
     ],
     "relationshipStatus": "proposed",
     "relationshipEvidence": "Incentives connects the retail and manufacturing accounts; From Friction to First Test considers turning an idea into an operating system. The photography project's own description explicitly connects its work to the China years. No client attribution is inferred.",
-    "eyebrow": "China \u00b7 A study in coordination",
+    "eyebrow": "China · A study in coordination",
     "next": {
       "href": "/work/loblaw.html",
       "title": "Loblaw: Learning How Big Systems Actually Work"
     }
-  }
+  },
+  "accounts": [
+    {
+      "id": "loblaw",
+      "source": "work/loblaw.html",
+      "path": "/work/loblaw.html",
+      "title": "Loblaw: Learning How Big Systems Actually Work",
+      "kind": "account",
+      "eyebrow": "Professional account · Loblaw",
+      "context": [
+        {
+          "label": "Joined",
+          "value": "2016"
+        },
+        {
+          "label": "Role",
+          "value": "Product Manager, Loblaw Brands"
+        },
+        {
+          "label": "Portfolio",
+          "value": "No Name and President's Choice"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Responsibilities & context",
+          "heading": "Product management, sourcing & portfolios"
+        },
+        {
+          "id": "marketplace",
+          "label": "Observed systems",
+          "emphasis": true
+        },
+        {
+          "id": "private-label",
+          "label": "Strategic interpretation"
+        },
+        {
+          "id": "people",
+          "label": "Personal experience"
+        },
+        {
+          "id": "hierarchies",
+          "label": "Reflection",
+          "emphasis": true
+        },
+        {
+          "id": "lessons",
+          "label": "Lessons"
+        }
+      ],
+      "hero": null,
+      "imageDecision": {
+        "status": "typography-led",
+        "evidence": "No images in the published account; approved assets and named historical branch materials provide no employer-specific photograph with established publication rights. No new image association."
+      },
+      "relatedWriting": [
+        "real-systems-incentives"
+      ],
+      "illustratedWriting": true,
+      "relationshipStatus": "source-supported editorial connection; not an employer attribution",
+      "sourceSHA256": "7d32e2e6b007a583a4603ba840afc167f6a94297f565db2dab1fce925caa6c96",
+      "claimBoundary": "The opening paragraph states oversight of a $400 million No Name / President's Choice portfolio, not personally generated revenue. Later sections describe observed allocation, private-label strategy, inclusion and personal lessons; no invented measured outcome.",
+      "relationshipEvidence": [
+        {
+          "source": "work/loblaw.html",
+          "excerpt": "large organizations don't just allocate capital—they allocate belief."
+        },
+        {
+          "source": "writing/real-systems-incentives/index.html",
+          "excerpt": "Metrics decide where capital flows."
+        }
+      ]
+    },
+    {
+      "id": "walmart",
+      "source": "work/walmart.html",
+      "path": "/work/walmart.html",
+      "title": "Walmart: Culture as a Cost Structure",
+      "kind": "account",
+      "eyebrow": "Professional account · Walmart",
+      "context": [
+        {
+          "label": "Joined",
+          "value": "2024"
+        },
+        {
+          "label": "Organization",
+          "value": "Walmart Connect"
+        },
+        {
+          "label": "Work",
+          "value": "In-store media product portfolio"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Responsibilities & operating principles",
+          "heading": "Walmart Connect"
+        },
+        {
+          "id": "ritual",
+          "label": "Observed culture",
+          "emphasis": true
+        },
+        {
+          "id": "store-design",
+          "label": "Strategic interpretation"
+        },
+        {
+          "id": "global-core",
+          "label": "Observed systems"
+        },
+        {
+          "id": "pantry",
+          "label": "Strategic interpretation",
+          "emphasis": true
+        },
+        {
+          "id": "lessons",
+          "label": "Lessons"
+        }
+      ],
+      "hero": null,
+      "imageDecision": {
+        "status": "typography-led",
+        "evidence": "No images in the published account; approved assets and named historical branch materials provide no employer-specific photograph with established publication rights. No new image association."
+      },
+      "relatedWriting": [
+        "medium-is-the-message"
+      ],
+      "illustratedWriting": true,
+      "relationshipStatus": "source-supported editorial connection; not an employer attribution",
+      "sourceSHA256": "63f5d51c31bbf2a05dcaa1bda1e58f9aebb1b425f9cd6081d4560a53cb632de3",
+      "claimBoundary": "The opening states oversight of a $30M in-store media product portfolio. Rituals, store design, global operations and grocery positioning are observations/interpretations; none is presented as a system Jared personally designed or revenue he personally generated.",
+      "relationshipEvidence": [
+        {
+          "source": "work/walmart.html",
+          "excerpt": "The store itself is a system."
+        },
+        {
+          "source": "writing/medium-is-the-message/index.html",
+          "excerpt": "Media are not tools we use. They are environments we inhabit."
+        }
+      ]
+    },
+    {
+      "id": "canadian-tire",
+      "source": "work/canadian-tire.html",
+      "path": "/work/canadian-tire.html",
+      "title": "Canadian Tire: Inside a Uniquely Canadian System",
+      "kind": "account",
+      "eyebrow": "Professional account · Canadian Tire",
+      "context": [
+        {
+          "label": "Joined",
+          "value": "2025"
+        },
+        {
+          "label": "Organization",
+          "value": "Canadian Tire Corporation"
+        },
+        {
+          "label": "Work",
+          "value": "In-store media platforms"
+        }
+      ],
+      "sections": [
+        {
+          "id": "overview",
+          "label": "Responsibilities & context",
+          "heading": "In-store media at national scale"
+        },
+        {
+          "id": "century",
+          "label": "Institutional context"
+        },
+        {
+          "id": "dealer",
+          "label": "Strategic interpretation",
+          "emphasis": true
+        },
+        {
+          "id": "media",
+          "label": "Observed ecosystem"
+        },
+        {
+          "id": "challenge",
+          "label": "Objectives & ongoing work",
+          "emphasis": true
+        },
+        {
+          "id": "why",
+          "label": "Reflection"
+        }
+      ],
+      "hero": null,
+      "imageDecision": {
+        "status": "typography-led",
+        "evidence": "No images in the published account; approved assets and named historical branch materials provide no employer-specific photograph with established publication rights. No new image association."
+      },
+      "relatedWriting": [
+        "real-systems-incentives"
+      ],
+      "illustratedWriting": true,
+      "relationshipStatus": "source-supported editorial connection; not an employer attribution",
+      "sourceSHA256": "dd6e8d190b9845d837f87d267c093f8ec89f02ad682a6b8660e14034942e3fae",
+      "claimBoundary": "The opening establishes work on in-store media platforms. Dealer and banner analysis is interpretation of the retail ecosystem. The challenge section states goals for planning tools; no delivered launch, realized lift, unpublished metric or proprietary architecture is claimed.",
+      "relationshipEvidence": [
+        {
+          "source": "work/canadian-tire.html",
+          "excerpt": "It's to build next-generation planning tools that:"
+        },
+        {
+          "source": "writing/real-systems-incentives/index.html",
+          "excerpt": "The challenge isn't adding screens. It's aligning incentives across eras."
+        }
+      ]
+    }
+  ],
+  "editorialStatus": "02C extends the accepted professional template. Section labels clarify source claim types; original prose, order, metadata and continuation remain authoritative."
 }

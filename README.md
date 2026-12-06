@@ -24,6 +24,9 @@ npm run dev
 # http://127.0.0.1:4173/projects/the-money-club/maiden-voyage/
 # http://127.0.0.1:4173/work/
 # http://127.0.0.1:4173/work/china.html
+# http://127.0.0.1:4173/work/loblaw.html
+# http://127.0.0.1:4173/work/walmart.html
+# http://127.0.0.1:4173/work/canadian-tire.html
 # http://127.0.0.1:4173/writing/
 # http://127.0.0.1:4173/writing/if-luck-is-structural/
 # http://127.0.0.1:4173/review/images/
@@ -44,13 +47,14 @@ npm run assets:editorial # explicit re-import from authoritative external image 
 npm run audit:images    # optional source/title verification; requires that collection
 ESSAY_BATCH=all npm run test:essays # all active essay pages, desktop/mobile
 npm run audit:migration # update the migration inventory
+npm run test:professional # all four professional accounts, desktop/tablet/mobile
 npm run test:about      # focused About screenshots, keyboard and fragment checks
 npm run assets:about    # explicit portrait derivative regeneration
 ```
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
 
-For current independent review, start with [02B About and Maiden Voyage](docs/review/02B.md), [02A complete Field Guide](docs/review/02A.md), [publishing workflow](docs/PUBLISHING.md), [migration inventory](docs/ESSAY-MIGRATION.md), and [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
+For current independent review, start with [02C complete professional portfolio](docs/review/02C.md), [02B About and Maiden Voyage](docs/review/02B.md), [02A complete Field Guide](docs/review/02A.md), [publishing workflow](docs/PUBLISHING.md), [migration inventory](docs/ESSAY-MIGRATION.md), and [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
 
 ## Architecture
 
@@ -58,7 +62,7 @@ For current independent review, start with [02B About and Maiden Voyage](docs/re
 - `src/content/`: homepage fragments, single shared project dataset and manual writing selections.
 - `src/components/`: shared navigation, footer, project/essay grids, contact CTA and essay and professional case-study renderers.
 - `src/styles/`: a copy of the prototype stylesheet plus additive long-form styles. Edit this copy, never the frozen reference CSS.
-- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword, all 27 registered essays, About, professional index and China case study at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
+- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword, all 27 registered essays, About, professional index and all four professional accounts at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
 - `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
 - No framework, database, CMS, client-side content rendering or production deployment command was introduced.
 
@@ -68,7 +72,7 @@ All 27 essays are read directly from their existing HTML. The adapter retains bo
 
 **Editorial records:** `src/content/field-guide.json` supplies the original 26 essays, the recovered Maiden Voyage project essay and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. All 27 essay images resolve through one authoritative manifest and 106 tracked WebP derivatives. All essays now use the accepted shared template; the staged migration gate remains available for future sources. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
 
-Professional pages read existing About/Work excerpts directly. `src/content/professional.json` maps the five experiences and the case study’s source sections; `src/components/professional.mjs` renders them with optional media, related writing and shared projects. Only China is adapted in this increment. About is now an editorial profile using preserved biographical passages and explicitly proposed connective copy. Other professional accounts remain in their existing presentation. Full-history Git requirements are documented as future maintenance in `docs/ROADMAP.md`.
+Professional pages read existing About/Work excerpts directly. `src/content/professional.json` maps the five experiences and all four professional accounts’ source sections; `src/components/professional.mjs` renders them with optional media, related writing and shared projects. China, Loblaw, Walmart and Canadian Tire now share the renderer; source continuations and historical fragments remain. About is now an editorial profile using preserved biographical passages and explicitly proposed connective copy. The three newer professional accounts use typographic heroes and source-supported illustrated essay recommendations; no employer imagery or outcomes were invented. Full-history Git requirements are documented as future maintenance in `docs/ROADMAP.md`.
 
 ## Preview and release boundary
 

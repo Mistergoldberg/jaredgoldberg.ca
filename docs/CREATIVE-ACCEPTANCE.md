@@ -23,3 +23,7 @@ The user authorized extending the accepted shared essay template to all 26 Field
 ## JG-REDESIGN-02B review candidate
 
 The user authorized About development, source recovery/registration for Maiden Voyage, commits, push and an updated draft PR. Existing accepted design conventions remain. New About composition/copy, the contextual China pairing and Maiden Voyage’s Arc IV placement are proposed for independent review, not marked creatively approved. The newly specified Maiden Voyage hero filename is user-confirmed. No merge or deployment is authorized.
+
+## JG-REDESIGN-02C review candidate
+
+The user authorized completion of Loblaw, Walmart and Canadian Tire using the accepted professional foundation, plus commit/push and draft PR #1 updates. The typography-led accounts, section framing and illustrated recommendations are a review candidate; no new creative approval is inferred. The 02B About connective copy, contextual image pairing and Maiden Voyage investigation placement remain explicitly pending editorial acceptance. No merge, production deployment or infrastructure changes are authorized.

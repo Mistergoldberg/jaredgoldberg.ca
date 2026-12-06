@@ -5,7 +5,7 @@ export async function verifyEditorialImages(browser,origin){
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  let cards=0,heroes=0;
  // All current illustrated placements, plus a review collection exercising every essay.
- for(const route of ['/','/writing/','/writing/if-luck-is-structural/','/work/china.html','/review/images/','/about/']){
+ for(const route of ['/','/writing/','/writing/if-luck-is-structural/','/work/china.html','/review/images/','/about/','/work/loblaw.html','/work/walmart.html','/work/canadian-tire.html']){
   await page.goto(origin+route);
   const links=await page.locator('a.essay-image,a.guide-feature-image').evaluateAll(as=>as.map(a=>({href:a.getAttribute('href'),slug:a.querySelector('img').dataset.essayImage,label:a.getAttribute('aria-label')})));
   for(const link of links){
