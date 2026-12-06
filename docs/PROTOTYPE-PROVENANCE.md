@@ -1,18 +1,15 @@
-# Prototype provenance · JG-REDESIGN-01B
+# Prototype provenance · resolved in JG-REDESIGN-01C
 
-The exact attachment named `landing-prototype(1).html` is unavailable in the searched local locations. Searches covered the current checkout, Desktop, Downloads and Codex attachments. The only matching landing files found were the frozen root `landing-prototype.html` and its generated preview copy.
+The original `landing-prototype(1).html` attachment and the frozen repository `landing-prototype.html` are byte-identical. The independent ChatGPT review reported by Jared supplied this Git blob hash for the original attachment:
 
-Therefore **identity with the missing attachment cannot be verified, and a file-level difference report against it is not possible**. No alternate prototype was substituted during 01B. Development continues from the explicitly identified Phase 1 review candidate, frozen in `fbf521b`.
+```text
+59a3e89ac97885928a8ee17554ba1e4241503d35
+```
 
-Known history in the conversation, not a comparison against the missing attachment:
+On 2026-12-05, `git hash-object landing-prototype.html` independently reproduced that exact hash in this checkout. The original attachment was compared by the independent reviewer; it was not re-opened locally in this increment. This resolves the earlier filename/provenance uncertainty. No substitute reference or reconciliation is needed.
 
-- Increased body reading type and established shared grid/edge rules.
-- Added LinkedIn-library illustrations to the homepage writing cards.
-- Reworked the professional section and moved the Selected Projects subtitle.
-- Removed “Design. Make. Test. Repeat.”
-- Changed the homepage contact heading to “Need a hand?”
-- Replaced the Duchamped image with the user-supplied Fountain photograph.
+The reference remains frozen at its existing contents, including its CSS and assets. `docs/audit/baseline.json` retains the original SHA-256 records, and `docs/screenshots/baseline/` retains the baseline captures. Preservation tests check those records and now also verify the supplied Git blob hash.
 
-Those changes are already present in the frozen reference. The definitive byte-level record is `docs/audit/baseline.json`; baseline desktop/tablet/mobile screenshots are in `docs/screenshots/baseline/`. Preservation tests still verify all reference files and original published sources.
+Earlier 01/01B records described the attachment as unavailable locally. Those statements record the investigation at that time and are superseded by this evidence. The identity finding concerns the HTML attachment; no claim is made that this new comparison independently audited an additional asset bundle.
 
-If the exact attachment becomes available, compare its HTML, referenced CSS/assets and rendered breakpoints before reconciling differences. Do not automatically replace the frozen reference or treat technical completion as visual approval.
+The independent review supports retaining the editorial direction. Final creative acceptance remains with Jared. Matching reference files does not imply acceptance of subsequent compositions, proposed relationships, or image associations.

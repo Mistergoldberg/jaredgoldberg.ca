@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: Phase 1B Field Guide review candidate, 2026-12-05. Visual acceptance is pending Jared’s review.
+Status: Phase 1C professional practice review candidate, 2026-12-05. Visual acceptance is pending Jared’s review.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -18,12 +18,12 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 
 1. Review index hierarchy, six browsing themes, featured selection and first-essay project transition.
 2. Confirm/reassign illustrations using `/review/images/`; especially the low-confidence Future of Work pairing.
-3. Reconcile the missing `(1)` prototype if supplied. Frozen reference remains unchanged.
+3. Prototype provenance is resolved: the original attachment and frozen reference share Git blob `59a3e89ac97885928a8ee17554ba1e4241503d35`. Keep the reference frozen.
 4. Once template direction is accepted, migrate a small next essay group and verify content preservation; do not bulk convert the collection.
 
 ## Phase 2 — Extend the site
 
-- Develop About and professional pages from their substantial existing material and new user-provided evidence; redesign them progressively rather than treating them as missing placeholders.
+- Professional index and China case are implemented in 01C. Review them before extending to Loblaw, Walmart, Canadian Tire or About; obtain actual intervention/outcome evidence where absent.
 - Review long-form tables, pull quotes, captions, references and media against real essays. CSS support exists; complex-content visual fixtures remain to be added when required.
 - Finish photography regression coverage (touch/swipe, all image sets, slow-network and physical devices). Preserve its presentation. The curated runtime bundle is versioned; retain external originals and validate physical-device behavior before release.
 - Extend Field Guide selection/filtering beyond the current six themes only when the editorial need warrants it.
@@ -36,3 +36,15 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 - Build a separate reviewed production artifact mode; verify absence of noindex and local analytics suppression, correct canonical/structured data, sitemaps and redirects.
 - Test all content, accessibility, performance, analytics and rollback on staging.
 - Publish only with explicit approval. No production release is authorized by this roadmap.
+
+
+## Phase 1C — Professional practice
+
+- Built `/work/` from five source-backed experiences and adapted `/work/china.html` as the representative case. Original pages and metadata files remain untouched.
+- Added shared Work navigation, optional case media/relationships, and section labels that fit the source rather than forcing empty outcomes or implementation blocks.
+- Added a quieter numbered treatment for the first essay’s heading symbols, viewport-sized mobile captures, and source-preservation/browser coverage.
+- Resolved prototype identity. Editorial composition, the contextual photography pairing, and proposed related reading still need Jared’s acceptance.
+
+## Architectural maintenance — historical Git objects
+
+The builder uses `git ls-tree 142a22f` to enumerate the publication baseline; a preservation test uses `git show 669dbfb:assets/js/photography-gallery.js` to verify recovered gallery behavior. Full-history clones are currently required, as documented in README. Future maintenance should replace historical-object reads with a reviewed, tracked baseline path manifest and a checksum of the curated gallery snapshot. Preserve provenance and verify identical output before removing the dependency. Do not rewrite history or change the frozen baseline to remove it during a design increment.

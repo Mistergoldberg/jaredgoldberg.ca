@@ -8,7 +8,7 @@ Use Node built-ins to render a few shared components into a preview artifact. Th
 
 ## Master reference
 
-The requested `(1)` filename was not found; use `landing-prototype.html` with the latest user-approved copy/image changes. Freeze its CSS/assets and screenshots in Git. Working styles start as an exact copy in `src/styles/`, then receive additive essay rules. Never silently substitute a new aesthetic.
+The requested `(1)` filename was initially unavailable locally. In 01C the independently supplied attachment Git blob hash matched `landing-prototype.html` exactly; provenance is resolved. Freeze its CSS/assets and screenshots in Git. Working styles start as an exact copy in `src/styles/`, then receive additive essay rules. Never silently substitute a new aesthetic.
 
 ## Content preservation
 
@@ -52,3 +52,20 @@ Use a large feature, limited illustrated selection, investigation disclosures an
 Connect the first essay to one relevant project through an explicit candidate relationship and grounded bridge copy. Related writing stays within its source arc. Other possible connections are recorded with evidence, not applied indiscriminately.
 
 Re-inspected `.org` content-patterns/page components and section/figure CSS. Adapted the separation of optional media/caption from text, data-driven sibling relationships and list-based collection entry patterns. Kept `.ca` typography, image framing and grid. Did not import the `.org` motion/overlay-navigation system, media placeholders, branding or runtime. Its gallery patterns informed caption support, not a rewrite of photography.
+
+
+## 2026-12-05 · 01C professional practice
+
+Inspect About, Work index, and all four work accounts before choosing a representative case. China contains the clearest documented constraint, intervention (parallel brands, segmented offers and controlled cannibalization), implementation (Innovation Lab) and qualitative outcome. Walmart and Canadian Tire are strong organizational accounts but do not yet document a comparable completed intervention/outcome chain. Loblaw describes substantial responsibilities and learning; retain its original account for now.
+
+Read index excerpts and all eight China prose sections from existing HTML. Do not create a second editable copy of accomplishments. Preserve source order, IDs and case metadata. The source itself reports dominant European market share without a numerical measure; retain it as part of the first-person account, not a metric badge or independently verified result. Optional hero, next account, essays and projects are renderer inputs; absent inputs produce no empty slots. Additional case adapters must follow actual source needs.
+
+Use a wide image and four-part context row, followed by independently gridded numbered sections. A pale band joins the constraint/intervention and implementation sections. This composition shares the editorial type and outer frame without using the essay’s persistent left contents column. The index combines one large feature with five text records. Family wholesale links to its substantial About context instead of inventing a case study.
+
+Revisited the public `jaredgoldberg.org` homepage and local `src/components/content-patterns.mjs`, `src/styles/components.css`, `src/styles/section-pages.css`, and section-page data. Adapted record rows with separate title/context, excerpt and destination; optional intrinsic-dimension media and captions; explicit sibling destinations. Kept `.ca` Raleway, red, white space and grids. No `.org` runtime, overlays, motion, image placeholders or framework dependencies imported.
+
+The existing photography project explicitly locates its commercial portfolio in the China years. Reuse its tracked image as contextual editorial media, labelled with client unspecified. Its pairing to the case remains inferred/pending; it is not presented as a Bestway commission. The four Field Guide image records and five arcs are unchanged. Related essays and the photography connection are explicit proposed editorial relationships.
+
+The first essay’s leading heading emoji are wrapped and hidden in generated output, with matching numbered headings/contents. The source is untouched; a test removes only the presentation wrappers and compares the entire original body byte-for-byte. No other essay has been adapted. This visual alternative remains subject to Jared’s acceptance.
+
+Add Work to the single shared navigation dataset so the professional index is discoverable beyond the homepage. Existing routes remain available, including `/work/index.html` and `/work/china.html`. Mobile navigation wraps at enlarged type sizes.

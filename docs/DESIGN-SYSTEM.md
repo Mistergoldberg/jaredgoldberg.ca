@@ -1,6 +1,6 @@
 # Editorial conventions · evolving, not locked
 
-The unmodified landing prototype is the master. `design-system.html` documents the original components; working styles are `src/styles/editorial-system.css` plus `src/styles/essay.css`.
+The unmodified landing prototype is the master. `design-system.html` documents the original components; working styles are `src/styles/editorial-system.css` plus the essay, Field Guide and professional extensions in `src/styles/`.
 
 - Raleway, locally served. Body 18px; desktop essay body 20px/1.75; mobile 18px. Rem units preserve reader settings.
 - Ink #191919, supporting text #626262, restrained red #B52D20, paper white, essay-band surface #F3F4F3.
@@ -16,7 +16,7 @@ The unmodified landing prototype is the master. `design-system.html` documents t
 
 Hero: title/deck/metadata beside illustration, stacked on mobile. Dates come from the source structured data. Category and deck currently reuse the prototype’s editorial framing, not newly invented taxonomies. Reading time counts body words at 220 wpm and rounds up; it is an estimate, not a measured reading duration.
 
-Body: 12-track layout with a three-track contents column and a seven-track reading column beginning at track five; at very wide viewports the body uses six tracks. Reading blocks inherit both column edges. Original headings (including emoji), paragraphs, IDs and HTML remain intact. The contents list links to those IDs.
+Body: 12-track layout with a three-track contents column and a seven-track reading column beginning at track five; at very wide viewports the body uses six tracks. Reading blocks inherit both column edges. Source headings, paragraphs and IDs remain intact. In the 01C review alternative, generated spans hide leading decorative emoji while small red section numbers introduce headings and contents entries. The source markup is recoverable byte-for-byte by removing those spans. The contents list links to the original IDs.
 
 Long-form CSS supports h2/h3, lists, blockquotes, figures/captions, references/footnotes, tables and media. Use a `.table-scroll` wrapper for a wide table. There is no new embed service, arbitrary third-party embed activation, or chart library. The first selected source has no footnotes or embedded charts; verify those patterns with real sources before adopting them broadly.
 
@@ -33,3 +33,14 @@ The essay hero now links to its original arc. A focused Selected Projects varian
 `editorialFigure` supports optional captions/credits and intrinsic image dimensions. This follows the `.org` figure/caption separation without importing its styles or imposing a new content format on legacy essays. Existing inline HTML remains untouched.
 
 Current primary sections use a red underline in addition to `aria-current`; descendants use `location`, exact index pages use `page`. Direct investigation links reveal the native disclosure without moving keyboard focus.
+
+
+## Phase 1C professional composition (review candidate)
+
+The index uses a 7/5 introduction and image-led feature followed by five record rows on a 1/4/7 grid: sequence number, organization/context, and source excerpt/destination. Mobile keeps the number alongside the title, with the excerpt aligned beneath it. All five experiences remain connected; only one case is newly rendered.
+
+The case has a wide display title, a four-column definition list for context, and a 2:1 contextual photograph (4:3 on mobile). A wrapping in-page index leads to eight source-driven sections. Each section has a 5/7 heading/prose grid; the intervention and implementation share a pale surface. Mobile stacks heading above prose. Context fields use content-aware columns and wrap at enlarged text sizes. No fixed-height text boxes or empty template sections.
+
+The existing photograph remains client-unspecified. Captions distinguish contextual imagery from evidence of a particular commission. Proposed image and related-reading associations require editorial confirmation. Reuse the shared project component and data for the photography connection.
+
+Work joins the shared primary navigation. Mobile navigation wraps when text enlargement requires it. GitHub review captures include full pages and separate 390 × 844 opening/content views; the latter are easier to read without scaling a long document to a thumbnail.

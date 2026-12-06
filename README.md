@@ -1,6 +1,6 @@
 # jaredgoldberg.ca · JG-REDESIGN-01
 
-An evolutionary redesign of Jared Goldberg’s editorial and creative hub. The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. No `landing-prototype(1).html` was found in the checkout or searched Desktop/Downloads locations. Use the current reference until a different file is supplied.
+An evolutionary redesign of Jared Goldberg’s editorial and creative hub. The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. The original `landing-prototype(1).html` attachment is confirmed byte-identical to that reference; see [resolved provenance](docs/PROTOTYPE-PROVENANCE.md).
 
 ## Local development
 
@@ -20,6 +20,8 @@ Then start the preview:
 ```sh
 npm run dev
 # http://127.0.0.1:4173/
+# http://127.0.0.1:4173/work/
+# http://127.0.0.1:4173/work/china.html
 # http://127.0.0.1:4173/writing/
 # http://127.0.0.1:4173/writing/if-luck-is-structural/
 # http://127.0.0.1:4173/review/images/
@@ -40,23 +42,25 @@ npm run audit:editorial # structured essay/arc index (Python 3 standard library)
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
 
-For independent review, start with [the review guide and desktop/mobile captures](docs/review/01B.md), [design system](docs/DESIGN-SYSTEM.md), and [public-review verification record](docs/audit/public-review-2026-12-05.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
+For independent review, start with [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
 
 ## Architecture
 
 - Existing root HTML, `writing/`, `work/`, `about/`, `contact/`, assets, sitemap and Nginx configuration remain the publication baseline. Do not edit them casually during design work.
 - `src/content/`: homepage fragments, single shared project dataset and manual writing selections.
-- `src/components/`: shared navigation, footer, project/essay grids, contact CTA and essay renderer.
+- `src/components/`: shared navigation, footer, project/essay grids, contact CTA and essay and professional case-study renderers.
 - `src/styles/`: a copy of the prototype stylesheet plus additive long-form styles. Edit this copy, never the frozen reference CSS.
-- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword and one essay at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
+- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword, one essay, professional index and China case study at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
 - `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
 - No framework, database, CMS, client-side content rendering or production deployment command was introduced.
 
-The first essay is read directly from its existing HTML. The adapter retains body markup, section IDs, dates, citations and previous/next links. The hero adds existing prototype summary/category/imagery; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
+The first essay is read directly from its existing HTML. The adapter retains body prose, section IDs, dates, citations and previous/next links. Generated heading wrappers hide decorative emoji while small section numbers provide a quieter reading hierarchy; removing those wrappers recovers the exact source body markup. The hero adds existing prototype summary/category/imagery; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
 
 **Asset strategy:** `assets/photography/` contains only the 240 referenced optimized derivatives (16.9 MB), with a tracked runtime snapshot and checksum manifest. Original `photography/` and `money/` working folders are ignored, retained locally and excluded from the build. See `docs/ASSET-MANAGEMENT.md` for import/update commands and ownership. The gallery can now be previewed from a fresh clone.
 
 **Editorial records:** `src/content/field-guide.json` supplies all 26 essays and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
+
+Professional pages read existing About/Work excerpts directly. `src/content/professional.json` maps the five experiences and the case study’s source sections; `src/components/professional.mjs` renders them with optional media, related writing and shared projects. Only China is adapted in this increment. Other professional accounts and About remain available in their existing presentation. Full-history Git requirements are documented as future maintenance in `docs/ROADMAP.md`.
 
 ## Preview and release boundary
 

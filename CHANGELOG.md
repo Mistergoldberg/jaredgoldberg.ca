@@ -1,5 +1,13 @@
 # Changelog
 
+## JG-REDESIGN-01C · Professional practice · 2026-12-05
+
+- Added a five-experience professional index and reusable case-study renderer, with China as the source-backed first case. Retained the original index introduction and all eight China prose sections.
+- Added Work to shared navigation and reused the photography project without assigning an unknown client. Image and related-reading proposals remain pending.
+- Introduced a quieter numbered treatment for first-essay headings and contents without changing preserved source text or IDs.
+- Resolved prototype provenance using the independently supplied matching Git blob hash; recorded historical-object dependency maintenance.
+- Added viewport-sized mobile review images, professional preservation checks, expanded Chrome coverage and a dedicated 01C review guide.
+
 ## JG-REDESIGN-01 · Public review preparation · 2026-12-05
 
 - Verified a clean-checkout build, nine preservation tests, and Chrome checks across seven viewport widths; recorded results and refreshed review captures.
