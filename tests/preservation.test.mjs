@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import {quietEssayHeadings} from '../src/components/source-headings.mjs';
 import {extractEssay} from '../src/components/essay.mjs';
 import {projectGrid,projects,editorialFigure} from '../src/components/editorial.mjs';
 const read=p=>readFile(p,'utf8');
@@ -14,7 +15,7 @@ test('frozen landing and all original published sources remain byte-identical',a
 test('essay preserves exact body markup, metadata, IDs and continuation',async()=>{
  const source=await read('writing/if-luck-is-structural/index.html');
  const essay=extractEssay(source);const generated=await read('dist/writing/if-luck-is-structural/index.html');
- assert.ok(generated.includes(essay.body));assert.ok(generated.includes(essay.continuation));assert.ok(generated.includes(essay.metadata));
+ assert.ok(generated.includes(quietEssayHeadings(essay.body)));assert.ok(generated.includes(essay.continuation));assert.ok(generated.includes(essay.metadata));
  assert.equal(essay.schema.datePublished,'2026-04-27');assert.equal(essay.words,642);assert.equal(essay.readingMinutes,Math.ceil(essay.words/220));
  const original=source.match(/<main class="wiki-main">([\s\S]*?)<section class="essay-footer-links/)[1].trim();
  assert.equal(essay.body,original.replace(/<h1[^>]*>[\s\S]*?<\/h1>/,''));
@@ -71,4 +72,40 @@ test('image uncertainty and selected-project relationships remain explicit',asyn
 test('figure component supports intrinsic dimensions and escaped captions/credits',()=>{
  const html=editorialFigure({src:'/image.webp',width:1200,height:800,alt:'An illustration'},{caption:'A <caption>',credit:'Credit & source'});
  assert.match(html,/width="1200" height="800"/);assert.ok(html.includes('<figcaption>A &lt;caption&gt;'));assert.ok(html.includes('Credit &amp; source'));
+});
+
+test('quiet essay headings preserve every source byte beneath presentation wrappers',async()=>{
+ const essay=extractEssay(await read('writing/if-luck-is-structural/index.html'));
+ const adapted=quietEssayHeadings(essay.body);
+ assert.equal(adapted.replace(/<span class="heading-symbol" aria-hidden="true">([\s\S]*?)<\/span>/g,'$1'),essay.body);
+ assert.equal((adapted.match(/class="heading-symbol"/g)||[]).length,7);
+});
+
+test('professional case retains all source sections, prose and metadata; index excerpts come from sources',async()=>{
+ const {extractProfessional,experienceExcerpt,professional,professionalCase}=await import('../src/components/professional.mjs');
+ const source=await read(professional.featured.source);
+ const original=extractProfessional(source);
+ const built=await read('dist/work/china.html');
+ assert.equal(original.sections.length,8);
+ assert.deepEqual([...built.matchAll(/class="case-section(?: case-section--emphasis)?" id="([^"]+)"/g)].map(m=>m[1]),original.sections.map(s=>s.id));
+ for(const section of original.sections)assert.ok(built.includes(section.body),section.id);
+ assert.ok(built.includes(original.metadata));
+ const index=await read('dist/work/index.html');
+ assert.ok(index.includes(extractProfessional(await read('work/index.html')).sections[0].body));
+ assert.deepEqual(professional.experiences.map(r=>r.id),['family-wholesale','china','loblaw','walmart','canadian-tire']);
+ for(const record of professional.experiences){assert.ok(index.includes(experienceExcerpt(record)));assert.ok(index.includes(record.href));}
+ assert.equal(professional.featured.hero.association,'inferred');
+ assert.equal(professional.featured.hero.editorialConfirmation,'pending');
+ assert.ok(professional.featured.hero.caption.includes('Client unspecified'));
+ assert.ok(built.includes(projects.find(p=>p.id==='project-photography').paragraphs[0]));
+ assert.throws(()=>professionalCase(source,{...professional.featured,sections:professional.featured.sections.slice(1)}),/Unmapped/);
+ const withoutMedia=professionalCase(source,{...professional.featured,hero:null,relatedProjects:[],relatedWriting:[],next:null});
+ assert.ok(!withoutMedia.includes('case-hero-image'));
+ assert.ok(!withoutMedia.includes('id="projects"'));
+ assert.ok(!withoutMedia.includes('id="writing-title"'));
+ assert.ok(withoutMedia.includes('Have a problem to solve?'));
+});
+
+test('resolved prototype provenance matches the independently supplied Git blob hash',()=>{
+ assert.equal(execFileSync('git',['hash-object','landing-prototype.html'],{encoding:'utf8'}).trim(),'59a3e89ac97885928a8ee17554ba1e4241503d35');
 });

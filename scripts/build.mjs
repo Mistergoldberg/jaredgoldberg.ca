@@ -2,6 +2,7 @@ import {readFile,writeFile,mkdir,rm,cp,access,open} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {fieldGuidePage,forewordPage} from '../src/components/field-guide.mjs';
+import {professionalIndex,professionalCase,professional} from '../src/components/professional.mjs';
 import {execFileSync} from 'node:child_process';
 import {page,projectGrid,essayGrid,contact} from '../src/components/editorial.mjs';
 import {essayPage} from '../src/components/essay.mjs';
@@ -26,13 +27,15 @@ export async function build(){
   await put('landing-prototype.html',await read('landing-prototype.html'));
   await put('assets/css/editorial-system.css',await read('assets/css/editorial-system.css'));
   await put('design-system.html',await read('design-system.html'));
-  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css')));
+  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css')));
   const home=(await read('src/content/home-intro.html'))+projectGrid()+(await read('src/content/practice.html'))+essayGrid()+contact('Need a hand?');
   await put('index.html',page({title:'Jared Goldberg — Selected work & ideas',description:'Jared Goldberg is a designer, writer, and builder working across education, art, software, and photography.',body:home}));
   const first=writing[0];
   await put(`writing/${first.slug}/index.html`,essayPage(await read(`writing/${first.slug}/index.html`),first));
   await put('writing/index.html',fieldGuidePage());
   await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));
+  await put('work/index.html',professionalIndex());
+  await put(professional.featured.path.slice(1),professionalCase(await read(professional.featured.source)));
   await put('assets/js/field-guide.js',await read('src/scripts/field-guide.js'));
   await cp(resolve(root,'assets/field-guide'),resolve(output,'assets/field-guide'),{recursive:true});
   // Curated, tracked gallery bundle; no dependency on the original untracked workspace.

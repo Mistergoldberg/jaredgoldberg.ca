@@ -62,3 +62,13 @@
     .editorial .projects--focused .project-link > * { grid-column:1 !important; grid-row:auto; }
   }
 }
+
+/* 01C review alternative: quiet section numbers, source symbols retained in markup. */
+@layer jg-components {
+  .editorial .heading-symbol { display:none; }
+  .editorial .essay-body { counter-reset:essay-section; }
+  .editorial .essay-body h2::before { counter-increment:essay-section; content:counter(essay-section,decimal-leading-zero); display:block; color:var(--jg-accent); font-size:var(--jg-type-caption); letter-spacing:var(--jg-tracking-label); margin-block-end:var(--jg-space-3); }
+  .editorial .essay-aside ol { counter-reset:essay-toc; }
+  .editorial .essay-aside li a { display:grid; grid-template-columns:1.75em minmax(0,1fr); gap:var(--jg-space-2); }
+  .editorial .essay-aside li a::before { counter-increment:essay-toc; content:counter(essay-toc,decimal-leading-zero); color:var(--jg-accent); font-variant-numeric:tabular-nums; }
+}

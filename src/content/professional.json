@@ -1,0 +1,141 @@
+{
+  "title": "Real Systems I've Worked Inside",
+  "introduction": "I didn't plan a career. I followed questions.",
+  "experiences": [
+    {
+      "id": "family-wholesale",
+      "name": "Family wholesale business",
+      "context": "Where the questions began",
+      "source": "about/index.html",
+      "section": "intro",
+      "paragraph": 0,
+      "href": "/about/#intro",
+      "linkLabel": "Read the background"
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "context": "Design, manufacturing & innovation",
+      "source": "work/china.html",
+      "section": "manufacturing",
+      "paragraph": 2,
+      "href": "/work/china.html",
+      "linkLabel": "Read the case study"
+    },
+    {
+      "id": "loblaw",
+      "name": "Loblaw",
+      "context": "Product management \u00b7 2016",
+      "source": "work/loblaw.html",
+      "section": "overview",
+      "paragraph": 0,
+      "href": "/work/loblaw.html",
+      "linkLabel": "Read the account"
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "context": "Walmart Connect \u00b7 2024",
+      "source": "work/walmart.html",
+      "section": "overview",
+      "paragraph": 0,
+      "href": "/work/walmart.html",
+      "linkLabel": "Read the account"
+    },
+    {
+      "id": "canadian-tire",
+      "name": "Canadian Tire",
+      "context": "In-store media \u00b7 2025",
+      "source": "work/canadian-tire.html",
+      "section": "overview",
+      "paragraph": 0,
+      "href": "/work/canadian-tire.html",
+      "linkLabel": "Read the account"
+    }
+  ],
+  "featured": {
+    "id": "china",
+    "source": "work/china.html",
+    "path": "/work/china.html",
+    "title": "Supply Chain as Infrastructure",
+    "context": [
+      {
+        "label": "Setting",
+        "value": "Shanghai, China"
+      },
+      {
+        "label": "Organization",
+        "value": "Bestway"
+      },
+      {
+        "label": "Joined",
+        "value": "2003"
+      },
+      {
+        "label": "Practice",
+        "value": "Design, manufacturing & innovation"
+      }
+    ],
+    "hero": {
+      "src": "/assets/landing-prototype/photography.webp",
+      "width": 1200,
+      "height": 675,
+      "alt": "Two models with colourful swimming rings beside the water, from the commercial photography portfolio",
+      "caption": "Commercial photography from the China years. Client unspecified.",
+      "association": "inferred",
+      "editorialConfirmation": "pending",
+      "evidence": "The shared project-photography record identifies this image with a selection of commercial work from the China years. It does not identify this photograph's client or connect it specifically to Bestway. Used as contextual editorial imagery only."
+    },
+    "sections": [
+      {
+        "id": "overview",
+        "label": "Context",
+        "heading": "Learning to read a system"
+      },
+      {
+        "id": "teaching",
+        "label": "Professional beginnings"
+      },
+      {
+        "id": "coordination",
+        "label": "The underlying system"
+      },
+      {
+        "id": "manufacturing",
+        "label": "Practice & reported outcomes"
+      },
+      {
+        "id": "scale",
+        "label": "The constraint & intervention",
+        "emphasis": true
+      },
+      {
+        "id": "innovation",
+        "label": "Implementation",
+        "emphasis": true
+      },
+      {
+        "id": "infrastructure",
+        "label": "Operating conditions"
+      },
+      {
+        "id": "why",
+        "label": "What carries forward"
+      }
+    ],
+    "relatedWriting": [
+      "real-systems-incentives",
+      "from-friction-to-first-test"
+    ],
+    "relatedProjects": [
+      "project-photography"
+    ],
+    "relationshipStatus": "proposed",
+    "relationshipEvidence": "Incentives connects the retail and manufacturing accounts; From Friction to First Test considers turning an idea into an operating system. The photography project's own description explicitly connects its work to the China years. No client attribution is inferred.",
+    "eyebrow": "China \u00b7 A study in coordination",
+    "next": {
+      "href": "/work/loblaw.html",
+      "title": "Loblaw: Learning How Big Systems Actually Work"
+    }
+  }
+}
