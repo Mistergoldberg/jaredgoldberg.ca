@@ -48,3 +48,17 @@
     .editorial .projects--compact .project-link { grid-row:auto; }
   }
 }
+@layer jg-components {
+  .editorial .essay-hero-series { font-size:var(--jg-type-label); color:var(--jg-muted); }
+  .editorial .projects--focused .section-heading-copy > p { font-size:var(--jg-type-body); }
+  .editorial .projects--focused .project { grid-column:1/-1; grid-row:auto; display:block; }
+  .editorial .projects--focused .project-link { grid-template-columns:repeat(12,minmax(0,1fr)); grid-template-rows:auto auto auto auto; column-gap:var(--jg-grid-gap); }
+  .editorial .projects--focused .project-image { grid-column:span 5; grid-row:1/5; align-self:start; }
+  .editorial .projects--focused .project-link > :not(.project-image) { grid-column:6/-1; }
+}
+@layer jg-responsive {
+  @media(max-width:48rem){
+    .editorial .projects--focused .project-link { grid-template-columns:minmax(0,1fr); }
+    .editorial .projects--focused .project-link > * { grid-column:1 !important; grid-row:auto; }
+  }
+}

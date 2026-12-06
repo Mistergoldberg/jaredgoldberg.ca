@@ -1,5 +1,7 @@
 import {readFile,writeFile,mkdir,rm,cp,access,open} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
+import {createHash} from 'node:crypto';
+import {fieldGuidePage,forewordPage} from '../src/components/field-guide.mjs';
 import {execFileSync} from 'node:child_process';
 import {page,projectGrid,essayGrid,contact} from '../src/components/editorial.mjs';
 import {essayPage} from '../src/components/essay.mjs';
@@ -24,24 +26,31 @@ export async function build(){
   await put('landing-prototype.html',await read('landing-prototype.html'));
   await put('assets/css/editorial-system.css',await read('assets/css/editorial-system.css'));
   await put('design-system.html',await read('design-system.html'));
-  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css')));
+  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css')));
   const home=(await read('src/content/home-intro.html'))+projectGrid()+(await read('src/content/practice.html'))+essayGrid()+contact('Need a hand?');
   await put('index.html',page({title:'Jared Goldberg — Selected work & ideas',description:'Jared Goldberg is a designer, writer, and builder working across education, art, software, and photography.',body:home}));
   const first=writing[0];
   await put(`writing/${first.slug}/index.html`,essayPage(await read(`writing/${first.slug}/index.html`),first));
-  // Existing gallery is a local dependency, preserved byte-for-byte except its navigation
-  // in the generated preview. Its source, image pipeline and transitions are untouched.
-  let photographyAvailable=true;
-  try{await access(resolve(root,'photography/index.html'));}catch{photographyAvailable=false;}
-  if(photographyAvailable){
-    await cp(resolve(root,'photography'),resolve(output,'photography'),{recursive:true,filter:p=>!p.split('/').includes('node_modules')});
-    let gallery=restrictIndexing(await read('photography/index.html'));
-    gallery=gallery.replace(/<nav class="menu-panel__nav"[\s\S]*?<\/nav>/,`<nav class="menu-panel__nav" aria-label="Primary"><ul class="menu-panel__links">${[{label:'Home',href:'/'},...navigation].map(n=>`<li><a class="menu-panel__link" href="${n.href}"><span class="menu-panel__text">${n.label}</span></a></li>`).join('')}</ul></nav>`);
-    await put('photography/index.html',gallery);
-    await put('assets/js/photography-gallery.js',await read('src/legacy/photography-gallery.js'));
-  }else{
-    throw new Error('Local photography application missing. Restore photography/ from the preserved workspace before previewing; see README.md and docs/audit/ARCHITECTURE.md.');
+  await put('writing/index.html',fieldGuidePage());
+  await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));
+  await put('assets/js/field-guide.js',await read('src/scripts/field-guide.js'));
+  await cp(resolve(root,'assets/field-guide'),resolve(output,'assets/field-guide'),{recursive:true});
+  // Curated, tracked gallery bundle; no dependency on the original untracked workspace.
+  const galleryAssets=JSON.parse(await read('src/content/photography-assets.json'));
+  for(const file of galleryAssets.files){
+    const bytes=await readFile(resolve(root,file.asset));
+    if(createHash('sha256').update(bytes).digest('hex')!==file.sha256)throw new Error('Gallery asset checksum changed: '+file.asset);
+    await put(file.output.slice(1),bytes);
   }
+  let gallery=restrictIndexing(await read('src/legacy/photography/index.html'));
+  for(const [original,derivative] of Object.entries(galleryAssets.fallbacks))gallery=gallery.replaceAll(original,derivative);
+  gallery=gallery.replace(/<nav class="menu-panel__nav"[\s\S]*?<\/nav>/,`<nav class="menu-panel__nav" aria-label="Primary"><ul class="menu-panel__links">${[{label:'Home',href:'/'},...navigation].map(n=>`<li><a class="menu-panel__link" href="${n.href}"><span class="menu-panel__text">${n.label}</span></a></li>`).join('')}</ul></nav>`);
+  gallery=gallery.replace('site-header__inner--no-brand">','site-header__inner--no-brand"><a class="portfolio-home" href="/">jaredgoldberg.ca</a>').replace('</head>','<link rel="stylesheet" href="/assets/css/photography-navigation.css"></head>');
+  await put('photography/index.html',gallery);
+  await put('assets/css/photography-navigation.css',await read('src/styles/photography-navigation.css'));
+  await put('assets/js/photography-gallery.js',await read('src/legacy/photography-gallery.js'));
+  // Review-only asset contact sheets. Never linked from product navigation.
+  await cp(resolve(root,'docs/review/image-library'),resolve(output,'review/images'),{recursive:true});
   // Do not send development traffic into production analytics. Only generated copies change.
   for(const name of ['wiki.js','analytics-placeholders.js']){
     const file=`assets/js/${name}`;
@@ -50,7 +59,7 @@ export async function build(){
     await put(file,script);
   }
   await put('robots.txt','User-agent: *\nDisallow: /\n');
-  await put('preview.json',JSON.stringify({project:'JG-REDESIGN-01',environment:'preview',productionReady:false,photographyAvailable},null,2));
+  await put('preview.json',JSON.stringify({project:'JG-REDESIGN-01',environment:'preview',productionReady:false,photographyAvailable:true},null,2));
   console.log('Built JG-REDESIGN-01 preview in dist/ (production sources unchanged).');
   }finally{await lock.close();await rm(lockPath,{force:true});}
 }

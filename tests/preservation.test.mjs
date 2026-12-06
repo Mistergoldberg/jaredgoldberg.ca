@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {extractEssay} from '../src/components/essay.mjs';
-import {projectGrid,projects} from '../src/components/editorial.mjs';
+import {projectGrid,projects,editorialFigure} from '../src/components/editorial.mjs';
 const read=p=>readFile(p,'utf8');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 test('frozen landing and all original published sources remain byte-identical',async()=>{
@@ -30,7 +30,45 @@ test('preview has indexing barriers and refuses a production build',async()=>{
  assert.throws(()=>execFileSync(process.execPath,['scripts/build.mjs'],{env:{...process.env,BUILD_ENV:'production'},stdio:'pipe'}));
 });
 test('gallery data/markup stays intact and recovered behavior matches original Git object',async()=>{
- const source=await read('photography/index.html'),built=await read('dist/photography/index.html');
+ const bundle=JSON.parse(await read('src/content/photography-assets.json'));
+ let source=await read('src/legacy/photography/index.html');
+ assert.equal(hash(Buffer.from(source)),bundle.sourceHTMLSHA256);
+ for(const [original,derivative] of Object.entries(bundle.fallbacks))source=source.replaceAll(original,derivative);
+ const built=await read('dist/photography/index.html');
  const main=s=>s.match(/<main\b[\s\S]*?<\/main>/)[0];assert.equal(main(built),main(source));
  assert.equal(await read('src/legacy/photography-gallery.js'),execFileSync('git',['show','669dbfb:assets/js/photography-gallery.js'],{encoding:'utf8'}));
+});
+
+test('editorial inventory retains all 26 source titles, dates, URLs and published arc order',async()=>{
+ const guide=JSON.parse(await read('src/content/field-guide.json'));const oldIndex=await read('writing/index.html');
+ assert.equal(guide.essays.length,26);assert.equal(guide.arcs.length,5);
+ assert.deepEqual(guide.arcs.flatMap(a=>a.slugs),guide.essays.map(e=>e.slug));
+ const sections=[...oldIndex.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].map(m=>m[0]).filter(s=>/<div class="section-title">[^<]*Arc /.test(s));
+ for(const [i,section] of sections.entries())assert.deepEqual([...section.matchAll(/<a href="([^"/]+)\/"/g)].map(m=>m[1]),guide.arcs[i].slugs);
+ for(const essay of guide.essays){
+  const source=await read(essay.source);assert.equal(hash(Buffer.from(source)),essay.sourceSHA256);
+  const schema=JSON.parse(source.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  assert.equal(essay.datePublished,schema.datePublished);assert.equal(essay.originalCategory,schema.articleSection||null);
+  assert.ok(source.includes('href="'+essay.url+'"'));
+ }
+});
+test('curated photography bundle is complete without the original working directory',async()=>{
+ const manifest=JSON.parse(await read('src/content/photography-assets.json'));
+ assert.equal(manifest.files.length,240);
+ for(const file of manifest.files)assert.equal(hash(await readFile(file.asset)),file.sha256,file.asset);
+ const generated=await read('dist/photography/index.html');
+ assert.ok(!/(?:landscape|portrait)\/image-\d+\.jpg/.test(generated));
+ for(const path of Object.values(manifest.fallbacks))assert.ok(manifest.files.some(f=>f.output==='/photography/'+path));
+});
+test('image uncertainty and selected-project relationships remain explicit',async()=>{
+ const associations=JSON.parse(await read('src/content/image-associations.json')).selections;
+ for(const image of associations){assert.equal(image.editorialConfirmation,'pending');assert.equal(image.association,'inferred');assert.ok(image.evidence);assert.equal(hash(await readFile(image.asset)),image.assetSHA256);}
+ const relationships=JSON.parse(await read('src/content/relationships.json'));
+ const first=relationships.essays['if-luck-is-structural'];assert.deepEqual(first.projects,['project-money-club']);
+ const built=await read('dist/writing/if-luck-is-structural/index.html');assert.ok(built.includes(first.introduction));
+ assert.equal((built.match(/class="project-link"/g)||[]).length,1);
+});
+test('figure component supports intrinsic dimensions and escaped captions/credits',()=>{
+ const html=editorialFigure({src:'/image.webp',width:1200,height:800,alt:'An illustration'},{caption:'A <caption>',credit:'Credit & source'});
+ assert.match(html,/width="1200" height="800"/);assert.ok(html.includes('<figcaption>A &lt;caption&gt;'));assert.ok(html.includes('Credit &amp; source'));
 });

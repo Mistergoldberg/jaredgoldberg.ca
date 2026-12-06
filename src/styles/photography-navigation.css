@@ -1,0 +1,3 @@
+/* Only the gallery's route back to the hub; existing stage and transitions are untouched. */
+.portfolio-home { display:inline-flex; align-items:center; min-height:44px; margin-inline-end:auto; padding:8px 12px; color:#fff; background:rgba(0,0,0,.72); font:600 16px/1.25 system-ui,sans-serif; text-decoration:none; }
+.portfolio-home:focus-visible { outline:3px solid #fff; outline-offset:4px; }

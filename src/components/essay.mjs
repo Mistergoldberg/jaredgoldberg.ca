@@ -1,5 +1,8 @@
+import {readFileSync} from 'node:fs';
+import {essayEntry,guide} from './field-guide.mjs';
 import {escapeHTML as e,image,projectGrid,essayGrid,contact,page} from './editorial.mjs';
 import {writing} from '../content/editorial.mjs';
+const relationships=JSON.parse(readFileSync(new URL('../content/relationships.json',import.meta.url)));
 // Narrow adapter for the existing wiki-format sources; fail if their structure changes.
 // Keep the essay's original HTML sections, citations, IDs and sequence verbatim.
 export function extractEssay(source) {
@@ -8,6 +11,7 @@ export function extractEssay(source) {
   const boundary=main.indexOf('<section class="essay-footer-links');
   if(boundary<0)throw new Error('Missing continuation boundary');
   const titleMatch=main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
+  if(!titleMatch)throw new Error('Missing essay title');
   const content=main.slice(0,boundary).trim();
   const body=content.replace(titleMatch[0],'');
   const continuation=main.slice(boundary).match(/^<section\b[\s\S]*?<\/section>/)?.[0];
@@ -21,10 +25,13 @@ export function extractEssay(source) {
 }
 export function essayPage(source,entry) {
   const essay=extractEssay(source);
+  const relation=relationships.essays[entry.slug];
+  const inventory=guide.essays.find(w=>w.slug===entry.slug);
+  const arc=guide.arcs.find(a=>a.id===inventory?.arcId);
   const date=new Date(essay.schema.datePublished+'T12:00:00Z').toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
   const headings=[...essay.body.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map(m=>m[1]);
   const ids=[...essay.body.matchAll(/<section id="([^"]+)"/g)].map(m=>m[1]).slice(1);
   const illustration={...entry,src:'/assets/landing-prototype/'+entry.image};
-  const body=`<article class="longform"><header class="essay-hero wrap"><div class="essay-hero-copy stack"><p class="eyebrow">${e(entry.category)}</p><h1>${essay.title}</h1><p class="essay-deck">${e(entry.summary)}</p><p class="essay-meta"><span>By ${e(essay.schema.author.name)}</span><time datetime="${e(essay.schema.datePublished)}">${date}</time><span>${essay.readingMinutes} min read</span></p></div><figure class="essay-hero-image">${image(illustration,{eager:true})}</figure></header><div class="essay-layout wrap"><aside class="essay-aside"><p class="eyebrow">In this essay</p><nav aria-label="On this page"><ol>${headings.map((h,i)=>`<li><a href="#${ids[i]}">${h}</a></li>`).join('')}</ol></nav><p class="essay-series">${e(essay.schema.isPartOf?.name||'From the field guide')}</p></aside><div class="essay-reading"><div class="essay-body">${essay.body}</div><nav class="essay-continuation" aria-label="Essay series">${essay.continuation}</nav></div></div></article>${projectGrid({compact:true})}${essayGrid(writing.filter(w=>w.slug!==entry.slug))}${contact()}`;
+  const body=`<article class="longform"><header class="essay-hero wrap"><div class="essay-hero-copy stack"><p class="eyebrow">${e(entry.category)}</p>${arc?`<p class="essay-hero-series"><a href="/writing/#${arc.id}">${e(arc.title)}</a> · ${inventory.orderWithinArc} of ${arc.slugs.length}</p>`:''}<h1>${essay.title}</h1><p class="essay-deck">${e(entry.summary)}</p><p class="essay-meta"><span>By ${e(essay.schema.author.name)}</span><time datetime="${e(essay.schema.datePublished)}">${date}</time><span>${essay.readingMinutes} min read</span></p></div><figure class="essay-hero-image">${image(illustration,{eager:true})}</figure></header><div class="essay-layout wrap"><aside class="essay-aside"><p class="eyebrow">In this essay</p><nav aria-label="On this page"><ol>${headings.map((h,i)=>`<li><a href="#${ids[i]}">${h}</a></li>`).join('')}</ol></nav><p class="essay-series">${e(essay.schema.isPartOf?.name||'From the field guide')}</p></aside><div class="essay-reading"><div class="essay-body">${essay.body}</div><nav class="essay-continuation" aria-label="Essay series">${essay.continuation}</nav></div></div></article>${relation?projectGrid({ids:relation.projects,focused:relation.projects.length===1,introduction:relation.introduction}):projectGrid({compact:true})}${relation?essayGrid(relation.relatedWriting.map(essayEntry),{illustrated:false}):essayGrid(writing.filter(w=>w.slug!==entry.slug))}${contact()}`;
   return page({title:essay.title+' | Jared Goldberg',path:`/writing/${entry.slug}/`,body,originalMetadata:essay.metadata});
 }

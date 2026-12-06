@@ -1,0 +1,26 @@
+{
+  "status":"Explicit editorial proposals for review; not automatic recommendations or confirmed publication relationships.",
+  "essays":{
+    "if-luck-is-structural":{
+      "projects":["project-money-club"],
+      "relatedWriting":["civic-design-failure","real-systems-incentives"],
+      "introduction":"This essay asks how we make systems more legible. The Money Club explores that question through making, selling, and learning how money works.",
+      "evidence":"Essay sections A Different Question and What Literacy Actually Means call for systems and financial literacy. The existing Money Club project introduction describes children making and selling things to understand economics. Related essays belong to the same published Civic Response arc.",
+      "confirmation":"pending"
+    },
+    "medium-is-the-message":{
+      "projects":["project-picarty"],
+      "relatedWriting":["the-misaligned-compass","real-systems-incentives"],
+      "evidence":"Candidate: the source examines how media environments shape participation; existing Picarty copy explicitly turns passive consumers into active participants. Not yet rendered in a migrated essay.",
+      "confirmation":"pending"
+    }
+  },
+  "investigations":{
+    "arc-4":{"projects":["project-money-club"],"evidence":"The published arc explores systems literacy, financial education and maker markets, all present in the existing Money Club project description.","confirmation":"pending"},
+    "arc-5":{"projects":["project-money-club"],"evidence":"Several existing essay titles explicitly name The Money Club and examine its platform/civic infrastructure role.","confirmation":"pending"}
+  },
+  "unassignedProjects":{
+    "project-duchamped":"No art/value essay was identified in this 26-essay collection that justifies a confirmed specific relationship. Revisit with source material.",
+    "project-photography":"China/consumer-culture professional essays exist under work/, outside this essay inventory. Evaluate those sources in their portfolio increment; do not fabricate a writing relationship."
+  }
+}

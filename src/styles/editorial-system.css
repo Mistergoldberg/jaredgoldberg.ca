@@ -171,6 +171,7 @@
   .editorial :where(.wordmark span, .hero h1 span), .editorial .hero .eyebrow { color: var(--jg-accent); }
   .editorial .site-nav { display: flex; gap: var(--jg-grid-gap); }
   .editorial .site-nav a { display: inline-flex; align-items: center; min-block-size: var(--jg-touch-min); font-size: var(--jg-type-label); font-weight: var(--jg-weight-link); text-decoration: none; }
+  .editorial .site-nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--jg-accent); text-underline-offset: .4em; text-decoration-thickness: 2px; }
   .editorial .hero { padding-block: var(--jg-space-16) var(--jg-section-space); align-items: center; }
   .editorial .portrait img { aspect-ratio: 4 / 5; object-fit: cover; }
   .editorial :where(.hero-copy, .practice-copy) > p:not(.eyebrow) { color: var(--jg-muted); font-size: var(--jg-type-lead); }
