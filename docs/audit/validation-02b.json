@@ -1,0 +1,22 @@
+{
+  "project": "JG-REDESIGN-02B",
+  "date": "2026-12-06",
+  "commit": "2a90da78b850cf8f3fd2ff50ad513eb38beb5764",
+  "cleanFullHistoryCheckout": true,
+  "nodeModulesPresent": false,
+  "externalImageLibraryRequired": false,
+  "build": "passed",
+  "preservationTests": 21,
+  "layoutChecks": 49,
+  "illustratedCardPlacements": 37,
+  "heroViewportChecks": 54,
+  "essays": 27,
+  "aboutFocusedChecks": "passed",
+  "frozenAndPublishedSources": "unchanged",
+  "proposals": [
+    "About connective copy and narrative labels",
+    "Contextual China image pairing",
+    "About essay selection",
+    "Maiden Voyage Arc IV placement and related reading"
+  ]
+}
