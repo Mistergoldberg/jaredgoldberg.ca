@@ -1,14 +1,28 @@
-# Production restoration procedure
+# Restore the production snapshot
 
-Status: recovery specification; no successful remote restoration is yet recorded. Do not use this document as a PASS receipt. The available executable is the read-only `python3 scripts/backup/preflight.py inspect`; snapshot and restoration commands remain gated by bucket-policy confirmation.
+Use a trusted workstation and a private, non-served directory. Obtain the separately held age recovery identity and Backblaze access from [SECURITY.md](SECURITY.md). The original production root is not required. Never restore directly over a serving directory during rehearsal.
 
-1. Obtain independent hosting, Backblaze and age identity access using [SECURITY.md](SECURITY.md). Use a private, non-served recovery directory on a trusted machine with sufficient free space. Do not require access to the original document root.
-2. Read the private successful-backup receipt and identify the exact ciphertext version, expected size and SHA-256. Download `jaredgoldberg-ca-production-latest.tar.gz.age` from the confirmed bucket; prefer the recorded version ID while it remains retained. Compare ciphertext size/digest before decryption. If the receipt or expected version cannot be reconciled, stop and investigate.
-3. Decrypt with the separately held age identity. Authentication or decryption failure must abort. Keep plaintext confined to private storage; never print its manifest or student-resource contents in a shared log.
-4. Validate archive structure before extraction: reject absolute paths, traversal, duplicate names, unexpected device/FIFO entries and links that escape the intended restore mapping. Use a new empty destination. Validate all expected entries and reject unmanifested extras.
-5. Extract to the isolated recovery environment, then verify the exact inventory, every regular-file SHA-256 and size, directory metadata, numeric UID/GID, modes, timestamps, symlink targets and configuration inventory. On Linux, apply and inspect ownership/modes plus any recorded ACLs/xattrs. A macOS ownership-metadata comparison is not proof that Linux ownership was applied.
-6. Verify `/money/` exists and its files match the private manifest without copying student material into Git. Check the Nginx vhost and redirect rules against captured hashes. Reconcile all shared non-secret dependencies and authenticated Cloudflare/DNS records.
-7. Validate Nginx in an isolated configuration environment with newly issued or test certificates and loopback-only serving. Never reload the shared production Nginx instance as part of rehearsal. Record any platform-specific validation not yet executed.
-8. Write a private restore receipt with archive/version identity, manifest digest, file counts, integrity/metadata/configuration results, tool versions and timestamp. Publish only sanitized PASS/HOLD evidence. PASS requires all mandatory checks, including independent recovery-key access.
+1. Retrieve the private successful `backup-receipt.json`; record `upload.file_id`, `upload.sha256`, size, predecessor identity and manifest SHA-256. Download the exact recorded B2 version while it remains available, or reconcile the fixed latest object with its corresponding receipt. Stop if the version/receipt does not match. The native API uses header-based authentication; never put the key/token in a URL or shell argument.
+2. Verify ciphertext size and SHA-256 against that receipt. Use the standalone download command below when credentials and the private receipt are available; it authenticates and verifies the exact version without acquiring a production lock or reading the source server.
+3. Decrypt using the independent local identity, then verify/extract with `snapshot.py`. Use a new destination that does not exist. Keep plaintext private.
 
-An actual recovery activation needs separate authorization. Restore to a new immutable site directory, validate it, then switch the approved root under the deployment lock. Retain the verified predecessor and original configuration. Do not overwrite the remote pre-deployment backup during recovery or rollback. Follow [ROLLBACK.md](../release/ROLLBACK.md) for the physical-root migration boundary.
+```sh
+# Commands run from the checked-out tools; no production source access is needed.
+python3 scripts/backup/restore.py --receipt '/private/path/backup-receipt.json' --destination '/private/path/new-recovery'
+
+# For an already downloaded ciphertext verified against its receipt:
+~/.config/jg-backup/tools/age -d -i ~/.config/jg-backup/recovery.agekey -o '/private/path/recovered.tar.gz' '/private/path/remote-downloaded.age'
+python3 scripts/backup/snapshot.py verify '/private/path/recovered.tar.gz' --destination '/private/path/new-extraction'
+```
+
+The verifier first validates the entire archive: exact manifest/member set, safe paths, no duplicates or unsupported members, ownership/mode/time metadata, file SHA-256 and link targets. It rejects paths beneath symlinks. It then creates directories/files and finally links, restores modes/timestamps, and verifies extracted files. Absolute symlinks are preserved only when their target is also captured under `rootfs`; they are never followed during extraction. Synthetic parent directories are private scaffolding, not extra production files.
+
+On a Linux recovery host, invoke the verifier as root with `--apply-ownership` to apply and validate numeric UID/GID. The initial macOS rehearsal validates ownership information in the archive and manifest but deliberately leaves extracted files owned by the local operator. Review UID/GID mappings before activation. The current production owners include 0:0 and 501:50; do not blindly replace them with www-data.
+
+The extracted `rootfs/var/www/jaredgoldberg.ca/public_html` includes `/money/` and hidden entries. Site/shared configuration is under `rootfs/etc/`. Additional evidence/instructions are in `metadata/`; the archive also contains its standalone verifier in `recovery/snapshot.py`. Do not execute a verifier taken from an untrusted archive before validating the ciphertext against a trusted receipt; use the reviewed repository copy first.
+
+Recreate the documented OS/Nginx dependencies, restore the reviewed configuration and reissue certificates through the authorized ACME process. The shared default-deny listener references another site's certificate: do not copy its private key from this snapshot (it is excluded); provide appropriate separately recovered or newly issued shared-listener material. The snapshot does not contain other enabled sites, so do not deploy its shared nginx.conf onto a multi-site host blindly. Validate a complete isolated Nginx configuration before any authorized activation.
+
+Use the archived Cloudflare/DNS export to reconcile the zone. Reapplying DNS, TLS/cache policies, redirects or other rules requires separate authorization. No restoration tool changes Cloudflare or Nginx, reloads a service, schedules a job or activates a site.
+
+Write and preserve the restoration receipt, original successful backup receipt and verified local predecessor. Actual recovery activation uses the approved deployment lock and [ROLLBACK.md](../release/ROLLBACK.md). Never overwrite the pre-deployment B2 object as part of rollback.

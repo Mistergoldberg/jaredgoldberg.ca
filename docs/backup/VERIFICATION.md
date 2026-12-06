@@ -1,39 +1,53 @@
 # JG-BACKUP-01 verification
 
-**Disaster recovery gate: HOLD.** Work started from `f3e4435` on `redesign/JG-REDESIGN-01`; draft PR #1 remains open. No production/staging activation, Nginx/DNS/Cloudflare change, schedule, lifecycle change or PR merge is authorized.
+**Backup and disaster recovery gate: PASS.** The initial real encrypted B2 upload and isolated local restoration succeeded on 2026-12-06. A separate recovery invocation then downloaded and restored the recorded version without any SSH or production-root access. This is not authorization for staging activation, production deployment, Nginx/DNS/Cloudflare changes or PR merge.
 
-## Evidence obtained
+## Real verification
 
-- Read-only origin check counts 69 regular files (1,623,910 bytes), 42 directories including the root, no symlinks/special files or xattrs, and numeric owner pairs 0:0 and 501:50. Modes are 0644/0755. `/money/` exists; the enabled Nginx vhost is a symlink. This full traversal includes hidden entries, unlike the earlier 63-file non-hidden inventory. The historical 03A three-file snapshot remains insufficient; no complete replacement is yet verified.
-- Reviewed existing Duchamped backup implementation and located protected Restic configurations for Duchamped, Picarty and TSA. Those unrelated systems were not changed.
-- Owner entered the existing B2 key through hidden local prompts. Protected configuration is outside Git. Authenticated B2 discovery confirms one private bucket, `jaredgoldberg-ca-backups`, endpoint `https://s3.us-east-005.backblazeb2.com`, and the bucket-wide latest-only lifecycle rule.
-- The application key lacks `readBucketRetentions`. Object Lock metadata is explicitly unreadable, not disabled. No permissions were changed. Bucket-setting confirmation is pending.
-- No authenticated Cloudflare configuration source has been identified. Public DNS and 03A observations cannot establish configured rules, TLS mode or cache policies.
-- The read-only preflight suite covers credential absence, simulated HTTP 401, bucket scope, each required capability, endpoint mismatch/exfiltration, redirects, lifecycle overlap/current-version expiration, unknown Object Lock, private-file permissions, symlinks and Git-contained storage.
+The complete source identity is `78f0fb7abc108c6c544d10ef56bf1ddc3d0e908cdeafcb487ccebf9c0934b985`. It covers source content and metadata plus captured configuration; it does not assert a deployed Git commit. The identity was unchanged before capture, after capture and after remote restoration.
 
-## Required acceptance matrix
+The first complete run uploaded 857,130 bytes of age ciphertext, checked B2 size/SHA-1 and independent file-info, downloaded the exact uploaded version, matched ciphertext SHA-256, decrypted and compared the archive and manifest, then verified 124 restored entries. It includes 69 document-root files (including hidden entries and `/money/`), 42 document-root directories, seven configuration files, the enabled Nginx symlink and five recovery/metadata files. A final run may add expanded recovery instructions/version inventory; the final sanitized receipt is authoritative for the latest remote object.
 
-| Condition | Result | Evidence / remaining action |
+Numeric ownership is verified against tar headers and manifest; the macOS extraction does not claim to apply Linux UID/GID. Restored bytes, file set, modes, nanosecond timestamps and symlink target are verified. The dedicated recovery identity is outside Git on the operator workstation and was used successfully without production-server access. An additional offline/password-manager escrow copy is recommended but not claimed.
+
+The existing B2 key is confined to `jaredgoldberg-ca-backups`; no permissions or lifecycle policy changed. Authenticated metadata confirmed latest-only version expiration. The owner independently confirmed Object Lock disabled; the key cannot read that field. This evidence source is explicit and expires for deployment purposes after 24 hours. Restore-only access does not require a fresh observation.
+
+Cloudflare was inspected through the owner's signed-in Chrome session with GET requests only. The private export contains three DNS records, 56 settings, five rulesets with details, zero page rules and zero Worker routes. TLS mode is strict. No settings were modified. The export and all student materials/manifests remain outside Git and are included only inside the encrypted backup.
+
+## Acceptance matrix
+
+| Condition | Result | Evidence |
 |---|---|---|
-| Credential storage | PASS | Owner-enrolled 0600 file in 0700 directory outside Git; no secrets printed |
-| Application key authentication and bucket scope | PASS | Real B2 authorization, one dedicated bucket |
-| Lifecycle behavior | PASS | Authenticated matching rule: hidden deletion 1 day, current expiration null |
-| Object Lock | HOLD | Read capability absent; independently confirm bucket settings |
-| Complete production snapshot | NOT RUN | Policy prerequisite remains open |
-| Local archive encryption and verification | NOT RUN | No archive created |
-| Encrypted B2 upload | NOT RUN | No remote mutation performed |
-| Remote download and restoration | NOT RUN | No verified recovery copy |
-| Independent encryption-key access | NOT RUN | Recovery identity not yet generated/escrowed |
-| Incorrect/unavailable credentials | PASS (local simulation) | Missing-file and simulated unauthorized-response tests; real key separately authenticated |
-| Interrupted upload | NOT RUN | Required after upload implementation |
-| Archive corruption | NOT RUN | Required after archive implementation |
-| Checksum mismatch | NOT RUN | Required after verifier implementation |
-| Insufficient disk space | NOT RUN | Required after snapshot implementation |
-| Deployment lock contention | NOT RUN | Required after deployment integration |
-| Backup failure prevents activation | NOT RUN | Required in isolated release harness; no live deployment |
+| Complete backup creation | PASS | Real source snapshot including hidden entries and full configuration scope |
+| Local encryption/validation | PASS | Real age encryption, decryption, manifest and extracted-file verification before upload |
+| Encrypted upload | PASS | Real fixed-name B2 upload; returned size/SHA-1 and independent file-info verified |
+| Remote download/restoration | PASS | Exact uploaded version downloaded, SHA-256/decryption/extraction/full manifest verified |
+| Recovery without production root | PASS | Standalone restore command; no SSH/source reads |
+| Independent key accessibility | PASS | Workstation-held 0600 identity used for remote restoration |
+| Incorrect/unavailable credentials | PASS | Simulated unauthorized response, missing file and failed transport; no activation |
+| Interrupted upload | PASS | Simulation aborts and retains locally verified predecessor; no success receipt |
+| Archive corruption | PASS | Truncated archive rejected |
+| Checksum mismatch | PASS | Tampered plaintext and downloaded ciphertext rejected |
+| Ownership/symlink mismatch | PASS | Altered archive owner/link target rejected |
+| Insufficient disk space | PASS | Simulated zero free space aborts before snapshot |
+| Deployment lock contention | PASS | Local test plus real second SSH lock refused while first lock held |
+| Backup failure prevents activation | PASS | Executable release-gate test refuses activation after interrupted backup |
+| Post-activation rollback | PASS (isolated simulation) | Same gate retains predecessor and rolls back without another backup |
+| Wrong candidate/source identity | PASS | Invalid candidate or unexpected predecessor aborts |
 
-Run available tests with `python3 -B tests/backup-preflight.test.py -v`. They do not substitute for the requested end-to-end failure matrix or a real remote restoration.
+## Reproducible local checks
 
-## Next gated work
+```sh
+python3 -B tests/backup-preflight.test.py -v
+python3 -B tests/backup-recovery.test.py -v
+npm run build
+npm test
+```
 
-Confirm Object Lock; obtain zone-specific Cloudflare evidence; implement and test snapshot, encryption, upload and isolated restoration; generate/verify an independent age identity; execute the authorized initial manual backup; connect the verified backup receipt to the proposed deployment workflow under one lock; run all requested failure simulations. Only then assess PASS and prepare the JG-REDESIGN-03B handoff. Production deployment and protected staging activation remain separately unauthorized.
+The recovery suite requires verified `age` and sibling `age-keygen` binaries. It uses temporary fixture identities and an in-memory B2 transport; set `JG_TEST_AGE` if not installed in PATH or the private tools directory. It never reads the real B2 key or deploys a real site. The real backup/restore receipts separately establish actual B2 interoperability.
+
+Current counts: 16 preflight tests, 20 recovery/deployment tests and 24 publication-preservation tests. No public UI/build behavior changed, so no browser presentation checks are implicated. The earlier 03A browser/device/staging gates remain separate.
+
+Private run storage is `~/.local/state/jg-backup/`; configuration/identity are under `~/.config/jg-backup/`. Sanitized receipts are in `docs/backup/evidence/`. Earlier preflight HOLD evidence is historical, not the final gate. Never commit raw archives, configuration exports, manifests, application keys or student materials.
+
+The proposed workflow now has an executable transaction-bound backup gate. A live activation adapter and the first physical-root migration remain future authorized production work; this task did not install a production deployment path. The [03B handoff](../release/JG-REDESIGN-03B-HANDOFF.md) carries the verified recovery baseline into protected-staging planning.

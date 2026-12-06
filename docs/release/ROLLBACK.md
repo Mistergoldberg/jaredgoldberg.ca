@@ -1,6 +1,6 @@
 # Rollback plan
 
-No rollback or deployment was executed. Existing September evidence is insufficient for a full restore: the documented /var/backups location is absent and the discovered site backup contains only three selected files (homepage, About and component CSS). A new full baseline snapshot and restore rehearsal are prerequisites for production.
+No production rollback or deployment was executed. JG-BACKUP-01 now provides a complete encrypted production snapshot, off-host B2 copy and independent restore verification. The older September three-file snapshot is historical and insufficient. Every future production release must refresh the verified pre-deployment backup under the shared lock.
 
 ## Baseline capture after authorization
 
@@ -26,7 +26,7 @@ Before activation, demonstrate candidate → predecessor → candidate on isolat
 
 ## JG-BACKUP-01 recovery requirement
 
-The pre-deployment B2 snapshot must be remotely restored and verified before any production activation. Follow [backup architecture](../backup/ARCHITECTURE.md) and [restore procedure](../backup/RESTORE.md); the current disaster-recovery gate is [HOLD](../backup/VERIFICATION.md).
+The pre-deployment B2 snapshot must be remotely restored and verified before any production activation. Follow [backup architecture](../backup/ARCHITECTURE.md) and [restore procedure](../backup/RESTORE.md); the current disaster-recovery gate is [PASS](../backup/VERIFICATION.md).
 
 Retain a verified local predecessor, its configuration and the successful backup receipt under the same production deployment lock used by activation. Rollback must not create a post-deployment backup, replace the remote pre-deployment object, or delete a verified recovery copy. Use the local predecessor for fast rollback; use the verified B2 archive for disaster recovery when local storage is unavailable. Reverify bytes, identity and configuration after rollback. Never claim success from a link switch alone.
 

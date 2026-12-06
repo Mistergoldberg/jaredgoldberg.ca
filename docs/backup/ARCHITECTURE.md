@@ -1,56 +1,49 @@
 # JG-BACKUP-01 — deployment-integrated recovery
 
-The owner's deployment-only decision supersedes recurring-backup proposals. Run a backup only during an explicitly authorized production update or an explicitly invoked manual backup. No cron, systemd timer, scheduled retention script, or post-deployment overwrite is permitted. Existing backups for other sites are outside this change.
+Backups run only during an explicitly authorized production update or an explicitly invoked manual command. This supersedes recurring-backup proposals. No cron, systemd backup timers, scheduled retention, or post-deployment overwrite is installed. Other sites' backups remain separate.
 
-## Implementation gate
+## Destination and lifecycle
 
-Confirm bucket lifecycle and Object Lock before implementing the snapshot/upload workflow. The initial disaster-recovery gate passes only after a real encrypted upload, independent remote download, decryption, extraction and complete manifest verification. A successful credential preflight is not a backup receipt. Current evidence and unfinished work are in [VERIFICATION.md](VERIFICATION.md).
-
-## Confirmed destination
-
-Read-only authenticated discovery on 2026-12-06 identified the private bucket `jaredgoldberg-ca-backups` and S3 endpoint `https://s3.us-east-005.backblazeb2.com`. The existing application key is restricted to this bucket with no filename-prefix restriction. The fixed remote object is:
+Authenticated discovery confirmed private bucket `jaredgoldberg-ca-backups`, S3 endpoint `https://s3.us-east-005.backblazeb2.com`, and a single-bucket application key with no filename restriction. Native API/upload/download endpoints come from authenticated B2 responses. The one remote object name is:
 
 ```text
 jaredgoldberg-ca-production-latest.tar.gz.age
 ```
 
-Never add a timestamp to the remote name. UTC run identifiers belong inside the encrypted manifest and in private local run directories. Do not delete or hide the previous object before uploading its replacement. Retain verified local copies even after a replacement upload succeeds.
+UTC run identifiers occur only inside the ciphertext and private local directories. Uploading a new version supersedes the previous version without an explicit delete/hide call. The observed lifecycle rule is `daysFromHidingToDeleting: 1`, `daysFromUploadingToHiding: null`, prefix empty. Hidden versions expire asynchronously after eligibility; the latest version has no age-based expiration. [Backblaze lifecycle behavior](https://www.backblaze.com/docs/cloud-storage-lifecycle-rules). No policy change is made.
 
-The observed bucket-wide lifecycle rule has `daysFromHidingToDeleting: 1` and `daysFromUploadingToHiding: null`. A new version of the same name supersedes the previous version; hidden versions become eligible for expiration after one day. The latest version has no age-based expiration. Expiration is asynchronous, and Object Lock may delay it. This is not an immediate one-object purge. See [Backblaze lifecycle documentation](https://www.backblaze.com/docs/cloud-storage-lifecycle-rules). No lifecycle changes are authorized.
+Object Lock is **disabled according to the owner's dashboard confirmation on 2026-12-06**. The key lacks `readBucketRetentions`, so API null remains unreadable, not proof of disabled state. The tool records that distinction and accepts the independent observation for at most 24 hours. Subsequent deployments require fresh dashboard confirmation or an independently authorized read-capable inspection key. No key permissions were broadened.
 
-Object Lock was unreadable with this application key (`isClientAuthorizedToRead: false`, `value: null`). That does not mean disabled. Resolve this through independently recorded bucket settings or read-only inspection before backup implementation. Never add retention-management or governance-bypass privileges.
+## Executable workflow
 
-## Snapshot contract
+```sh
+python3 scripts/backup/preflight.py inspect
+python3 scripts/backup/backup.py identity
+python3 scripts/backup/backup.py manual --expected-identity '<recorded-content-identity>'
+```
 
-Capture the entire active production document root, including hidden entries, `/money/`, every page/asset, directory metadata and symlinks. No source/build allowlist may trim the backup. Record numeric UID/GID, modes, timestamps, link targets, regular-file sizes and SHA-256 for every entry. Detect changes during capture with before/after inventories and abort if they differ. Identify the legacy production state by content/configuration digest; the origin has no release marker proving a deployed Git SHA.
+`manual` is explicitly invoked; it does not activate a release. It takes a workstation lock and the production host's `/run/lock/jaredgoldberg-ca-deploy.lock`, checks expected identity, snapshots, encrypts, locally restores, uploads, downloads and restores again, checks unchanged source identity, then writes a durable PASS receipt. A failed step returns nonzero and retains private local copies. No background scheduler or cleanup service exists.
 
-Include only site-relevant configuration: active Nginx vhost, its enabled link, route/redirect rules, referenced non-secret includes, deployment configuration/ledger and release identity. Inventory shared dependencies separately instead of copying unrelated vhosts. Record ACLs/xattrs if present; preserve them or explicitly block completion if the implementation cannot restore them. Reject unexplained external document-root symlinks until their target content and recovery treatment are reviewed.
+`release_gate.deploy()` is the permanent executable gate for the proposed production workflow. A trusted host adapter supplies candidate validation, the same lock, `backup_locked(..., transaction_id=...)`, identity/activation checks and rollback. The gate checks a durable receipt bound to this transaction and predecessor, revalidates the retained local archive/ciphertext, rechecks current identity, then permits activation. Post-activation failure triggers rollback under the same lock. It never performs a post-deployment backup or cleanup. Tests use an isolated adapter. A live activation adapter is intentionally absent: the existing physical-root migration still requires separate authorization and implementation.
 
-Inside the encrypted archive include:
+## Exact capture scope
 
-- UTC capture timestamp and tool/source version.
-- Production release/content identity and active-root mapping.
-- Complete file inventory, SHA-256, ownership, modes, timestamps and symlink targets.
-- Configuration inventory and dependency/recovery mapping.
-- Zone-specific DNS records, Cloudflare rules/redirects, TLS and cache settings; mark public observations separately from authenticated configuration.
-- Deployment procedure and standalone recovery instructions.
+- Complete `/var/www/jaredgoldberg.ca/public_html`, including all hidden entries, `/money/`, pages and assets: observed 69 regular files, 42 directories including root.
+- `/etc/nginx/sites-available/jaredgoldberg.ca` and its enabled symlink.
+- Shared `nginx.conf`, `mime.types`, `conf.d/99-client-max-body-size.conf`, `conf.d/00-default-deny.conf`, non-secret Let's Encrypt TLS options and DH parameters.
+- Zone-specific authenticated Cloudflare export: DNS records, settings, page rules, rulesets/details and Worker routes, with observation time and source.
+- Deployment configuration/procedure, tool hashes, expected predecessor identity, complete recovery instructions and standalone verifier.
 
-Exclude other sites, unrelated private material, B2/Cloudflare credentials, SSH keys, TLS private keys and the age recovery identity. Certificates, provider access and secrets use the separate procedures in [SECURITY.md](SECURITY.md). Detect unexpected secrets inside the actual document root; do not silently omit production files and call the result complete.
+The shared default-deny configuration references another site's certificate. That private key/certificate material is excluded; recreate the shared default listener with separately recovered or newly issued certificates in an authorized host recovery. No unrelated website document root or vhost is captured.
 
-## Encryption and independent verification
+The scope guard rejects unreviewed Nginx includes/global files/modules, a changed physical-root layout, external symlink targets, special files, hardlinks or source ACLs/xattrs. Currently no source ACLs/xattrs/hardlinks were found. Supporting new metadata/dependencies requires a reviewed scope extension, never silent omission. The current `.env.example` is included only when it matches the reviewed, empty/placeholder tracked template checksum; a modified template or other credential-like filename stops capture.
 
-Create a private local archive, validate its inventory, encrypt with age, then decrypt a local verification copy and compare the complete manifest before upload. Use protected directories (0700) and files (0600), never a public web root. Reserve sufficient disk for capture, encryption, download and isolated extraction before starting. No plaintext archive or manifest enters Git or B2.
+## Manifest, integrity and retention
 
-Upload the verified ciphertext under the fixed name. Verify returned size and digest, download the exact uploaded version, compare ciphertext SHA-256, decrypt, and verify all extracted bytes, paths, metadata and links. The restoration verifier must work without source document-root access. A portable rehearsal may validate numeric ownership from archive metadata; a Linux privileged rehearsal must additionally demonstrate applying numeric ownership and modes. Distinguish those results in the receipt.
+`MANIFEST.json` inside the ciphertext records UTC capture time, source/content identity, platform, exact file/configuration inventory, SHA-256, sizes, numeric UID/GID, modes, nanosecond mtimes and symlink targets. Production has no deployed Git marker; its identity is a digest of the complete source metadata/content inventory, not a claim about a deployed commit. The source inventory must match before and after capture and again after remote restoration.
 
-Keep the source archive and a verified local predecessor through deployment and rollback. An ambiguous/interrupted upload requires remote reconciliation; no receipt or activation is allowed merely because an upload request was sent. Remote retention is not a substitute for a local verified predecessor.
+Age v1.4.0 encrypts on the operator workstation before any upload. A full local decrypt/extract/check must pass before the B2 replacement. B2 upload SHA-1/size and independent file-info checks precede download of the exact new version. Ciphertext SHA-256, decrypted archive SHA-256, manifest identity, every file and all recorded metadata/links must then match. Restoration is standalone and does not read the original production document root. The initial macOS rehearsal verifies numeric ownership metadata; it does not claim root-level ownership application. `--apply-ownership` is available for a privileged Linux recovery.
 
-## Deployment contract
+Private run directories under `~/.local/state/jg-backup/` retain the source archive, ciphertext, downloaded ciphertext, decrypted archive, extracted verification trees and receipts. All are inside 0700 storage outside Git. No automatic deletion exists. Keep at least one verified predecessor throughout deployment/rollback and never remove the only recovery copy. A failed or ambiguous upload cannot produce a successful receipt; reconcile its remote result before retrying. `upload-pending.json` records a confirmed upload awaiting restoration. The reviewed single-part size limit is 512 MiB; larger snapshots stop for a streaming/multipart design review.
 
-Under one production deployment lock: validate candidate, verify expected current identity, capture predecessor, encrypt/local-verify, upload/remote-restore-verify, durably record receipt, recheck current identity, activate candidate, validate activation, retain predecessor. Any failure before activation aborts activation. Failure afterward invokes rollback under the same lock using the verified predecessor. Never refresh the remote backup automatically after activation or during rollback.
-
-The current origin uses a physical `public_html` directory. First migration to immutable release directories and a `current` symlink needs its own authorized Nginx/root migration; a backup command must never perform it implicitly. See [deployment](../release/DEPLOYMENT.md) and [rollback](../release/ROLLBACK.md).
-
-## Existing tooling assessment
-
-The Duchamped, Picarty and TSA integrations use protected root-owned Restic credentials; Duchamped also uses operation locking and recovery validation. Reuse those protection and verification practices. Do not reuse their schedules, credentials, scope lists or Restic repository layout: a multi-object repository does not satisfy this task's single encrypted replacement-object contract.
+Existing Duchamped/Picarty/TSA Restic integrations supplied proven protected-credential, locking and restore-verification practices. Their schedules, credentials and multi-object repository layout were not reused. See [security](SECURITY.md), [restore](RESTORE.md), [verification](VERIFICATION.md), and [deployment](../release/DEPLOYMENT.md).

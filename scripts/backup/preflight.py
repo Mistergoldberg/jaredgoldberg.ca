@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import stat
 import sys
+import uuid
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -136,6 +137,8 @@ def inspect_scope(auth, config):
     require(bucket.get('name') in (None, config['bucket_name']), 'Configured bucket differs from application-key scope.')
     capabilities = set(allowed['capabilities'])
     missing = REQUIRED - capabilities
+    if missing == {'readBucketRetentions'} and object_lock_observation(config):
+        missing = set()
     require(not missing, 'Missing capabilities: ' + ', '.join(sorted(missing)) + '. No permissions changed.')
     prefix = allowed.get('namePrefix') or ''
     require(OBJECT.startswith(prefix), 'Application-key prefix excludes the fixed backup object name.')
@@ -147,7 +150,22 @@ def inspect_scope(auth, config):
     return storage, bucket['id'], capabilities
 
 
-def inspect_bucket(bucket):
+def object_lock_observation(config):
+    observation = config.get('object_lock_observation')
+    if not observation:
+        return None
+    require(observation['bucket_name'] == config['bucket_name']
+            and observation['source'] == 'owner-confirmed-dashboard'
+            and observation['isFileLockEnabled'] is False,
+            'Invalid independent Object Lock observation.')
+    observed = datetime.datetime.fromisoformat(observation['observed_at_utc'])
+    require(observed.tzinfo is not None, 'Object Lock observation needs a UTC timestamp.')
+    age = (datetime.datetime.now(datetime.timezone.utc) - observed).total_seconds()
+    require(0 <= age <= 86400, 'Refresh the independent Object Lock observation; maximum age is 24 hours.')
+    return {'isFileLockEnabled': False, 'defaultRetention': {'mode': None, 'period': None}}
+
+
+def inspect_bucket(bucket, observation=None):
     require(bucket['bucketType'] == 'allPrivate', 'Dedicated backup bucket must be private.')
     rules = bucket['lifecycleRules']
     matches = [r for r in rules if OBJECT.startswith(r['fileNamePrefix'])]
@@ -158,14 +176,16 @@ def inspect_bucket(bucket):
     require(bool(expiration) and all(type(n) is int and n > 0 for n in expiration)
             and min(expiration) == 1, 'Latest-only lifecycle behavior is not confirmed. Do not change the policy.')
     lock = bucket['fileLockConfiguration']
-    require(lock.get('isClientAuthorizedToRead') is True and isinstance(lock.get('value'), dict),
+    readable = lock.get('isClientAuthorizedToRead') is True and isinstance(lock.get('value'), dict)
+    require(readable or observation is not None,
             'Object Lock is unreadable; null does not establish that it is disabled.')
-    value = lock['value']
+    value = lock['value'] if readable else observation
     require(type(value.get('isFileLockEnabled')) is bool, 'Object Lock enabled state is missing.')
     require(isinstance(value.get('defaultRetention'), dict)
             and 'mode' in value['defaultRetention'] and 'period' in value['defaultRetention'],
             'Object Lock default retention is incomplete.')
     return {'lifecycle_rules': rules, 'object_lock': value,
+            'object_lock_source': 'b2-api' if readable else 'owner-confirmed-dashboard',
             'hidden_version_expiration_days': min(expiration)}
 
 
@@ -178,7 +198,7 @@ def discover(config, request=api):
     buckets = result['buckets']
     require(len(buckets) == 1 and buckets[0]['bucketId'] == bucket_id
             and buckets[0]['bucketName'] == config['bucket_name'], 'Bucket metadata does not match configuration and key scope.')
-    policy = inspect_bucket(buckets[0])
+    policy = inspect_bucket(buckets[0], object_lock_observation(config))
     return {'schema': 1, 'observed_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
             'preflight': 'PASS', 'disaster_recovery_gate': 'HOLD',
             'bucket_name': buckets[0]['bucketName'], 'bucket_id': bucket_id,
@@ -191,7 +211,7 @@ def discover(config, request=api):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['configure', 'inspect'])
+    parser.add_argument('command', choices=['configure', 'inspect', 'confirm-object-lock-disabled'])
     parser.add_argument('--config', type=Path, default=DEFAULT_CONFIG)
     args = parser.parse_args()
     os.umask(0o077)
@@ -199,6 +219,18 @@ def main():
         if args.command == 'configure':
             enroll(args.config)
             print('Private configuration saved. Run inspect to verify scope, endpoint, lifecycle and Object Lock.')
+        elif args.command == 'confirm-object-lock-disabled':
+            require(sys.stdin.isatty(), 'Dashboard confirmation requires an interactive terminal.')
+            config = read_config(args.config)
+            answer = input('After inspecting this bucket in Backblaze, type disabled if Object Lock is disabled: ')
+            require(answer == 'disabled', 'Object Lock observation was not confirmed.')
+            config['object_lock_observation'] = {'bucket_name': config['bucket_name'],
+                'source': 'owner-confirmed-dashboard', 'isFileLockEnabled': False,
+                'observed_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat()}
+            temporary = args.config.with_name('credentials-' + str(uuid.uuid4()) + '.json')
+            write_private(temporary, config)
+            os.replace(temporary, args.config)
+            print('Recorded dashboard observation for 24 hours. No key permissions or bucket settings changed.')
         else:
             receipt = discover(read_config(args.config))
             stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')

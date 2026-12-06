@@ -1,6 +1,6 @@
 # Deployment preparation — no remote apply authorized
 
-03A produces local artifacts and a reviewable procedure. JG-BACKUP-01 adds the mandatory deployment-integrated recovery contract below; its current status is [HOLD](../backup/VERIFICATION.md). No repository-root upload is appropriate: it would expose documents/configuration and bypass build safeguards.
+03A produces local artifacts and a reviewable procedure. JG-BACKUP-01 adds the mandatory deployment-integrated recovery contract below; its evidence is recorded in [backup verification](../backup/VERIFICATION.md). No repository-root upload is appropriate: it would expose documents/configuration and bypass build safeguards.
 
 ## Mandatory production backup gate — JG-BACKUP-01
 
@@ -22,7 +22,7 @@ Every future authorized production release must follow this sequence:
 
 Any failure in steps 1–8 aborts before activation. An interrupted/ambiguous upload is a failed gate until reconciled and restored successfully. No post-deployment snapshot automatically replaces the pre-deployment object. Remote version expiration is handled solely by the existing bucket lifecycle policy, which must not be changed.
 
-The executable presently available is `python3 scripts/backup/preflight.py inspect` (read-only). Snapshot/upload/deployment implementation is gated by lifecycle/Object Lock confirmation as requested by the owner. This procedure is a permanent release requirement, not evidence that executable integration or disaster recovery already passed. See [architecture](../backup/ARCHITECTURE.md), [security](../backup/SECURITY.md), and [restore](../backup/RESTORE.md).
+The executable manual backup is `python3 scripts/backup/backup.py manual --expected-identity <digest>`. The production integration is `scripts/backup/release_gate.py::deploy`: its adapter must call `backup_locked` with the transaction ID under the same host lock. The isolated test adapter demonstrates backup failure blocking activation, success retaining the predecessor, and post-activation rollback. No live activation adapter is installed: wiring the separately approved physical-root migration to this mandatory gate remains part of future production activation work. Object Lock and Cloudflare observations must be refreshed within 24 hours before later releases. See [architecture](../backup/ARCHITECTURE.md), [security](../backup/SECURITY.md), and [restore](../backup/RESTORE.md).
 
 ## Exact source and local package
 

@@ -2,19 +2,19 @@
 
 ## JG-BACKUP-01 — required before production activation
 
-**Backup/disaster recovery: HOLD.** See [verification and acceptance matrix](../backup/VERIFICATION.md). The owner's deployment-only policy replaces recurring backup/retention proposals; no scheduled job is permitted.
+**Backup/disaster recovery: PASS.** See [verification and acceptance matrix](../backup/VERIFICATION.md). The owner's deployment-only policy replaces recurring backup/retention proposals; no scheduled job is permitted.
 
 - [x] Store the existing B2 credentials outside Git through hidden input and verify dedicated bucket scope.
 - [x] Obtain exact bucket/endpoint and confirm latest-only lifecycle behavior without changing the policy.
-- [ ] Confirm Object Lock configuration; current application key cannot read it.
-- [ ] Capture relevant authenticated Cloudflare configuration and DNS records.
-- [ ] Create the complete production snapshot, including `/money/`, configuration, release identity, ownership, permissions and symlinks.
-- [ ] Encrypt and verify locally; prove independent recovery-identity access.
-- [ ] Upload under the fixed name and verify exact remote size/integrity.
-- [ ] Download, decrypt, extract and verify the complete restoration without the original document root.
-- [ ] Implement the deployment lock and fail-closed backup receipt gate; retain a verified local predecessor through activation and rollback.
-- [ ] Pass interrupted-upload, corruption, checksum, disk-space, lock-contention and activation-prevention simulations without a live deployment.
-- [ ] Record a real PASS receipt before preparing the JG-REDESIGN-03B protected-staging handoff.
+- [x] Confirm Object Lock configuration: owner dashboard observation says disabled; API remains unreadable with the existing key.
+- [x] Capture relevant authenticated Cloudflare configuration and DNS records.
+- [x] Create the complete production snapshot, including `/money/`, configuration, release identity, ownership, permissions and symlinks.
+- [x] Encrypt and verify locally; prove independent recovery-identity access.
+- [x] Upload under the fixed name and verify exact remote size/integrity.
+- [x] Download, decrypt, extract and verify the complete restoration without the original document root.
+- [x] Implement the shared deployment lock and transaction-bound fail-closed receipt gate; verify predecessor retention in isolated activation/rollback tests. The live host adapter remains future authorized migration work.
+- [x] Pass interrupted-upload, corruption, checksum, disk-space, lock-contention and activation-prevention simulations without a live deployment.
+- [x] Record a real PASS receipt before preparing the JG-REDESIGN-03B protected-staging handoff.
 
 **Protected staging activation: HOLD.** Local architecture/artifacts are prepared, but DNS/certificate/vhost/authentication activation is not authorized or executed. Production is also HOLD pending editorial acceptance and operational gates. This is not a request to merge or deploy.
 
@@ -40,7 +40,7 @@ The final validation receipt records browser completion, exact commit and no-his
 - [ ] Issue QA certificate, verify renewal and test complete candidate Nginx configuration.
 - [ ] Prove anonymous/wrong-credential denial for HTML/assets/robots/sitemap and direct origin; authenticated noindex/no-store responses and blocked POSTs.
 - [ ] Verify exact uploaded hashes and rehearse atomic activation/rollback, including first-release failure and wrong-target guards.
-- [ ] Create full production backup plus off-host copy, and verify extracted restoration. Existing three-file selective backup is insufficient.
+- [x] JG-BACKUP-01: complete encrypted production/B2 snapshot and independent extracted restoration verified. Existing three-file selective backup is superseded; refresh the complete backup before any future production activation.
 
 ## Browser, accessibility and performance gates before production
 

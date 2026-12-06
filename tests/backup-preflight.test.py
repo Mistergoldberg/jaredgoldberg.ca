@@ -1,5 +1,6 @@
 """Offline policy/credential tests. These are not backup/restore acceptance tests."""
 import copy
+import datetime
 import importlib.util
 import json
 import os
@@ -146,6 +147,19 @@ class PreflightTests(unittest.TestCase):
             raise p.Hold('B2 request failed (HTTP 401); credentials and response body suppressed.')
         with self.assertRaisesRegex(p.Hold, '401'): p.discover(config, request)
         self.assertEqual(len(calls), 1)
+
+    def test_owner_confirmation_preserves_evidence_source_without_broadening_key(self):
+        config, auth, bucket = fixture()
+        auth['apiInfo']['storageApi']['allowed']['capabilities'].remove('readBucketRetentions')
+        config['object_lock_observation'] = {'bucket_name': config['bucket_name'], 'source': 'owner-confirmed-dashboard',
+            'isFileLockEnabled': False, 'observed_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat()}
+        bucket['fileLockConfiguration'] = {'isClientAuthorizedToRead': False, 'value': None}
+        p.inspect_scope(auth, config)
+        result = p.inspect_bucket(bucket, p.object_lock_observation(config))
+        self.assertEqual(result['object_lock_source'], 'owner-confirmed-dashboard')
+        self.assertNotIn('readBucketRetentions', auth['apiInfo']['storageApi']['allowed']['capabilities'])
+        config['object_lock_observation']['observed_at_utc'] = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=2)).isoformat()
+        with self.assertRaisesRegex(p.Hold, 'Refresh'): p.inspect_scope(auth, config)
 
 
 if __name__ == '__main__':
