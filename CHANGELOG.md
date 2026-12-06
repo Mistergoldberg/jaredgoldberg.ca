@@ -1,5 +1,15 @@
 # Changelog
 
+## JG-REDESIGN-01B · Field Guide review candidate · 2026-12-05
+
+- Added illustrated Field Guide, complete theme-filterable archive and preserved five-arc reading paths.
+- Added structured editorial inventory, explicit candidate project relationships and a retained foreword page.
+- Created image-association manifest and six contact sheets for 68 source images; optimized one new selected illustration.
+- Refined first essay with original arc identification, contextual Money Club section and related writing from the same arc.
+- Versioned only the curated photography runtime bundle and added a persistent home route; external original folders remain untouched.
+- Documented prototype discrepancy, asset lifecycle and future photography restoration plan.
+- Extended preservation, responsive, keyboard, no-JavaScript and gallery checks. Production release remains HOLD.
+
 ## JG-REDESIGN-01 · Phase 1 review candidate · 2026-12-05
 
 - Preserved the landing prototype, assets and desktop/tablet/mobile baseline screenshots.

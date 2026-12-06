@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "commit": "ec276154b75c2e519e9fd04fbc5452a819c7aecc",
+  "checkout": "/private/tmp/jg-01b-clean-lx6uer5u/site",
+  "method": "Local shared Git clone; no node_modules or original working asset folders; no npm install. External source libraries are not build inputs.",
+  "commands": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "output": "\n> build\n> node scripts/build.mjs\n\nBuilt JG-REDESIGN-01 preview in dist/ (production sources unchanged).\n"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "output": "\n> test\n> node --test tests/preservation.test.mjs\n\n\u2714 frozen landing and all original published sources remain byte-identical (11.976125ms)\n\u2714 essay preserves exact body markup, metadata, IDs and continuation (1.976333ms)\n\u2714 project selection shares data and can render a curated subset (0.317459ms)\n\u2714 preview has indexing barriers and refuses a production build (43.581667ms)\n\u2714 gallery data/markup stays intact and recovered behavior matches original Git object (7.644458ms)\n\u2714 editorial inventory retains all 26 source titles, dates, URLs and published arc order (5.358625ms)\n\u2714 curated photography bundle is complete without the original working directory (31.1935ms)\n\u2714 image uncertainty and selected-project relationships remain explicit (1.22375ms)\n\u2714 figure component supports intrinsic dimensions and escaped captions/credits (0.205667ms)\n\u2139 tests 9\n\u2139 suites 0\n\u2139 pass 9\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 150.211\n"
+    }
+  ]
+}

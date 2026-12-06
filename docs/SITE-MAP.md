@@ -7,7 +7,7 @@ Primary navigation source: `src/content/editorial.mjs`.
 | `/` | Published static hub | New landing generated from master prototype |
 | `/#projects` | New landing anchor | Four projects; independent platforms remain external |
 | `/about/` | Substantial existing page and portrait | Preserved; new editorial presentation in Phase 2 |
-| `/writing/` | Existing Field Guide introduction, arcs and links | Preserved; illustrated index is next increment |
+| `/writing/` | Existing Field Guide introduction, arcs and links | New illustrated index with all 26 essays, five arcs and theme browsing |
 | `/writing/if-luck-is-structural/` | Complete published essay | First new template at unchanged route |
 | Other 25 `/writing/{slug}/` URLs | Existing essays | Preserved legacy content; migrate after template review |
 | `/work/` | Existing professional overview | Preserve, then expand from user materials |
@@ -16,7 +16,7 @@ Primary navigation source: `src/content/editorial.mjs`.
 | `/work/canadian-tire.html` | Existing professional essay | Same |
 | `/work/china.html` | Existing professional essay | Same |
 | `/contact/` | Existing Calendly link | Reused by both new page CTAs; no new endpoint |
-| `/photography/` | Local standalone gallery; public route 410 | Working local preview with shared menu and recovered original runtime; explicit release routing decision required |
+| `/photography/` | Local standalone gallery; public route 410 | Tracked curated preview bundle with shared menu and persistent home link; explicit production routing decision required |
 | `/projects/` | Existing project overview | Preserved legacy route |
 | `/projects/the-money-club/` and `/projects/capital-works/` | Existing local project narratives | Preserve; homepage links independent projects externally |
 | `https://the-money-club.org/` | Independent education platform | External destination; not recreated |
@@ -27,3 +27,5 @@ Primary navigation source: `src/content/editorial.mjs`.
 The complete URL/title/metadata/link inventory is `audit/content-inventory.json`. Local and sampled public sitemap URL sets match (39 URLs). The candidate essay’s public HTML was re-fetched and compared with local source; no diff. The root homepage bytes differ from the recorded local baseline, so this cycle is not authority to overwrite the live origin.
 
 All proposed professional destinations already exist: no empty placeholder pages were created. Root `money/` is pre-existing untracked legacy content outside this build. All navigation from the two new pages resolves locally; legacy pages retain their historical secondary content/navigation while their dynamic main menus use the shared primary destinations.
+
+Phase 1B adds `/writing/foreword/` as a local preview of retained original index prose and `/review/images/` as a protected development-only contact-sheet review. No published essay route changes.

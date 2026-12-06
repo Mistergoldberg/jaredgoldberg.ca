@@ -40,3 +40,15 @@ Inspected local `.org` `src/components/page.mjs`, `navigation.mjs`, content modu
 - Retained from `.ca`: Raleway, red accent, split portrait hero, grid proportions, image treatments, navigation simplicity and editorial voice.
 - Deferred: content-hashed asset packaging until a release builder is required.
 - Rejected for this cycle: copying `.org`’s branding, large overlay navigation, motion system, entire stylesheets, deployment tooling, or application dependencies. No runtime dependency on the sibling repository.
+
+## 2026-12-05 · Phase 1B decisions superseding the asset blocker
+
+Track the exact runtime gallery HTML and 240 explicitly referenced, unique optimized derivatives (16.9 MB); exclude originals and working directories. Replace only generated JPEG fallback URLs with their existing largest WebP equivalents. This makes clean-checkout previews reproducible without a new asset service or LFS dependency. No source application is overwritten.
+
+Preserve original five-arc order and categories (including nulls); add six evidence-backed browsing themes as a separate reviewable layer. Use progressive enhancement for filtering, not client-rendered content. Retain the full non-arc index introduction/foreword at a dedicated preview route.
+
+Use a large feature, limited illustrated selection, investigation disclosures and a typographic full archive to vary visual scale. The source collection does not justify forcing every provisional theme from the brief into the taxonomy.
+
+Connect the first essay to one relevant project through an explicit candidate relationship and grounded bridge copy. Related writing stays within its source arc. Other possible connections are recorded with evidence, not applied indiscriminately.
+
+Re-inspected `.org` content-patterns/page components and section/figure CSS. Adapted the separation of optional media/caption from text, data-driven sibling relationships and list-based collection entry patterns. Kept `.ca` typography, image framing and grid. Did not import the `.org` motion/overlay-navigation system, media placeholders, branding or runtime. Its gallery patterns informed caption support, not a rewrite of photography.

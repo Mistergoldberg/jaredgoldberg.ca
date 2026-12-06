@@ -4,12 +4,14 @@ An evolutionary redesign of Jared Goldberg’s editorial and creative hub. The m
 
 ## Local development
 
-Requires Node 22+ (verified with 24.12.0), Git, and the existing local `photography/` application. The build uses Node built-ins; no install is needed to preview.
+Requires Node 22+ (verified with 24.12.0) and Git. All runtime assets are tracked; the original photography and LinkedIn working folders are not needed to build. The build uses Node built-ins; no install is needed to preview.
 
 ```sh
 npm run dev
 # http://127.0.0.1:4173/
+# http://127.0.0.1:4173/writing/
 # http://127.0.0.1:4173/writing/if-luck-is-structural/
+# http://127.0.0.1:4173/review/images/
 # http://127.0.0.1:4173/photography/
 # http://127.0.0.1:4173/landing-prototype.html — frozen reference
 ```
@@ -19,9 +21,10 @@ The server binds to loopback, serves only `dist/`, watches `src/` and `writing/`
 ```sh
 npm run build           # preview-only artifact; never overwrites published source
 npm test                # content/reference preservation and publication guards
-npm ci                  # pinned Playwright, only needed for browser tests
+npm ci                  # pinned Playwright + Sharp, for browser tests and asset preparation
 npm run test:browser     # keep the preview server running; requires installed Google Chrome
-npm run audit:content   # regenerate local inventory using Python 3 standard library
+npm run audit:content   # original SEO inventory
+npm run audit:editorial # structured essay/arc index (Python 3 standard library)
 ```
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
@@ -32,13 +35,15 @@ Browser tests write screenshots and results into `docs/`. No browser is download
 - `src/content/`: homepage fragments, single shared project dataset and manual writing selections.
 - `src/components/`: shared navigation, footer, project/essay grids, contact CTA and essay renderer.
 - `src/styles/`: a copy of the prototype stylesheet plus additive long-form styles. Edit this copy, never the frozen reference CSS.
-- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the generated homepage and one essay at its existing URL. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
+- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword and one essay at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
 - `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
-- No framework, database, CMS, client-side rendering or production deployment command was introduced.
+- No framework, database, CMS, client-side content rendering or production deployment command was introduced.
 
 The first essay is read directly from its existing HTML. The adapter retains body markup, section IDs, dates, citations and previous/next links. The hero adds existing prototype summary/category/imagery; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
 
-**Local dependency:** `photography/` (~98 MB excluding node_modules) was already untracked when this cycle began. It is still untracked and required for a complete preview; do not assume a fresh clone contains it. Its file checksums are recorded in `docs/audit/photography-manifest.json`. Decide archive/LFS/asset hosting in a later increment before release. `money/` is also pre-existing untracked content and is not a build input.
+**Asset strategy:** `assets/photography/` contains only the 240 referenced optimized derivatives (16.9 MB), with a tracked runtime snapshot and checksum manifest. Original `photography/` and `money/` working folders are ignored, retained locally and excluded from the build. See `docs/ASSET-MANAGEMENT.md` for import/update commands and ownership. The gallery can now be previewed from a fresh clone.
+
+**Editorial records:** `src/content/field-guide.json` supplies all 26 essays and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
 
 ## Preview and release boundary
 

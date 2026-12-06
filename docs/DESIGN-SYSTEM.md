@@ -23,3 +23,13 @@ Long-form CSS supports h2/h3, lists, blockquotes, figures/captions, references/f
 After the body: original continuation links, compact Selected Projects, manually selected related writing, contact CTA. Compact cards omit long descriptions; those descriptions remain in the single project dataset.
 
 This cycle preserves copy and the landing visual direction. Later page-specific layouts should be reviewed through screenshots and working previews rather than treated as permanent rules prematurely.
+
+## Phase 1B extensions (review candidates)
+
+The Field Guide combines a large 7/5 illustrated feature, three existing essay-card components, a quiet surface for the five investigations, and typographic archive rows. Reuse the landing type/spacing/rules; avoid a wall of identical image cards. Six theme buttons filter only the archive and announce the count. Without JavaScript all 26 entries remain visible. Native details elements expose chapters by keyboard. On narrow/enlarged-text layouts, chapter counts sit below the investigation title.
+
+The essay hero now links to its original arc. A focused Selected Projects variant uses one full-width row (five tracks of image, seven of shared project text), preceded by an explicitly authored relationship note. The first essay connects to Money Club, with related essays from its own arc. The homepage retains all four projects and its existing curated writing cards.
+
+`editorialFigure` supports optional captions/credits and intrinsic image dimensions. This follows the `.org` figure/caption separation without importing its styles or imposing a new content format on legacy essays. Existing inline HTML remains untouched.
+
+Current primary sections use a red underline in addition to `aria-current`; descendants use `location`, exact index pages use `page`. Direct investigation links reveal the native disclosure without moving keyboard focus.
