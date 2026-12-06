@@ -6,7 +6,6 @@ import {fieldGuidePage,forewordPage,guide,essayEntry} from '../src/components/fi
 import {contactPage} from '../src/components/contact.mjs';
 import {aboutPage} from '../src/components/about.mjs';
 import {professionalIndex,professionalCase,professional} from '../src/components/professional.mjs';
-import {execFileSync} from 'node:child_process';
 import {page,projectGrid,essayGrid,essayCard,contact} from '../src/components/editorial.mjs';
 import {essayPage,addLegacyEssayHero} from '../src/components/essay.mjs';
 import {writing,navigation} from '../src/content/editorial.mjs';
@@ -23,7 +22,9 @@ export async function build(){
   try{
   await rm(output,{recursive:true,force:true});await mkdir(output,{recursive:true});
   // Copy the known static site, not repository files, secrets, or deployment configuration.
-  const published=execFileSync('git',['ls-tree','-r','--name-only','142a22f'],{cwd:root,encoding:'utf8'}).trim().split('\n').filter(p=>p.startsWith('assets/')||p.endsWith('.html')||p==='sitemap.xml');
+  const baseline=JSON.parse(await read('src/content/publication-baseline.json'));
+  for(const file of baseline.files)if(createHash('sha256').update(await readFile(resolve(root,file.path))).digest('hex')!==file.sha256)throw new Error('Publication baseline changed: '+file.path);
+  const published=baseline.files.map(file=>file.path);
   for(const file of published){await mkdir(dirname(resolve(output,file)),{recursive:true});await cp(resolve(root,file),resolve(output,file));if(file.endsWith('.html'))await put(file,restrictIndexing(await read(file)));}
   await cp(resolve(root,'assets/landing-prototype'),resolve(output,'assets/landing-prototype'),{recursive:true});
   // Frozen reference remains directly previewable, with its original stylesheet/assets.

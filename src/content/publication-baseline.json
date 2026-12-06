@@ -1,0 +1,243 @@
+{
+  "publicationCommit": "142a22fd79d062616999e8eb9904227522d371cd",
+  "extraction": "git ls-tree -r --name-only 142a22f; assets/, HTML, sitemap.xml",
+  "files": [
+    {
+      "path": "about/index.html",
+      "sha256": "8bfd8b5118e2b1a374a0ae25edacebe6acba3eca82a7efc8da6634a97c3ec209"
+    },
+    {
+      "path": "assets/apple-touch-icon.png",
+      "sha256": "3c6f524eb12843a2b77747f12e20cced7fbcc38778289313a6a993622f3784ae"
+    },
+    {
+      "path": "assets/community-service.jpg",
+      "sha256": "f67ecde29b1f9769aee31f308b8c8dce1f25d5137afa5d27097a579527150f88"
+    },
+    {
+      "path": "assets/css/components.css",
+      "sha256": "fda13b6e600b23714ee1b37356808119b1f4dd06f8a398ea1ee3eeb6503b3a51"
+    },
+    {
+      "path": "assets/css/global.css",
+      "sha256": "3c6ddd0f2a83356f3a30923958a78619453ab3185749dc11e2b4db99a21fb014"
+    },
+    {
+      "path": "assets/css/responsive.css",
+      "sha256": "4c0d92caa484c089b1099b713735d2278b2f39eae6fa61e6dce0dfb4b805936a"
+    },
+    {
+      "path": "assets/css/tokens.css",
+      "sha256": "511e64ed822fd3db44ea9bca7ac64489526f6166c681bf9942c52fb8b0b16ed8"
+    },
+    {
+      "path": "assets/css/wiki.css",
+      "sha256": "6247bb57557650b975659c3153484b8f4f0be93f29f11c51a4a6971358f42fa5"
+    },
+    {
+      "path": "assets/favicon-16.png",
+      "sha256": "113ba05989bed7dce5d97c2ef4dd4bce0affb7ea71d15e7d6812a4cd482ea5d0"
+    },
+    {
+      "path": "assets/favicon-192.png",
+      "sha256": "1742214b4ee1e153dbee44a52d6b3f770e75205865b1f4757c4a8ab9767568a8"
+    },
+    {
+      "path": "assets/favicon-32.png",
+      "sha256": "758ce457ca95bb21e8b764d611a9532e94b2a50637259bbdec5024078b5956c1"
+    },
+    {
+      "path": "assets/favicon-48.png",
+      "sha256": "65bf87a902e222247c7ecb8c3c345b545ef93a6bd1dfd19c32aab1737d5a9c4b"
+    },
+    {
+      "path": "assets/favicon-512.png",
+      "sha256": "3855f1bbf1c20e9047366e29f71aa2cd02186a015a02fe6d62983f209ac5e059"
+    },
+    {
+      "path": "assets/jared-profile.png",
+      "sha256": "b47bd80b82cda8e4bab2bb2966a966d2cd8f96a28922b448af533242574041bc"
+    },
+    {
+      "path": "assets/js/analytics-placeholders.js",
+      "sha256": "de972448e690968ed21b53b1737c2530269625dd4561f8413766d000aecfd43b"
+    },
+    {
+      "path": "assets/js/main.js",
+      "sha256": "f79cd331d4fa0a66950c764e575e9b3c449ffd43a46f1cb6bcf0d06332b3c6a0"
+    },
+    {
+      "path": "assets/js/navigation.js",
+      "sha256": "fd45dda82006f49d083bea32785f792559b7285241f5650641bccb2bc167d162"
+    },
+    {
+      "path": "assets/js/wiki.js",
+      "sha256": "6ccd7161233850b44144c0efe44411851dd9dffd1e06ffbc396f55fba7ce436a"
+    },
+    {
+      "path": "assets/site-preview-icon.jpg",
+      "sha256": "a6d0d57350df29c029e18f0038b3673342ec5b78ecc02f5c21ed76db05136b8b"
+    },
+    {
+      "path": "contact/index.html",
+      "sha256": "cd9fc7dc8934e83ddeed3ca60fd05a8d785e90261abb2feafd1e213db825a648"
+    },
+    {
+      "path": "index.html",
+      "sha256": "39ad21ed8cd38d333f3e47be41a2e860f104cf39f8a7c86e821ad54dcac4084d"
+    },
+    {
+      "path": "projects/capital-works/index.html",
+      "sha256": "4e8a0918ee0b92e49d0a5c06cb92228c931f2882926a5347cca42dfe1af8308f"
+    },
+    {
+      "path": "projects/index.html",
+      "sha256": "2ce53c9f8a2ee50e26055340fa1390579c1c2d9733da604bc4b32ee58a935f62"
+    },
+    {
+      "path": "projects/the-money-club/index.html",
+      "sha256": "8d3dc169c8015315aeac8e0228bc26614fadb43f6c59fd4038e88e8aae31ac15"
+    },
+    {
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e"
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "b67f44d45f6b3c8f8d92d5adb21d96fb716d9bfb12da620fd671b2fce923c823"
+    },
+    {
+      "path": "work/canadian-tire.html",
+      "sha256": "dd6e8d190b9845d837f87d267c093f8ec89f02ad682a6b8660e14034942e3fae"
+    },
+    {
+      "path": "work/china.html",
+      "sha256": "0d2d4ba93bbbc5f8ed5fe8d1bf8fd3fe00b5c487802d271ae88271e7a64fb3a0"
+    },
+    {
+      "path": "work/index.html",
+      "sha256": "d9b8a52bfef3ceec9ffc7071ff68f57eab09a42a4a76eea68a9bf788a0d2f907"
+    },
+    {
+      "path": "work/loblaw.html",
+      "sha256": "7d32e2e6b007a583a4603ba840afc167f6a94297f565db2dab1fce925caa6c96"
+    },
+    {
+      "path": "work/walmart.html",
+      "sha256": "63f5d51c31bbf2a05dcaa1bda1e58f9aebb1b425f9cd6081d4560a53cb632de3"
+    },
+    {
+      "path": "writing/ai-is-not-about-us/index.html",
+      "sha256": "1daae3eeff5d20471a2cbbd46a502b7dcaed2964105d2316fe667004700ffec9"
+    },
+    {
+      "path": "writing/baseball-bats/index.html",
+      "sha256": "de8768c602910cebb7d7dc69b9786e5eb5e8f8e5a76756c4c42389348f4d0c1d"
+    },
+    {
+      "path": "writing/building-infrastructure/index.html",
+      "sha256": "2bbaacf2ef7dcee5886242a96b2aa1549b62ff58143846de6755757e8542dd8d"
+    },
+    {
+      "path": "writing/civic-design-failure/index.html",
+      "sha256": "ca93bfab4452023f9265e00f5f09c99a8b80b4ee75dc333ae00e7726577aebf0"
+    },
+    {
+      "path": "writing/closed-loops-why-communities-leak-value/index.html",
+      "sha256": "d5a04ef2b5ffe1da8a21b65acc0918ec3486c512d44c6cce295d28d3864e654e"
+    },
+    {
+      "path": "writing/compounding-bad-luck/index.html",
+      "sha256": "b34839c491aadbb8290b0868211e4676c5859d1a36a5b8783ab4b163842aa35c"
+    },
+    {
+      "path": "writing/debt-slavery-treasury/index.html",
+      "sha256": "6e4bd9eac4eb72b4581a3ee67635a7621328b318f7601ce260c13ba7e2d77bad"
+    },
+    {
+      "path": "writing/dignity-is-a-systems-output/index.html",
+      "sha256": "d547977d7a485293e9e618fd0a0acf2758182f88bfe8abdfc526d3eba3ad77c9"
+    },
+    {
+      "path": "writing/from-friction-to-first-test/index.html",
+      "sha256": "21eb10d0bb3864f79fa90c3e014b61d3874a607caacffeaf18c9176a9a215dc8"
+    },
+    {
+      "path": "writing/if-luck-is-structural/index.html",
+      "sha256": "8b7755b8a17739898a80620782c4b28c191a293b4bb0fdee0919bd614d7c9389"
+    },
+    {
+      "path": "writing/index.html",
+      "sha256": "5622544944d36109446388522e5387d6afe81a54b02ea9396c3d6dc404e24f1b"
+    },
+    {
+      "path": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+      "sha256": "cc34ab71137bf3378e581ed2bf0563b14b294794850e46b872b859092f842c55"
+    },
+    {
+      "path": "writing/medium-is-the-message/index.html",
+      "sha256": "ab0e35e4afaa9cf5e1711bd26ce7579b58ebe0bb76f8aa9e05a993c05ffc6034"
+    },
+    {
+      "path": "writing/real-systems-incentives/index.html",
+      "sha256": "cc8ed93780845606349b21354cc685a286913819d9a1faabdb73ea7ce8d0fb21"
+    },
+    {
+      "path": "writing/run-the-loop-early/index.html",
+      "sha256": "59f4fe6106280702aa59bb738b879439ecfe8b94f1b35ca817fe29ba1ab2f34a"
+    },
+    {
+      "path": "writing/schools-built-for-a-different-economy/index.html",
+      "sha256": "96a05921bcc99e3daa3654c1d7237832ea107ae44f2860b8dd03f6ccd5f71a74"
+    },
+    {
+      "path": "writing/shopify-for-youth-programs/index.html",
+      "sha256": "1591dee16ba897c3967baccfa7d7ef30d7b238e6155529655ff924a5e008ca61"
+    },
+    {
+      "path": "writing/the-future-of-work-is-a-design-problem/index.html",
+      "sha256": "1c0d612f40f2ad8c3933e2370589656b2d803246cdde2c2f7c7151ff68cc375f"
+    },
+    {
+      "path": "writing/the-maker-market-is-not-a-presentation/index.html",
+      "sha256": "ed9d6b1f4c82c11c5df7ac9cf86b70bc2d378b9c2570018d70b3415a82f7846d"
+    },
+    {
+      "path": "writing/the-misaligned-compass/index.html",
+      "sha256": "14c44f71171e7dc1d7c3a28a3d477c94a8cb2ac2670c7a2314b4235cde23e372"
+    },
+    {
+      "path": "writing/the-money-club-as-a-deployable-education-system/index.html",
+      "sha256": "6ecbbc7fe832979d850c4c1747119cb481519ba145d5aaca2adfb5c1c05db117"
+    },
+    {
+      "path": "writing/we-behave-like-ants/index.html",
+      "sha256": "57cd88828ad6692f4e2e83d529234a96e817d5dc28ab57281594408c78329448"
+    },
+    {
+      "path": "writing/what-do-the-wealthy/index.html",
+      "sha256": "74871fe1d38bd4c76b0f95da42f058a802202fb9e9aafe0d388a48b77f725619"
+    },
+    {
+      "path": "writing/what-does-it-all-mean/index.html",
+      "sha256": "85cb1e06c3187cb09e44ea25dc0286d58b76502a5b74dddf4d897e0d6dea711c"
+    },
+    {
+      "path": "writing/what-systems-literacy-looks-like-at-10/index.html",
+      "sha256": "971e6676ea298b58a0b0c27173c8d913f466e3aad4f5a6caed5ef30e48d86131"
+    },
+    {
+      "path": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+      "sha256": "2feb2dd184a7e6f2ab78b4446a1b7ed7d02c41e0ddf8f6528578ba075b3ff169"
+    },
+    {
+      "path": "writing/why-roman-law-still-runs-the-world/index.html",
+      "sha256": "c0e660a7d1ac0f78ebc489f51e78502038ce77c547196cef5af999b9ddce4968"
+    }
+  ],
+  "galleryRuntime": {
+    "historicalCommit": "669dbfb",
+    "path": "src/legacy/photography-gallery.js",
+    "sha256": "2fa47ec4391c8b8175985263edfd196c51bf9f37b87086d78ec504e437c6f27a"
+  }
+}

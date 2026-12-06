@@ -37,7 +37,7 @@ test('gallery data/markup stays intact and recovered behavior matches original G
  for(const [original,derivative] of Object.entries(bundle.fallbacks))source=source.replaceAll(original,derivative);
  const built=await read('dist/photography/index.html');
  const main=s=>s.match(/<main\b[\s\S]*?<\/main>/)[0];assert.equal(main(built),main(source));
- assert.equal(await read('src/legacy/photography-gallery.js'),execFileSync('git',['show','669dbfb:assets/js/photography-gallery.js'],{encoding:'utf8'}));
+ assert.equal(hash(await readFile('src/legacy/photography-gallery.js')),JSON.parse(await read('src/content/publication-baseline.json')).galleryRuntime.sha256);
 });
 
 test('editorial inventory retains all 26 source titles, dates, URLs and published arc order',async()=>{
@@ -108,8 +108,8 @@ test('professional case retains all source sections, prose and metadata; index e
  assert.ok(withoutMedia.includes('Have a problem to solve?'));
 });
 
-test('resolved prototype provenance matches the independently supplied Git blob hash',()=>{
- assert.equal(execFileSync('git',['hash-object','landing-prototype.html'],{encoding:'utf8'}).trim(),'59a3e89ac97885928a8ee17554ba1e4241503d35');
+test('resolved prototype provenance matches the independently supplied Git blob hash',async()=>{
+ assert.equal(createHash('sha1').update(Buffer.concat([Buffer.from('blob '+(await readFile('landing-prototype.html')).length+'\0'),await readFile('landing-prototype.html')])).digest('hex'),'59a3e89ac97885928a8ee17554ba1e4241503d35');
 });
 
 
