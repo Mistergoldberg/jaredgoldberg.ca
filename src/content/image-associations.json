@@ -1,0 +1,66 @@
+{
+  "library": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics",
+  "ownership": "User-provided editorial image library; original files remain untouched.",
+  "selections": [
+    {
+      "essay": "if-luck-is-structural",
+      "source": "ChatGPT Image Mar 28, 2026, 01_56_53 PM.png",
+      "asset": "assets/landing-prototype/field-guide-education.webp",
+      "alt": "Compass illustration surrounded by schoolchildren, growth charts, and public infrastructure",
+      "confidence": "medium",
+      "evidence": "Prior prototype selection. Visual overlap with education, navigation, compounding and civic infrastructure. Timestamp does not establish publication association.",
+      "width": 1000,
+      "height": 667,
+      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/ChatGPT Image Mar 28, 2026, 01_56_53 PM.png",
+      "association": "inferred",
+      "editorialConfirmation": "pending",
+      "assetSHA256": "3cf0c93f88bd01af4cb196923f16021a51d9126e9d2b5331696b3dd1da5ec1b4",
+      "imageId": "IMG-042"
+    },
+    {
+      "essay": "real-systems-incentives",
+      "source": "ChatGPT Image Mar 21, 2026, 11_48_19 AM.png",
+      "asset": "assets/landing-prototype/field-guide-incentives.webp",
+      "alt": "Compass illustration connecting shipping, retail shelves, and shopping data",
+      "confidence": "medium",
+      "evidence": "Prior prototype selection. Retail, logistics and measurement match the essay. No publication record verifies the pairing.",
+      "width": 1000,
+      "height": 667,
+      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/ChatGPT Image Mar 21, 2026, 11_48_19 AM.png",
+      "association": "inferred",
+      "editorialConfirmation": "pending",
+      "assetSHA256": "458c5f84a37ee59b76ef1d35157ebe0657681fababccc360884656bed4e81850",
+      "imageId": "IMG-040"
+    },
+    {
+      "essay": "the-future-of-work-is-a-design-problem",
+      "source": "part-4-1-AI/ch-4-6.png",
+      "asset": "assets/landing-prototype/field-guide-work.webp",
+      "alt": "Golden compass between traditional workshops and a network of people working together",
+      "confidence": "low",
+      "evidence": "Prior prototype selection only. The chapter filename points toward another arc; workshops and participation are thematic, not provenance. Keep pending review.",
+      "width": 1000,
+      "height": 563,
+      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/part-4-1-AI/ch-4-6.png",
+      "association": "inferred",
+      "editorialConfirmation": "pending",
+      "assetSHA256": "b30c8491e16ffa42a3563905bcb3359412ada97f0e33bebdd7f672210ea2dc2f",
+      "imageId": "IMG-066"
+    },
+    {
+      "essay": "learning-labs-what-education-becomes-after-ai",
+      "source": "part-4-1-AI/ChatGPT Image May 16, 2026, 05_10_38 PM.png",
+      "asset": "assets/field-guide/learning-labs.webp",
+      "alt": "Illustrated Learning Labs diagram with a compass, learning environments, and a cyclical learning process",
+      "confidence": "high",
+      "evidence": "Image contains the Learning Labs title and matches the source publication date of May 16, 2026. Content association is strong; original publication usage and editorial approval remain unconfirmed.",
+      "width": 1200,
+      "height": 675,
+      "originalPath": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/part-4-1-AI/ChatGPT Image May 16, 2026, 05_10_38 PM.png",
+      "association": "inferred",
+      "editorialConfirmation": "pending",
+      "assetSHA256": "52445de43e012c4f82171fa44a8b45cb8d489f0db42f04219841dd1ce9434abc",
+      "imageId": "IMG-057"
+    }
+  ]
+}

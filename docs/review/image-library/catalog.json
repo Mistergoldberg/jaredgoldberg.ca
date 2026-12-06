@@ -1,0 +1,682 @@
+[
+  {
+    "id": "IMG-001",
+    "source": "ChatGPT Image Apr 11, 2026, 05_36_06 PM.png",
+    "sourceSHA256": "9aec75e17f9a21ed7fe829626b2974639e2ff174b02e7fdab74b1bdd7b1c5f60",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1459401,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-002",
+    "source": "ChatGPT Image Apr 11, 2026, 05_41_58 PM.png",
+    "sourceSHA256": "f7badac8802cc9a39cf28693c50b71540c8478ae2488bddac451c1c54cfd817e",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3647909,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-003",
+    "source": "ChatGPT Image Apr 11, 2026, 05_51_20 PM.png",
+    "sourceSHA256": "c1f68e8953a3d4f09268bd2f4e0a648f22b97dbdd5c0d441425db769682fc191",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3163582,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-004",
+    "source": "ChatGPT Image Apr 11, 2026, 06_59_41 PM.png",
+    "sourceSHA256": "f7badac8802cc9a39cf28693c50b71540c8478ae2488bddac451c1c54cfd817e",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3647909,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-005",
+    "source": "ChatGPT Image Apr 11, 2026, 07_03_01 PM.png",
+    "sourceSHA256": "e06d12c0affc19bac538c4636098054ede348ad440530d46ade9f7dc1da71021",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1741674,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-006",
+    "source": "ChatGPT Image Apr 11, 2026, 08_25_21 PM.png",
+    "sourceSHA256": "3831911c206ce471bc6c1cfb9d8a1d350e10ba0a7e0442b224de687854849055",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1771366,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-007",
+    "source": "ChatGPT Image Apr 11, 2026, 08_34_08 PM.png",
+    "sourceSHA256": "cce44e50e900356f00aed9596d7237614d908ddab74fc2e9c7fcf64d65801ce7",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1647527,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-008",
+    "source": "ChatGPT Image Apr 18, 2026, 01_41_06 PM (1).png",
+    "sourceSHA256": "bed8a32c70fd340511931e6b43e838fac5f7ee092063526f36a5f239d54e2fa5",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2670656,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-009",
+    "source": "ChatGPT Image Apr 18, 2026, 01_41_06 PM (2).png",
+    "sourceSHA256": "05685a628813de16046eb37e9ee3165479fab0c1545167cbc1904d84a8e60a3b",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2779144,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-010",
+    "source": "ChatGPT Image Apr 4, 2026, 12_02_35 PM.png",
+    "sourceSHA256": "6e234961ae5941d1076604237497788e42e83c25b4a2abc465680dceece397bd",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2934272,
+    "embeddedMetadataPresent": true,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-011",
+    "source": "ChatGPT Image Aug 22, 2026, 03_16_31 PM.png",
+    "sourceSHA256": "e5be1ea0386097b68b0d99dc54c6b4c204341b9dc9a71a2810ad7616b0cc1634",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1375849,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-012",
+    "source": "ChatGPT Image Feb 2, 2026, 05_11_21 PM.png",
+    "sourceSHA256": "5638a17f0be24210c5a9cc0eb85f3ee456c906f52275dc8969b2398aaf2c42a9",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 2011877,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-013",
+    "source": "ChatGPT Image Feb 2, 2026, 05_14_10 PM.png",
+    "sourceSHA256": "f773b9de80b98995672403cc9a045427bf3432e2077cdf486a308be92ff8ad20",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 2481236,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-014",
+    "source": "ChatGPT Image Feb 2, 2026, 05_30_35 PM.png",
+    "sourceSHA256": "1ad4e8fd106322e3d433b71b326fc826f9b252e0e6cb3ddaaf0a3f1b4ef8aa51",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2160095,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-015",
+    "source": "ChatGPT Image Feb 2, 2026, 05_32_06 PM.png",
+    "sourceSHA256": "1f70d2801b580f6095443eeb9a2167f07de5d8bbdf47ead6f737e7afe1bfed10",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2091154,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-016",
+    "source": "ChatGPT Image Feb 2, 2026, 05_40_28 PM.png",
+    "sourceSHA256": "d8576928ca7b595a84c1b32dd2ab77750a02855a8d31f88de25334ce7a02b33e",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2179707,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-017",
+    "source": "ChatGPT Image Feb 2, 2026, 05_41_57 PM.png",
+    "sourceSHA256": "1d9ab46363d6397cb88bf42623b047e4a253daabab6109d027feec8209ec9cae",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2044447,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-018",
+    "source": "ChatGPT Image Feb 2, 2026, 07_36_57 PM.png",
+    "sourceSHA256": "60cd405d092b08fc06bd72c427bb00d2ab11c5381df478d899e9d27d8c8a608e",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2139240,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-019",
+    "source": "ChatGPT Image Feb 2, 2026, 08_01_19 PM.png",
+    "sourceSHA256": "553bc502dd2d82ad61d675dd01bc3858cc5a9e4762526b79943fb33cd625297d",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3141588,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-020",
+    "source": "ChatGPT Image Feb 2, 2026, 08_39_20 PM.png",
+    "sourceSHA256": "333f0d94f6bd4ce00d585f36f05e46fea08062c35e3d69c7c6f03e068d3cc9a5",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2715414,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-021",
+    "source": "ChatGPT Image Feb 2, 2026, 08_40_24 PM.png",
+    "sourceSHA256": "92f151bd3ba179f15df1d4e5bfd259e3b9bc2268c53463296e92046b64fd92f5",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2403357,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-022",
+    "source": "ChatGPT Image Feb 2, 2026, 10_51_01 PM.png",
+    "sourceSHA256": "59b0cb1d7835940c2ff28af75131b49f02494d562b1c16f1caad7b4d92981ecd",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2511616,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-023",
+    "source": "ChatGPT Image Feb 2, 2026, 10_54_31 PM.png",
+    "sourceSHA256": "e3d123c5440bd0e1cb5358518aaa85f3c711489e97bc6b16791992147bb2f59a",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2368137,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-024",
+    "source": "ChatGPT Image Feb 2, 2026, 11_05_04 PM.png",
+    "sourceSHA256": "c29aa95a0216da1024b1648b448202ea574d5dce785e45e3a6940d3300689811",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1434064,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-025",
+    "source": "ChatGPT Image Feb 21, 2026, 07_02_25 PM.png",
+    "sourceSHA256": "b8e4823c5dfa2edb3b2b30a973e45001edd233eac266b1734b912847c246189f",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2639717,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-026",
+    "source": "ChatGPT Image Feb 5, 2026, 05_37_58 PM.png",
+    "sourceSHA256": "65d93b644b24aeddb8c8f886d7dc62822b173f7381fe9cba3593830dda8f5ab7",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2174615,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-027",
+    "source": "ChatGPT Image Feb 5, 2026, 05_39_16 PM.png",
+    "sourceSHA256": "705cd37a85ba9dc57c0c3ce210d8b9480f24a63fa87b604220798888aa206bc0",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2358201,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-028",
+    "source": "ChatGPT Image Jul 20, 2026, 06_30_15 PM.png",
+    "sourceSHA256": "94ad0cb9c430d1d34cc016960da15944616117a39fbe91196a882b0e809c9ead",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1784947,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-029",
+    "source": "ChatGPT Image Jul 28, 2026, 09_18_52 PM.png",
+    "sourceSHA256": "490368524c704a3bfdfb69d2585141d70fb2acf3b09176593292ea6684eb11d8",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1810927,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-030",
+    "source": "ChatGPT Image Jul 29, 2026, 10_47_12 AM.png",
+    "sourceSHA256": "5570c30fe02e9aa9f86ddd5d00adf8baaeaff4f86869a5ebeb3c397cf8800fbb",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1654009,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-031",
+    "source": "ChatGPT Image Jul 6, 2026, 09_51_10 PM.png",
+    "sourceSHA256": "b9313c9b44ba5f85632e850f8f83235f746e614fa52aa215dc8b193f3239356f",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1729798,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-032",
+    "source": "ChatGPT Image Jul 6, 2026, 09_58_24 PM.png",
+    "sourceSHA256": "f1666d1a8c3d4fd8a205e3f3d052ecf568eceb64dfd7405b84c8d43c1e0096da",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1420294,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-033",
+    "source": "ChatGPT Image Jun 25, 2026, 09_28_41 PM.png",
+    "sourceSHA256": "4387245156a6e02e9c809efd4554ac16d507a0ab1e28c8074f96ed2f3e2a0748",
+    "width": 2508,
+    "height": 627,
+    "bytes": 1262536,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-034",
+    "source": "ChatGPT Image Jun 25, 2026, 09_39_30 PM.png",
+    "sourceSHA256": "3cfcd52e2e4468ed22aa704c6d6cc5a194e8f7d9dc58170be64b4e9bb72481f4",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1835974,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-035",
+    "source": "ChatGPT Image Jun 25, 2026, 09_39_38 PM.png",
+    "sourceSHA256": "2018ae97c51cfff5eb3c92b0ca5a84a15f8b3066ffe8581dc6d3e91803f7e3f0",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1939937,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-036",
+    "source": "ChatGPT Image Mar 14, 2026, 06_40_27 PM.png",
+    "sourceSHA256": "7fca421240bb386bea198b4927d5db96a586b88876837ba2ca27c68dd3ef2987",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2348769,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-037",
+    "source": "ChatGPT Image Mar 14, 2026, 08_41_20 PM.png",
+    "sourceSHA256": "cca9a822a770666882a3bb559856b09ccad5dffad17ed12bd7523004654ea2b1",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2336255,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-038",
+    "source": "ChatGPT Image Mar 14, 2026, 08_41_56 PM.png",
+    "sourceSHA256": "7fca421240bb386bea198b4927d5db96a586b88876837ba2ca27c68dd3ef2987",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2348769,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-039",
+    "source": "ChatGPT Image Mar 20, 2026, 04_56_14 PM.png",
+    "sourceSHA256": "235c970efdfe9edf19853bcfb088522d69f82e197f0d92f09a9685a329fa1d43",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2208417,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-040",
+    "source": "ChatGPT Image Mar 21, 2026, 11_48_19 AM.png",
+    "sourceSHA256": "4591382aec4049a7c39c5d495a9770d6deed65e25d4d5b12b71e52211bbe7a33",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2394471,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": "real-systems-incentives"
+  },
+  {
+    "id": "IMG-041",
+    "source": "ChatGPT Image Mar 28, 2026, 01_54_21 PM.png",
+    "sourceSHA256": "a525be26abfd6009f48a348786404e7e356b2f686d30b4401f42ceb58bb2c6d0",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2142811,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-042",
+    "source": "ChatGPT Image Mar 28, 2026, 01_56_53 PM.png",
+    "sourceSHA256": "1c4432cc1f395aab00fbf2c4c4a5ad08a85d4276a11696672bd67f76bd5e008f",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2199922,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": "if-luck-is-structural"
+  },
+  {
+    "id": "IMG-043",
+    "source": "ChatGPT Image Mar 28, 2026, 02_01_41 PM.png",
+    "sourceSHA256": "dd5d3cef21214294a37cf1f58b6a64cd4c27079174c282d3bc008bef5f6ec0fe",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2241405,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-044",
+    "source": "ChatGPT Image Mar 9, 2026, 07_35_00 PM.png",
+    "sourceSHA256": "21e53bffd379792384319b3992a0c286d33c2d8b02fc855ed23ecaafd15ee85c",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3298544,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-045",
+    "source": "ChatGPT Image May 30, 2026, 02_02_18 PM.png",
+    "sourceSHA256": "afef7e658ab36bf529f76a6d4d3a851498ceeed14da4743a4e056d7f1344b419",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2515489,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-046",
+    "source": "Compass-Hero.png",
+    "sourceSHA256": "0614802861ec239fbc01c31ef570b5bedeaa660809c97814280c6f15b0485b98",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1408129,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-047",
+    "source": "Educational compass of community and innovation.png",
+    "sourceSHA256": "953d620033d00e976c41836b6bad33d208d0f13a0976286c482d0f8eb0940b5c",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2515880,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-048",
+    "source": "Hero-Compass-Grpix/ChatGPT Image Jun 25, 2026, 08_45_46 PM.png",
+    "sourceSHA256": "b9bd4bf75b30336cbb3d34547b9adb79b6aa326bfd9121f296ffe8b730875d6e",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2683623,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-049",
+    "source": "Hero-Compass-Grpix/ChatGPT Image Jun 25, 2026, 08_45_55 PM.png",
+    "sourceSHA256": "79015aa28d20ab7e8fd17df0512555c4bd7dde12456ff7077c030bc4e73210be",
+    "width": 1672,
+    "height": 940,
+    "bytes": 2394483,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-050",
+    "source": "Hero-Compass-Grpix/ChatGPT Image Jun 25, 2026, 08_46_02 PM.png",
+    "sourceSHA256": "5c554858ed7ff7ca6d66ff584fd10f6999d8423d7c88cd4d6a66aa434072312f",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2339162,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-051",
+    "source": "Hero-Compass-Grpix/ChatGPT Image Jun 25, 2026, 08_46_10 PM.png",
+    "sourceSHA256": "7775018b3fdb9ef9dc517b644170a65c927ac0d1e1e9e711a4c158a556ecc333",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2348118,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-052",
+    "source": "Hero-Compass-Grpix/ChatGPT Image Jun 25, 2026, 08_46_30 PM.png",
+    "sourceSHA256": "138bb8724331fa2fe420e928436bd48d173dcb0b9a8fbd92b1d39616081ed967",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2545883,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-053",
+    "source": "chapter-3-style.png",
+    "sourceSHA256": "97751a3aa61d1010bd8eda3ca99f62864cd7598a31177f662613147224710e6a",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 938562,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-054",
+    "source": "chpt-3-1.png",
+    "sourceSHA256": "742dda39bda7404490e9adc57a09077e7e7f986d578f97ceb83636cbd54ea181",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 1045694,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-055",
+    "source": "chpt-3-3.png",
+    "sourceSHA256": "9fc7d8ed3f2f217f43e6b9df9797a05cf8f18ac36f36f1c044f1bb93224ff615",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 843311,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-056",
+    "source": "part-4-1-AI/ChatGPT Image Jun 6, 2026, 06_17_38 PM.png",
+    "sourceSHA256": "814ba3952a1118753972fe2ae8582109cff0c008862b9028f1e7a5e1d67afeea",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2609278,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-057",
+    "source": "part-4-1-AI/ChatGPT Image May 16, 2026, 05_10_38 PM.png",
+    "sourceSHA256": "1a6f05ef60ae5b4bfebebbfd8e41419c966639f76c4588c720b379edc8f6b0fd",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2331377,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": "learning-labs-what-education-becomes-after-ai"
+  },
+  {
+    "id": "IMG-058",
+    "source": "part-4-1-AI/ChatGPT Image May 16, 2026, 05_12_12 PM.png",
+    "sourceSHA256": "8cc1c27533396f4e6135602032f4e15490920bfbb82dc1551ccd8f776f5b7529",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2957822,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-059",
+    "source": "part-4-1-AI/ChatGPT Image May 16, 2026, 05_14_54 PM.png",
+    "sourceSHA256": "bc1bc4a2c0763a594926c7ae8bb8a31ef73b5a6e4ef0ccbeecc10f99b1250388",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2674820,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-060",
+    "source": "part-4-1-AI/ChatGPT Image May 2, 2026, 01_18_37 PM.png",
+    "sourceSHA256": "4164b926f33aa07046167b6463aab8008c635f8533d3a8818f7678a79c51f095",
+    "width": 1672,
+    "height": 941,
+    "bytes": 3868635,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-061",
+    "source": "part-4-1-AI/ChatGPT Image May 2, 2026, 01_45_06 PM.png",
+    "sourceSHA256": "df81915627977ddb3beadfe3068c2904c1491f876f6739139fb78f8198a12f5a",
+    "width": 1672,
+    "height": 941,
+    "bytes": 3935604,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-062",
+    "source": "part-4-1-AI/ChatGPT Image May 2, 2026, 01_46_02 PM.png",
+    "sourceSHA256": "d913a6f39712cf8498cd87b2d4bb1cee9743eb7d45c6681e29ca92593ae35532",
+    "width": 1672,
+    "height": 941,
+    "bytes": 3372288,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-063",
+    "source": "part-4-1-AI/ChatGPT Image May 2, 2026, 03_10_48 PM.png",
+    "sourceSHA256": "c1dea5fbbf97a88aa04edfeabc29c76089c0d67b466d81680ec17693b3c75c88",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2200172,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-064",
+    "source": "part-4-1-AI/ChatGPT Image May 9, 2026, 10_52_22 AM.png",
+    "sourceSHA256": "fa243b7a87738c64c17eac1f4ae3452b8a756d71ece83ffeea008b2fdf7fefba",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2489147,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-065",
+    "source": "part-4-1-AI/ChatGPT Image May 9, 2026, 11_06_58 AM.png",
+    "sourceSHA256": "036b6022ce3114df24e187f9b1e78331fcd2b6ec5db7b3e4ea3cb8d5e5166771",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2825531,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-066",
+    "source": "part-4-1-AI/ch-4-6.png",
+    "sourceSHA256": "efc10157302b078e00a09db190dcccaa1c73d9c3e95526cdccb40f7aef3eacd4",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2964275,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": "the-future-of-work-is-a-design-problem"
+  },
+  {
+    "id": "IMG-067",
+    "source": "part-4-1-AI/ch4-3.png",
+    "sourceSHA256": "ecebe6749362e7571abd1cc43cc88c2c979e1e62ed351a67d3de4397756fb189",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2040609,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  },
+  {
+    "id": "IMG-068",
+    "source": "part-4-1-AI/hero.png",
+    "sourceSHA256": "d08b4265a5fb3da0725a669a54cd82a7d13a6c6a7081091999b3474585c42449",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2703884,
+    "embeddedMetadataPresent": false,
+    "associatedEssay": null
+  }
+]

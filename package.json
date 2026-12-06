@@ -2,14 +2,22 @@
   "name": "jg-redesign-01",
   "private": true,
   "type": "module",
-  "engines": {"node": ">=22"},
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/serve.mjs --watch",
     "preview": "node scripts/serve.mjs",
     "test": "node --test tests/preservation.test.mjs",
     "test:browser": "node scripts/verify-browser.mjs",
-    "audit:content": "python3 scripts/inventory.py"
+    "audit:content": "python3 scripts/inventory.py",
+    "audit:editorial": "python3 scripts/editorial-inventory.py",
+    "images:review": "node scripts/prepare-editorial-images.mjs",
+    "assets:photography": "node scripts/import-photography.mjs"
   },
-  "devDependencies": {"playwright": "1.63.0"}
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "sharp": "0.34.2"
+  }
 }

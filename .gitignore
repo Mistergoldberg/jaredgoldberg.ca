@@ -39,3 +39,7 @@ Thumbs.db
 
 # Local build coordination
 .build.lock
+
+# External working collections; curated runtime assets are tracked separately
+/money/
+/photography/
