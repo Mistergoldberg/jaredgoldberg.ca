@@ -1,0 +1,22 @@
+{
+  "source": "assets/jared-profile.png",
+  "sourceSHA256": "b47bd80b82cda8e4bab2bb2966a966d2cd8f96a28922b448af533242574041bc",
+  "crop": false,
+  "enlarge": false,
+  "files": [
+    {
+      "asset": "assets/about/jared-profile-360.webp",
+      "width": 360,
+      "height": 360,
+      "bytes": 17456,
+      "sha256": "b5b1e45baf1decfc4a322aa5da3e9cfcb5119649495059288eca7b052dcdf336"
+    },
+    {
+      "asset": "assets/about/jared-profile-600.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 26062,
+      "sha256": "85c46c485d0417418d83b84cd33fa2c7a1328ac8738e443361d99f1460719b7e"
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 import assert from 'node:assert/strict';
+import {guide} from '../src/components/field-guide.mjs';
 import {imageManifest} from '../src/content/editorial-images.mjs';
 export async function verifyEditorialImages(browser,origin){
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  let cards=0,heroes=0;
  // All current illustrated placements, plus a review collection exercising every essay.
- for(const route of ['/','/writing/','/writing/if-luck-is-structural/','/work/china.html','/review/images/']){
+ for(const route of ['/','/writing/','/writing/if-luck-is-structural/','/work/china.html','/review/images/','/about/']){
   await page.goto(origin+route);
   const links=await page.locator('a.essay-image,a.guide-feature-image').evaluateAll(as=>as.map(a=>({href:a.getAttribute('href'),slug:a.querySelector('img').dataset.essayImage,label:a.getAttribute('aria-label')})));
   for(const link of links){
-   assert.equal(link.href,`/writing/${link.slug}/`);assert.ok(link.label.startsWith('Read '));
+   assert.equal(link.href,guide.essays.find(e=>e.slug===link.slug).path);assert.ok(link.label.startsWith('Read '));
    const anchor=page.locator(`a.essay-image[href="${link.href}"],a.guide-feature-image[href="${link.href}"]`);
    assert.equal(await anchor.count(),1);
    const group=anchor.locator('..');
@@ -26,7 +27,7 @@ export async function verifyEditorialImages(browser,origin){
  }
  for(const selection of imageManifest.selections){
   for(const width of [390,1440]){
-   await page.setViewportSize({width,height:844});await page.goto(origin+`/writing/${selection.essay}/`);
+   await page.setViewportSize({width,height:844});await page.goto(origin+guide.essays.find(e=>e.slug===selection.essay).path);
    const hero=page.locator(`img[data-essay-image="${selection.essay}"]`).first();
    await hero.evaluate(i=>i.decode());
    const state=await hero.evaluate(i=>({src:i.getAttribute('src'),current:new URL(i.currentSrc).pathname,srcset:i.srcset,sizes:i.sizes,alt:i.alt,width:Number(i.getAttribute('width')),height:Number(i.getAttribute('height')),loading:i.loading,priority:i.fetchPriority,objectFit:getComputedStyle(i).objectFit,ratio:i.getBoundingClientRect().width/i.getBoundingClientRect().height}));

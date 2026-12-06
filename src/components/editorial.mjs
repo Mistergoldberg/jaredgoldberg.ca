@@ -10,8 +10,8 @@ export function header(currentPath='/') {
 export function footer() {
   return `<footer class="wrap"><p>© 2026 Jared Goldberg</p><div><a href="https://jaredgoldberg.org/">The wider practice: jaredgoldberg.org</a><a href="#top">Back to top</a></div></footer>`;
 }
-export function page({title,description,path='/',body,originalMetadata='',scripts=[]}) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>${e(title)}</title>${originalMetadata || `<meta name="description" content="${e(description)}"><link rel="canonical" href="https://jaredgoldberg.ca${path}">`}<link rel="icon" href="/assets/favicon-32.png"><link rel="stylesheet" href="/assets/css/redesign.css">${scripts.map(src=>`<script src="${e(src)}" defer></script>`).join('')}</head><body class="editorial" id="top">${header(path)}<main id="main">${body}</main>${footer()}</body></html>\n`;
+export function page({title,description,path='/',body,originalMetadata='',scripts=[],navigationPath=path}) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>${e(title)}</title>${originalMetadata || `<meta name="description" content="${e(description)}"><link rel="canonical" href="https://jaredgoldberg.ca${path}">`}<link rel="icon" href="/assets/favicon-32.png"><link rel="stylesheet" href="/assets/css/redesign.css">${scripts.map(src=>`<script src="${e(src)}" defer></script>`).join('')}</head><body class="editorial" id="top">${header(navigationPath)}<main id="main">${body}</main>${footer()}</body></html>\n`;
 }
 export function sectionHeading(title,{id,subtitle,action}={}) {
   return `<div class="section-heading"><div class="section-heading-copy"><h2${id?` id="${e(id)}"`:''}>${e(title)}</h2>${subtitle?`<p>${e(subtitle)}</p>`:''}</div>${action?`<a class="text-link" href="${e(action.href)}">${e(action.label)}</a>`:''}</div>`;

@@ -27,7 +27,8 @@
     "from-friction-to-first-test",
     "shopify-for-youth-programs",
     "closed-loops-why-communities-leak-value",
-    "the-future-of-work-is-a-design-problem"
+    "the-future-of-work-is-a-design-problem",
+    "maiden-voyage"
   ],
   "batches": [
     {
@@ -78,6 +79,12 @@
         "shopify-for-youth-programs",
         "closed-loops-why-communities-leak-value",
         "the-future-of-work-is-a-design-problem"
+      ]
+    },
+    {
+      "id": "06-maiden-voyage",
+      "slugs": [
+        "maiden-voyage"
       ]
     }
   ],
@@ -1115,6 +1122,52 @@
       ],
       "notes": [],
       "validation": "docs/audit/essay-batch-01-representative-02a.json"
+    },
+    {
+      "slug": "maiden-voyage",
+      "title": "The Money Club: Maiden Voyage",
+      "source": "projects/the-money-club/maiden-voyage/index.html",
+      "sourceSHA256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "batch": "06-maiden-voyage",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
+      "structure": {
+        "h2": 9,
+        "h3": 0,
+        "table": 0,
+        "img": 0,
+        "svg": 0,
+        "canvas": 0,
+        "iframe": 0,
+        "video": 0,
+        "blockquote": 0,
+        "sup": 0,
+        "cite": 0,
+        "ul": 0,
+        "ol": 0,
+        "a": 3
+      },
+      "sectionIds": [
+        "overview",
+        "a-compressed-product-development-cycle",
+        "from-ideas-to-offers",
+        "the-maker-market",
+        "what-happened-next",
+        "what-the-pilot-taught-us",
+        "the-people-behind-the-pilot",
+        "the-chimney-cleaner-question",
+        "the-system-under-the-surface",
+        "explore-the-curriculum"
+      ],
+      "bodyLinks": [
+        "../",
+        "https://the-money-club.org/learn/",
+        "https://the-money-club.org/learn/"
+      ],
+      "notes": [
+        "Original project route and September 22, 2026 metadata retained. Proposed Arc IV appendix; no invented previous/next chapters."
+      ],
+      "validation": "docs/audit/essay-batch-06-maiden-voyage-02b.json"
     }
   ]
 }

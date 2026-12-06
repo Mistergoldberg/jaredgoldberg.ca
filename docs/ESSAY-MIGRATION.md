@@ -1,8 +1,8 @@
-# Field Guide migration · JG-REDESIGN-02A
+# Field Guide migration · JG-REDESIGN-02B
 
 Baseline: a53bf24. All original source files, dates, metadata, citations, section IDs and published URLs are preserved. Generated output alone adopts the accepted essay template.
 
-26 passed; 0 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
+27 passed; 0 outstanding. The original 26-essay migration remains intact. Maiden Voyage joins in 02B at its preserved project route; Arc IV placement is proposed.
 
 | Essay | Batch | Status | Source structures | Evidence / outstanding reason |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Baseline: a53bf24. All original source files, dates, metadata, citations, sectio
 | [Closed Loops: Why Communities Leak Value](https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/) | 05-platforms | passed | 11 h2 | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
 | [The Future of Work Is a Design Problem](https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/) | 05-platforms | passed | 7 h2 | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
 | [The Conditions of Dignity Are a Systems Output](https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/) | 01-representative | passed | 7 h2, 10 a | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
+| [The Money Club: Maiden Voyage](https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/) | 06-maiden-voyage | passed | 9 h2, 3 a | [Validation](../docs/audit/essay-batch-06-maiden-voyage-02b.json) |
 
 ## Source audit findings
 

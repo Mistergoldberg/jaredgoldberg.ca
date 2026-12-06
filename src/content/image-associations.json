@@ -1274,6 +1274,59 @@
       "width": 800,
       "height": 450,
       "assetSHA256": "708653b1d615c2c7d340d1712bd5ef2feffdb16a0eec04eba76bb1e798be51b4"
+    },
+    {
+      "essay": "maiden-voyage",
+      "title": "The Money Club: Maiden Voyage",
+      "titleAliases": [
+        "Maiden Voyage The Money Club Org"
+      ],
+      "sourceOverride": "Maiden-Voyage-The-Money-Club-Org.png",
+      "sourceOverrideEvidence": "User explicitly designated this exact filename in JG-REDESIGN-02B. Older comma-separated file remains in the collection with a different hash; it is superseded, not an alternate match to choose heuristically.",
+      "titleMatchEvidence": "User explicitly associates Maiden-Voyage-The-Money-Club-Org.png with the Maiden Voyage essay. Source title reverses the project/name order and omits the domain suffix.",
+      "alt": "A compass surrounded by a calculator, charts, a rocket, a camera and tools for exploring ideas",
+      "source": "Maiden-Voyage-The-Money-Club-Org.png",
+      "sourceSHA256": "5bdd9d5fcc513952d7b28e8fca2aa6560e7a5e4cb59d84e3550e50a111353c22",
+      "originalWidth": 1280,
+      "originalHeight": 719,
+      "association": "title-matched",
+      "editorialConfirmation": "user-confirmed",
+      "evidence": "User designated Hero-Image-Collection as authoritative on 2026-12-06. User explicitly associates Maiden-Voyage-The-Money-Club-Org.png with the Maiden Voyage essay. Source title reverses the project/name order and omits the domain suffix.",
+      "imageId": "hero-maiden-voyage",
+      "derivatives": [
+        {
+          "asset": "assets/field-guide/confirmed/maiden-voyage-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 21654,
+          "sha256": "65c34d8d4cce75ff61cc2b6500c2c1d773d2520e1710a3f8131dbded1bbf6fc1"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/maiden-voyage-800.webp",
+          "width": 800,
+          "height": 449,
+          "bytes": 41058,
+          "sha256": "36b536e11829c00bbbb0d2cff3f952e09404f85f5bf32b815cb7b8f855cb5e7d"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/maiden-voyage-1200.webp",
+          "width": 1200,
+          "height": 674,
+          "bytes": 65128,
+          "sha256": "fa8de73f976f2776c62710f204243c403faaaa1b8df6260d7cee50c207be8718"
+        },
+        {
+          "asset": "assets/field-guide/confirmed/maiden-voyage-1280.webp",
+          "width": 1280,
+          "height": 719,
+          "bytes": 69778,
+          "sha256": "a11d94fd869659be9a606a8405de54a34393fcc13d782cf8d8784e9e36c255d2"
+        }
+      ],
+      "asset": "assets/field-guide/confirmed/maiden-voyage-800.webp",
+      "width": 800,
+      "height": 449,
+      "assetSHA256": "36b536e11829c00bbbb0d2cff3f952e09404f85f5bf32b815cb7b8f855cb5e7d"
     }
   ],
   "collectionAudit": {
@@ -1359,6 +1412,10 @@
         "source": "The Maker Market Is Not a Presentation.png"
       },
       {
+        "essay": "maiden-voyage",
+        "source": "Maiden-Voyage-The-Money-Club-Org.png"
+      },
+      {
         "essay": "the-money-club-as-a-deployable-education-system",
         "source": "The-Money-Club.Org as a Deployable Education System.png"
       },
@@ -1385,10 +1442,21 @@
     ],
     "missing": [],
     "duplicates": [],
+    "resolvedDuplicates": [
+      {
+        "essay": "maiden-voyage",
+        "files": [
+          "Maiden Voyage, The-Money-Club.Org.png",
+          "Maiden-Voyage-The-Money-Club-Org.png"
+        ],
+        "selected": "Maiden-Voyage-The-Money-Club-Org.png",
+        "evidence": "User explicitly designated this exact filename in JG-REDESIGN-02B. Older comma-separated file remains in the collection with a different hash; it is superseded, not an alternate match to choose heuristically."
+      }
+    ],
     "unmatched": [
       {
         "source": "Maiden Voyage, The-Money-Club.Org.png",
-        "reason": "No corresponding source essay in the preserved 26-essay inventory; not assigned or published."
+        "reason": "Superseded by the exact filename explicitly designated in 02B; original retained untouched."
       }
     ],
     "supportingFiles": [
@@ -1408,5 +1476,12 @@
     "crop": false,
     "enlarge": false,
     "sharp": "0.34.2"
-  }
+  },
+  "supersededSources": [
+    {
+      "source": "Maiden Voyage, The-Money-Club.Org.png",
+      "reason": "Superseded by the exact filename explicitly designated in 02B; original retained untouched.",
+      "sha256": "371a57081a654a7b712bdbeaf277a94a894ed21a9a60b7ccba01e3770b495666"
+    }
+  ]
 }

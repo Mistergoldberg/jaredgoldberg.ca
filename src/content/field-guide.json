@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "project": "JG-REDESIGN-02A",
+  "project": "JG-REDESIGN-02B",
   "seriesTitle": "The Complete Field Guide to How Systems Actually Work",
   "sourceIndex": "writing/index.html",
   "indexIntroduction": "An ongoing investigation into the systems we inhabit, the incentives that shape our behaviour, and the things we might build differently.",
@@ -24,7 +24,8 @@
         "compounding-bad-luck",
         "real-systems-incentives",
         "run-the-loop-early",
-        "closed-loops-why-communities-leak-value"
+        "closed-loops-why-communities-leak-value",
+        "maiden-voyage"
       ]
     },
     {
@@ -54,7 +55,8 @@
         "the-maker-market-is-not-a-presentation",
         "the-money-club-as-a-deployable-education-system",
         "from-friction-to-first-test",
-        "shopify-for-youth-programs"
+        "shopify-for-youth-programs",
+        "maiden-voyage"
       ]
     },
     {
@@ -170,7 +172,8 @@
         "what-systems-literacy-looks-like-at-10",
         "why-ai-belongs-inside-financial-literacy",
         "run-the-loop-early",
-        "the-maker-market-is-not-a-presentation"
+        "the-maker-market-is-not-a-presentation",
+        "maiden-voyage"
       ],
       "source": "writing/index.html"
     },
@@ -224,6 +227,7 @@
         "systems"
       ],
       "imageId": "hero-what-do-the-wealthy",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -267,6 +271,7 @@
         "systems"
       ],
       "imageId": "hero-baseball-bats",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -311,6 +316,7 @@
         "media"
       ],
       "imageId": "hero-medium-is-the-message",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -355,6 +361,7 @@
         "systems"
       ],
       "imageId": "hero-we-behave-like-ants",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -399,6 +406,7 @@
         "systems"
       ],
       "imageId": "hero-what-does-it-all-mean",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -443,6 +451,7 @@
         "education"
       ],
       "imageId": "hero-if-luck-is-structural",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed-01D",
@@ -488,6 +497,7 @@
         "civic"
       ],
       "imageId": "hero-civic-design-failure",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -533,6 +543,7 @@
         "civic"
       ],
       "imageId": "hero-compounding-bad-luck",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -578,6 +589,7 @@
         "media"
       ],
       "imageId": "hero-real-systems-incentives",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -623,6 +635,7 @@
         "civic"
       ],
       "imageId": "hero-building-infrastructure",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -667,6 +680,7 @@
         "media"
       ],
       "imageId": "hero-the-misaligned-compass",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -711,6 +725,7 @@
         "civic"
       ],
       "imageId": "hero-debt-slavery-treasury",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -755,6 +770,7 @@
         "civic"
       ],
       "imageId": "hero-why-roman-law-still-runs-the-world",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -800,6 +816,7 @@
         "technology"
       ],
       "imageId": "hero-ai-is-not-about-us",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -846,6 +863,7 @@
         "technology"
       ],
       "imageId": "hero-schools-built-for-a-different-economy",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -892,6 +910,7 @@
         "technology"
       ],
       "imageId": "hero-learning-labs-what-education-becomes-after-ai",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -937,6 +956,7 @@
         "education"
       ],
       "imageId": "hero-what-systems-literacy-looks-like-at-10",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -984,6 +1004,7 @@
         "technology"
       ],
       "imageId": "hero-why-ai-belongs-inside-financial-literacy",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1031,6 +1052,7 @@
         "education"
       ],
       "imageId": "hero-run-the-loop-early",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1077,6 +1099,7 @@
         "education"
       ],
       "imageId": "hero-the-maker-market-is-not-a-presentation",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1092,6 +1115,54 @@
         "../run-the-loop-early/",
         "../the-money-club-as-a-deployable-education-system/",
         "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "maiden-voyage",
+      "title": "The Money Club: Maiden Voyage",
+      "url": "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/",
+      "path": "/projects/the-money-club/maiden-voyage/",
+      "datePublished": "2026-09-22",
+      "dateModified": "2026-09-22",
+      "originalCategory": null,
+      "originalTopics": [
+        "Financial literacy",
+        "Design thinking",
+        "Artificial intelligence",
+        "Product development",
+        "The Money Club"
+      ],
+      "originalSeries": {
+        "@type": "WebPage",
+        "name": "The Money Club",
+        "url": "https://jaredgoldberg.ca/projects/the-money-club/"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 8,
+      "description": "The first Money Club pilot put financial literacy, design thinking, AI, and public speaking inside a real product-development cycle ending at the Maker Market.",
+      "introductoryParagraph": "We built The Money Club to answer one question:",
+      "source": "projects/the-money-club/maiden-voyage/index.html",
+      "sourceSHA256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "themes": [
+        "systems",
+        "education"
+      ],
+      "imageId": "hero-maiden-voyage",
+      "placementStatus": "proposed",
+      "editorialCategory": "Education in practice",
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../",
+        "../../capital-works/"
       ]
     },
     {
@@ -1125,6 +1196,7 @@
         "civic"
       ],
       "imageId": "hero-the-money-club-as-a-deployable-education-system",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1172,6 +1244,7 @@
         "education"
       ],
       "imageId": "hero-from-friction-to-first-test",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1221,6 +1294,7 @@
         "civic"
       ],
       "imageId": "hero-shopify-for-youth-programs",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1269,6 +1343,7 @@
         "civic"
       ],
       "imageId": "hero-closed-loops-why-communities-leak-value",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1316,6 +1391,7 @@
         "work"
       ],
       "imageId": "hero-the-future-of-work-is-a-design-problem",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",
@@ -1366,6 +1442,7 @@
         "work"
       ],
       "imageId": "hero-dignity-is-a-systems-output",
+      "placementStatus": "original",
       "editorialCategory": null,
       "migrationReadiness": {
         "template": "passed",

@@ -211,3 +211,35 @@ test('editorial relationships cite source evidence and only use shared project I
   }else assert.ok(relationship.evidence.length>20);
  }
 });
+
+test('About retains all biographical source passages, metadata, fragments and shared components',async()=>{
+ const {extractAbout,about}=await import('../src/components/about.mjs');
+ const source=await read('about/index.html'),a=extractAbout(source),built=await read('dist/about/index.html');
+ for(const text of [a.title,a.subhead,a.metadata,...a.paragraphs,...a.principles])assert.ok(built.includes(text),text);
+ for(const id of ['intro','adventure'])assert.ok(built.includes(`id="${id}"`));
+ for(const proposal of Object.values(about.proposals)){assert.ok(built.includes(proposal.text));assert.ok(proposal.evidence.length>30);}
+ for(const slug of about.essaySelections)assert.ok(built.includes(`data-essay-image="${slug}"`));
+ assert.ok(built.includes(projectGrid({compact:true,introduction:'Art, software, photography and education.'})));
+ for(const href of ['/work/china.html','/work/loblaw.html','/work/walmart.html','/work/canadian-tire.html','/projects/capital-works/','/projects/the-money-club/','https://jaredgoldberg.org/'])assert.ok(built.includes(`href="${href}"`));
+ assert.ok(!built.includes('toc-sublist'));assert.ok(built.includes('Have a problem to solve?'));
+ const assets=JSON.parse(await read('src/content/about-assets.json'));
+ assert.equal(hash(await readFile(assets.source)),assets.sourceSHA256);
+ for(const file of assets.files){assert.equal(hash(await readFile(file.asset)),file.sha256);assert.equal(hash(await readFile('dist/'+file.asset)),file.sha256);}
+});
+
+test('Maiden Voyage keeps its published project route and explicit image override',async()=>{
+ const {guide}=await import('../src/components/field-guide.mjs');
+ const {matchCollection}=await import('../scripts/editorial-image-matching.mjs');
+ const entry=guide.essays.find(e=>e.slug==='maiden-voyage');
+ assert.equal(entry.path,'/projects/the-money-club/maiden-voyage/');assert.equal(entry.datePublished,'2026-09-22');assert.equal(entry.placementStatus,'proposed');assert.equal(entry.originalSeries.name,'The Money Club');
+ const {imageManifest}=await import('../src/content/editorial-images.mjs');
+ const s=imageManifest.selections.find(s=>s.essay===entry.slug);
+ const files=[s.source,'Maiden Voyage, The-Money-Club.Org.png'];
+ assert.equal(s.source,'Maiden-Voyage-The-Money-Club-Org.png');
+ assert.deepEqual(matchCollection([entry],[s],files).matches,[{essay:entry.slug,source:s.source}]);
+ assert.equal(matchCollection([entry],[{...s,sourceOverride:undefined}],files).duplicates.length,1);
+ assert.deepEqual(matchCollection([entry],[s],files.slice(1)).missing,[entry.slug]);
+ const built=await read('dist/'+entry.source);
+ assert.ok(built.includes('href="../"'));assert.ok(built.includes('href="../../capital-works/"'));
+ assert.ok(built.includes('href="/writing/" aria-current="location"'));assert.ok(built.includes('Proposed investigation'));assert.ok(built.includes('The Money Club'));
+});

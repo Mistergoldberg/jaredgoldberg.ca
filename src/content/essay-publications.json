@@ -1,4 +1,17 @@
 {
   "description": "Register future essays here rather than editing the preserved original writing index. Entries append to an existing investigation; original arc order and source metadata remain intact.",
-  "essays": []
+  "essays": [
+    {
+      "slug": "maiden-voyage",
+      "source": "projects/the-money-club/maiden-voyage/index.html",
+      "arcId": "arc-4",
+      "category": "Education in practice",
+      "themes": [
+        "education",
+        "systems"
+      ],
+      "placementStatus": "proposed",
+      "placementEvidence": "Original project essay describes the first Money Club pilot, its product-development cycle and Maker Market. Proposed appendix to Education, AI, and Institutional Design; original isPartOf remains The Money Club and project navigation is preserved."
+    }
+  ]
 }

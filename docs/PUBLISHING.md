@@ -16,7 +16,7 @@ Review unusual source content before adapting it. Current sources contain prose,
 
 Add the original to `Hero-Image-Collection`, named with its essay title. Keep the original untouched. Add one selection to `src/content/image-associations.json` with `essay` (slug), the exact `title`, descriptive `alt`, `titleAliases: []` and `titleMatchEvidence`. For a genuine published-title variant, supply a documented explicit alias; do not use fuzzy matching or infer from subject matter.
 
-The collection remains authoritative. Duplicate or missing title matches stop import. Maiden Voyage stays unmatched until its corresponding Field Guide source and metadata are explicitly supplied and registered; an image alone never creates an essay.
+The collection remains authoritative. Duplicate or missing title matches stop import. If the user explicitly designates one exact filename where normalized names collide, record `sourceOverride` and `sourceOverrideEvidence`; the importer still requires a title/alias match and records the resolved collision. Never use this to guess. Record retained older files in `supersededSources`. Maiden Voyage was recovered and registered in 02B at its existing project URL. An image alone never creates an essay.
 
 ## 3. Register investigation, category and relationships
 
@@ -30,6 +30,8 @@ Append a registration to `src/content/essay-publications.json`, for example:
   "themes": ["education"]
 }
 ```
+
+For an existing published essay outside `writing/`, also provide `source`, such as `projects/the-money-club/maiden-voyage/index.html`. The generator derives its path from the preserved canonical URL and rejects a canonical/source mismatch. Do not copy the original into a new route. Maiden Voyage demonstrates this source-backed variation. Use `placementStatus: "proposed"` and `placementEvidence` when a new investigation assignment needs review; original series metadata and continuation remain intact.
 
 Use an existing investigation and existing theme IDs. The inventory appends the essay to that investigation without editing the preserved original `writing/index.html`; all original relative order remains intact. A new investigation requires a separately reviewed editorial change. `category` is explicit editorial framing, kept separate from the source JSON-LD’s nullable `articleSection`.
 
@@ -65,13 +67,13 @@ npm run build
 npm test
 npm run preview
 # In another terminal:
-ESSAY_BATCH=your-batch-id npm run test:essays
+REVIEW_PHASE=02b ESSAY_BATCH=your-batch-id npm run test:essays
 npm run test:browser
 ```
 
 Or run `npm run dev` for automatic source rebuilds; **do not run a simultaneous build**. Restart the watcher after changes to build scripts. Chrome must be installed for browser tests. The browser suite checks desktop/mobile, 200% text, heading targets, section order, source continuation links, local destinations, hero derivatives, focus and the investigation return route. Test external citations separately and record network restrictions without claiming they are broken or silently replacing their destinations.
 
-After tests pass, run `node scripts/migration-inventory.mjs your-batch-id`, then `npm run audit:editorial`. This updates passed status from the saved browser receipt. Review representative screenshots and record actual source limitations. Commit the source, registration, relationships, optimized assets, inventories, tests and review evidence. Never commit `dist/`, dependencies, secrets or unrelated working collections.
+After tests pass, run `REVIEW_PHASE=02b node scripts/migration-inventory.mjs your-batch-id`, then `npm run audit:editorial`. Use the same REVIEW_PHASE for both commands (default 02a preserves earlier workflows). This updates passed status from the saved browser receipt. Review representative screenshots and record actual source limitations. Commit the source, registration, relationships, optimized assets, inventories, tests and review evidence. Never commit `dist/`, dependencies, secrets or unrelated working collections.
 
 ## 7. Review before release
 

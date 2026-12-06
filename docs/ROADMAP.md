@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-02A, 2026-12-06. All 26 Field Guide essays now use the accepted shared template after five validated batches. Original sources/metadata/URLs remain intact; no outstanding source structures. Publishing workflow and migration evidence are documented. Merge/deployment remain unauthorized.
+Status: JG-REDESIGN-02B, 2026-12-06. About editorial profile and recovered Maiden Voyage are implemented as a review candidate. All 27 essays and original sources remain preserved; new About copy and Maiden Voyage placement are explicitly proposed. Draft PR #1 retained; no merge/deployment authorized.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -33,12 +33,12 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 ## Next increment — separately scoped
 
 1. New source/content patterns follow PUBLISHING.md; rich media requires real source material and preservation tests before adapter expansion.
-2. Maiden Voyage remains unmatched until its corresponding Field Guide source is explicitly supplied and registered.
+2. Review Maiden Voyage’s proposed Arc IV placement and About’s proposed copy/image pairings before creative acceptance.
 3. Continue professional/photography work only within its separate scope; retain approved editorial design.
 
 ## Phase 2 — Extend the site
 
-- Professional index and China case are implemented in 01C. Their direction is accepted; scope further adaptations to Loblaw, Walmart, Canadian Tire or About separately; obtain actual intervention/outcome evidence where absent.
+- Professional index and China case are implemented in 01C. Their direction is accepted; About is implemented in 02B; scope further adaptations to Loblaw, Walmart or Canadian Tire separately; obtain actual intervention/outcome evidence where absent.
 - Review long-form tables, pull quotes, captions, references and media against real essays. CSS support exists; complex-content visual fixtures remain to be added when required.
 - Finish photography regression coverage (touch/swipe, all image sets, slow-network and physical devices). Preserve its presentation. The curated runtime bundle is versioned; retain external originals and validate physical-device behavior before release.
 - Extend Field Guide selection/filtering beyond the current six themes only when the editorial need warrants it.
@@ -63,3 +63,11 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 ## Architectural maintenance — historical Git objects
 
 The builder uses `git ls-tree 142a22f` to enumerate the publication baseline; a preservation test uses `git show 669dbfb:assets/js/photography-gallery.js` to verify recovered gallery behavior. Full-history clones are currently required, as documented in README. Future maintenance should replace historical-object reads with a reviewed, tracked baseline path manifest and a checksum of the curated gallery snapshot. Preserve provenance and verify identical output before removing the dependency. Do not rewrite history or change the frozen baseline to remove it during a design increment.
+
+## Phase 2B — About and recovered Maiden Voyage
+
+- Reorganized all original About biographical passages into an editorial profile with the original portrait, contextual China image, three-part method, shared projects/cards/contact and retained fragment links. New connective copy is a documented review proposal.
+- Reviewed the institutional index and archive patterns without importing its visual system.
+- Located Maiden Voyage in local project sources and historical branches; source main matches first publication `08b59fe`. Registered it at its existing project URL with proposed Arc IV placement and original project navigation intact.
+- Confirmed the newly designated hero filename, documented the superseded older image and explicit filename collision resolution, and added four responsive derivatives. The inventory now contains 27 images and 106 derivatives.
+- Extended publishing tooling for original project routes, preservation tests and browser validation. See review/02B.md for copy proposals, image evidence, screenshots and review routes.

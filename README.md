@@ -20,6 +20,8 @@ Then start the preview:
 ```sh
 npm run dev
 # http://127.0.0.1:4173/
+# http://127.0.0.1:4173/about/
+# http://127.0.0.1:4173/projects/the-money-club/maiden-voyage/
 # http://127.0.0.1:4173/work/
 # http://127.0.0.1:4173/work/china.html
 # http://127.0.0.1:4173/writing/
@@ -29,7 +31,7 @@ npm run dev
 # http://127.0.0.1:4173/landing-prototype.html — frozen reference
 ```
 
-The server binds to loopback, serves only `dist/`, watches `src/` and `writing/`, and rebuilds with fresh modules. Refresh after the build message. Restart the server after changing build/server scripts. Stop with Ctrl-C. To use another port: `PORT=4174 npm run dev`. `npm run preview` builds and serves without watching. Do not run another build while a watcher is rebuilding; a lock rejects concurrent builds. Remove `.build.lock` only after confirming a crashed build has exited.
+The server binds to loopback, serves only `dist/`, watches `src/`, `writing/`, `about/`, `work/` and `projects/`, and rebuilds with fresh modules. Refresh after the build message. Restart the server after changing build/server scripts. Stop with Ctrl-C. To use another port: `PORT=4174 npm run dev`. `npm run preview` builds and serves without watching. Do not run another build while a watcher is rebuilding; a lock rejects concurrent builds. Remove `.build.lock` only after confirming a crashed build has exited.
 
 ```sh
 npm run build           # preview-only artifact; never overwrites published source
@@ -42,11 +44,13 @@ npm run assets:editorial # explicit re-import from authoritative external image 
 npm run audit:images    # optional source/title verification; requires that collection
 ESSAY_BATCH=all npm run test:essays # all active essay pages, desktop/mobile
 npm run audit:migration # update the migration inventory
+npm run test:about      # focused About screenshots, keyboard and fragment checks
+npm run assets:about    # explicit portrait derivative regeneration
 ```
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
 
-For current independent review, start with [02A complete Field Guide](docs/review/02A.md), [publishing workflow](docs/PUBLISHING.md), [migration inventory](docs/ESSAY-MIGRATION.md), and [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
+For current independent review, start with [02B About and Maiden Voyage](docs/review/02B.md), [02A complete Field Guide](docs/review/02A.md), [publishing workflow](docs/PUBLISHING.md), [migration inventory](docs/ESSAY-MIGRATION.md), and [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
 
 ## Architecture
 
@@ -54,17 +58,17 @@ For current independent review, start with [02A complete Field Guide](docs/revie
 - `src/content/`: homepage fragments, single shared project dataset and manual writing selections.
 - `src/components/`: shared navigation, footer, project/essay grids, contact CTA and essay and professional case-study renderers.
 - `src/styles/`: a copy of the prototype stylesheet plus additive long-form styles. Edit this copy, never the frozen reference CSS.
-- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword, all 26 essays, professional index and China case study at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
+- `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword, all 27 registered essays, About, professional index and China case study at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
 - `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
 - No framework, database, CMS, client-side content rendering or production deployment command was introduced.
 
-All 26 essays are read directly from their existing HTML. The adapter retains body prose, section IDs, dates, citations and previous/next links. Generated heading wrappers hide decorative emoji while small section numbers provide a quieter reading hierarchy; removing those wrappers recovers the exact source body markup. The hero retains the prototype summary/category and uses the user-confirmed image manifest; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
+All 27 essays are read directly from their existing HTML. The adapter retains body prose, section IDs, dates, citations and previous/next links. Generated heading wrappers hide decorative emoji while small section numbers provide a quieter reading hierarchy; removing those wrappers recovers the exact source body markup. Heroes use the user-confirmed image manifest; reading time derives from each source body at 220 words per minute. Maiden Voyage retains its original project URL and metadata, with proposed Arc IV placement.
 
 **Asset strategy:** `assets/photography/` contains only the 240 referenced optimized derivatives (16.9 MB), with a tracked runtime snapshot and checksum manifest. Original `photography/` and `money/` working folders are ignored, retained locally and excluded from the build. See `docs/ASSET-MANAGEMENT.md` for import/update commands and ownership. The gallery can now be previewed from a fresh clone.
 
-**Editorial records:** `src/content/field-guide.json` supplies all 26 essays and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. All 26 essay images resolve through one authoritative manifest and 102 tracked WebP derivatives. All essays now use the accepted shared template; the staged migration gate remains available for future sources. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
+**Editorial records:** `src/content/field-guide.json` supplies the original 26 essays, the recovered Maiden Voyage project essay and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. All 27 essay images resolve through one authoritative manifest and 106 tracked WebP derivatives. All essays now use the accepted shared template; the staged migration gate remains available for future sources. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
 
-Professional pages read existing About/Work excerpts directly. `src/content/professional.json` maps the five experiences and the case study’s source sections; `src/components/professional.mjs` renders them with optional media, related writing and shared projects. Only China is adapted in this increment. Other professional accounts and About remain available in their existing presentation. Full-history Git requirements are documented as future maintenance in `docs/ROADMAP.md`.
+Professional pages read existing About/Work excerpts directly. `src/content/professional.json` maps the five experiences and the case study’s source sections; `src/components/professional.mjs` renders them with optional media, related writing and shared projects. Only China is adapted in this increment. About is now an editorial profile using preserved biographical passages and explicitly proposed connective copy. Other professional accounts remain in their existing presentation. Full-history Git requirements are documented as future maintenance in `docs/ROADMAP.md`.
 
 ## Preview and release boundary
 

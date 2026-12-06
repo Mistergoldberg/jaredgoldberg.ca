@@ -31,6 +31,6 @@ server.on('error',e=>{console.error(e.message);process.exit(1);});
 if(process.argv.includes('--watch')){
   let timer,building=false,dirty=false;
   const rebuild=async()=>{if(building){dirty=true;return;}building=true;try{await build();}catch(e){console.error(e);}finally{building=false;if(dirty){dirty=false;await rebuild();}}};
-  for(const directory of ['src','writing'])watch(new URL('../'+directory,import.meta.url),{recursive:true},()=>{clearTimeout(timer);timer=setTimeout(rebuild,150);});
-  console.log('Watching src/ and writing/. Refresh the browser after each rebuild.');
+  for(const directory of ['src','writing','about','work','projects'])watch(new URL('../'+directory,import.meta.url),{recursive:true},()=>{clearTimeout(timer);timer=setTimeout(rebuild,150);});
+  console.log('Watching src/, writing/, about/, work/ and projects/. Refresh the browser after each rebuild.');
 }

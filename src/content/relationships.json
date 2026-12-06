@@ -128,6 +128,21 @@
         "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
       },
       "confirmation": "source-supported; introduced in 02A"
+    },
+    "maiden-voyage": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "the-maker-market-is-not-a-presentation",
+        "the-money-club-as-a-deployable-education-system"
+      ],
+      "confirmation": "proposed",
+      "evidence": {
+        "source": "projects/the-money-club/maiden-voyage/index.html",
+        "excerpt": "The Money Club is a nonprofit program that teaches financial literacy, design thinking, AI and public speaking through one simple method:",
+        "rationale": "Original source identifies The Money Club and describes its Maker Market and learning cycle. Proposed contextual project and related reading; no invented chapter relationships."
+      }
     }
   },
   "investigations": {

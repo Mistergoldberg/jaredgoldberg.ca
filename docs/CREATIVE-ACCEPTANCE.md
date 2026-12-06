@@ -19,3 +19,7 @@ The frozen prototype, design-system HTML, original CSS and prototype assets rema
 ## JG-REDESIGN-02A extension
 
 The user authorized extending the accepted shared essay template to all 26 Field Guide essays, in validated batches. This supersedes the 01D restriction on bulk template migration for this increment. All approved compositions, authoritative imagery, shared project sections and contact CTA remain. No new creative direction is claimed as approved. The frozen reference, original sources, published routes and five original arcs remain preserved. Draft PR #1 remains the review vehicle; no merge or production deployment is authorized.
+
+## JG-REDESIGN-02B review candidate
+
+The user authorized About development, source recovery/registration for Maiden Voyage, commits, push and an updated draft PR. Existing accepted design conventions remain. New About composition/copy, the contextual China pairing and Maiden Voyage’s Arc IV placement are proposed for independent review, not marked creatively approved. The newly specified Maiden Voyage hero filename is user-confirmed. No merge or deployment is authorized.

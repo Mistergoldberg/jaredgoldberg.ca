@@ -64,3 +64,9 @@ All essay text stays in its original source wrappers. Lists receive the same lon
 No tables, charts, inline illustrations, embedded media, blockquotes or footnotes occur in the current essay bodies. Do not add bespoke patterns for hypothetical content. Audit real new structures and preserve their markup before extending the shared adapter. The build must stop on unsafe heading structure; see [publishing](PUBLISHING.md) and [migration inventory](ESSAY-MIGRATION.md).
 
 Essay hero category labels reuse accepted manual framing, an explicit registration category or original metadata when available. When none exists, use the neutral “From the field guide” label; keep the original investigation in the separate linked series line. This does not populate unknown original categories.
+
+## 02B editorial profile
+
+About extends the accepted grid through an asymmetric portrait hero, question band, alternating narrative/image sections, a quiet surface for independent practice and a numbered three-part method. Existing Raleway, tokens, white/ink/red palette and focus states remain. Narrative sections are not cards or a résumé timeline. The compact Selected Projects component and illustrated essay cards retain their established behavior. Portrait and narrative imagery retain intrinsic proportions; no invented documentary photography. Mobile stacks in reading order; context links wrap at enlarged text sizes.
+
+These additions are a review candidate, not newly approved creative conventions. Source prose, metadata and historical fragments remain. Proposed copy/image connections are recorded in review/02B.md. Essays outside `/writing/` may retain their published canonical route while identifying Writing as their navigation section.

@@ -32,3 +32,7 @@ The homepage, Field Guide layout/themes, essay template and numbered headings ar
 ## 02A migration and future additions
 
 All 26 original essays use the shared template. Migration status and source-structure audits live in `essay-migration.json`; the inventory generator reflects those statuses without modifying original metadata. Explicit future registrations in `essay-publications.json` append to an existing investigation and carry a separate editorial category/themes. Original source categories remain nullable. See [publishing](PUBLISHING.md) and [migration status](ESSAY-MIGRATION.md).
+
+## 02B addition: Maiden Voyage
+
+Recovered `projects/the-money-club/maiden-voyage/index.html` is registered as the 27th essay while preserving its canonical project route and original metadata/navigation. Its proposed Arc IV placement is separate from `isPartOf: The Money Club`. The original 26 entries retain their order. The exact new hero filename is confirmed; the older extract is superseded. See review/02B.md and audit/maiden-source-search-02b.json.

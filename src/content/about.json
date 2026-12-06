@@ -1,0 +1,25 @@
+{
+  "status": "Editorial review candidate, JG-REDESIGN-02B. New connective copy and labels are proposals, not approved biography.",
+  "question": "How do systems shape what people see, value, and do?",
+  "questionEvidence": "User-supplied recurring intellectual thread in 02B; also reflected in jaredgoldberg.org's practice introduction.",
+  "proposals": {
+    "family": {
+      "text": "That was my first encounter with the gap between a product and what someone expects from it.",
+      "evidence": "about/index.html #intro: bottling glitter and learning customer expectations before age ten. Proposed reflection, not a new experience."
+    },
+    "retail": {
+      "text": "The scale changed. I kept coming back to the same question: what makes one choice easier than another?",
+      "evidence": "about/index.html #intro: retail work at the intersection of media, merchandising and operations; recurring inquiry supplied in 02B. Proposed connecting prose."
+    },
+    "education": {
+      "text": "With The Money Club, I bring those questions into a room where young people can build, price, test and decide for themselves.",
+      "evidence": "projects/the-money-club/maiden-voyage/index.html: first-person founding statement and the pilot's product-development, pricing and Maker Market cycle."
+    }
+  },
+  "essaySelections": ["real-systems-incentives", "medium-is-the-message", "if-luck-is-structural"],
+  "essaySelectionStatus": "Proposed: incentives connects professional work; media explores perception; structural luck connects education. No new original categories or series relationships implied.",
+  "images": {
+    "portrait": {"source": "assets/jared-profile.png", "association": "existing About portrait", "alt": "Jared Goldberg, arms folded, wearing a green jacket"},
+    "china": {"source": "assets/landing-prototype/photography.webp", "association": "contextual editorial proposal", "evidence": "Shared photography project identifies the portfolio as commercial work from the China years. Specific photograph's client is unspecified; no Bestway attribution."}
+  }
+}

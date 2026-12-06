@@ -88,3 +88,9 @@ Add Work to the single shared navigation dataset so the professional index is di
 - Original continuation sections remain verbatim, including cross-arc navigation and project links. The old duplicated site-navigation panel is replaced by shared site components; its `adventure` fragment remains addressable. The protected source files retain the complete original markup.
 - Specific project connections require source evidence and reuse projects.json. General selections are the fallback. Related reading defaults to other entries in the original investigation; no new intellectual or commercial claims are invented.
 - Future essays are explicitly registered in essay-publications.json, preserving the historical index. The existing inventory/import/build/test tools remain the publishing workflow; no CMS or new runtime is introduced. Maiden Voyage remains unmatched as instructed.
+
+## JG-REDESIGN-02B · 2026-12-06
+
+About retains every original biographical paragraph and its distinctive title. Three new connective paragraphs and the narrative labels are explicit editorial proposals. Reuse the original portrait and existing client-unspecified China photograph; keep projects and essay imagery in shared components. Replace the copied directory with contextual routes and preserve `#intro`/`#adventure`. The institutional index informed narrative hierarchy and image scale, not a replacement visual system.
+
+Maiden Voyage exists at a published project route, with body identical to first publication `08b59fe`. Extend the publishing registration with an optional existing source path and derive routing from its canonical, rather than duplicating or moving the source. Append its proposed Arc IV placement visibly while retaining original project-series metadata and continuation. The user’s exact new image filename resolves two normalized-title matches with different hashes; record the older file as superseded and untouched. Default ambiguous matching still fails.

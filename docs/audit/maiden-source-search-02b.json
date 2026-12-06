@@ -1,0 +1,81 @@
+{
+  "project": "JG-REDESIGN-02B",
+  "date": "2026-12-06",
+  "source": "projects/the-money-club/maiden-voyage/index.html",
+  "sourceSHA256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+  "firstPublicationCommit": "08b59fe",
+  "publishedDate": "2026-09-22",
+  "originalMainMatchesFirstPublication": true,
+  "historicalRefs": [
+    {
+      "ref": "refs/heads/content/essay-updates-september-2026",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "3f930f749ec00ac55bdb73b7b456b7d08ddf94908b991af67ce1fa7502a4e3b1",
+      "identicalToCurrent": false
+    },
+    {
+      "ref": "refs/heads/main",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    },
+    {
+      "ref": "refs/heads/project/seo-integration-09-2026",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    },
+    {
+      "ref": "refs/heads/redesign/JG-REDESIGN-01",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    },
+    {
+      "ref": "refs/heads/release/seo-integration-09-2026",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    },
+    {
+      "ref": "refs/remotes/origin/content/essay-updates-september-2026",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "3f930f749ec00ac55bdb73b7b456b7d08ddf94908b991af67ce1fa7502a4e3b1",
+      "identicalToCurrent": false
+    },
+    {
+      "ref": "refs/remotes/origin/main",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    },
+    {
+      "ref": "refs/remotes/origin/project/seo-integration-09-2026",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    },
+    {
+      "ref": "refs/remotes/origin/redesign/JG-REDESIGN-01",
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "identicalToCurrent": true
+    }
+  ],
+  "graphicsSearch": {
+    "directory": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics",
+    "filesInspectedByFilename": 100,
+    "essayDocumentCandidates": [],
+    "maidenImages": [
+      {
+        "filename": "Maiden Voyage, The-Money-Club.Org.png",
+        "sha256": "371a57081a654a7b712bdbeaf277a94a894ed21a9a60b7ccba01e3770b495666"
+      },
+      {
+        "filename": "Maiden-Voyage-The-Money-Club-Org.png",
+        "sha256": "5bdd9d5fcc513952d7b28e8fca2aa6560e7a5e4cb59d84e3550e50a111353c22"
+      }
+    ]
+  },
+  "decision": "Register existing published project source at its unchanged canonical URL. Arc IV and related project are proposed; source series/navigation remain intact."
+}

@@ -1,6 +1,6 @@
-# Editorial image inventory · JG-REDESIGN-01D
+# Editorial image inventory · JG-REDESIGN-02B
 
-The user-designated Hero-Image-Collection supersedes all inferred essay imagery. All 26 existing essays have one title-matched, user-confirmed association. Full source files remain untouched outside Git; optimized derivatives and hashes are tracked. Titles below remain the original website titles. Explicit published-title aliases and matching evidence are recorded in the manifest.
+The user-designated Hero-Image-Collection supersedes all inferred essay imagery. All 27 registered essays have one title-matched, user-confirmed association. Full source files remain untouched outside Git; optimized derivatives and hashes are tracked. Titles below remain the original website titles. Explicit published-title aliases and matching evidence are recorded in the manifest.
 
 | Essay title | Original filename | Optimized website asset (default) | Association status | Essay URL |
 |---|---|---|---|---|
@@ -30,13 +30,14 @@ The user-designated Hero-Image-Collection supersedes all inferred essay imagery.
 | Closed Loops: Why Communities Leak Value | Closed Loops - Why Communities Leak Value.png | [closed-loops-why-communities-leak-value-800.webp](../assets/field-guide/confirmed/closed-loops-why-communities-leak-value-800.webp) | user-confirmed | [/writing/closed-loops-why-communities-leak-value/](https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/) |
 | The Future of Work Is a Design Problem | The Future of Work Is a Design Problem.png | [the-future-of-work-is-a-design-problem-800.webp](../assets/field-guide/confirmed/the-future-of-work-is-a-design-problem-800.webp) | user-confirmed | [/writing/the-future-of-work-is-a-design-problem/](https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/) |
 | The Conditions of Dignity Are a Systems Output | The Conditions of Dignity Are a Systems Output.png | [dignity-is-a-systems-output-800.webp](../assets/field-guide/confirmed/dignity-is-a-systems-output-800.webp) | user-confirmed | [/writing/dignity-is-a-systems-output/](https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/) |
+| The Money Club: Maiden Voyage | Maiden-Voyage-The-Money-Club-Org.png | [maiden-voyage-800.webp](../assets/field-guide/confirmed/maiden-voyage-800.webp) | user-confirmed | [/projects/the-money-club/maiden-voyage/](https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/) |
 
 ## Exceptions
 
-- Missing images: 0. Duplicate matches: 0.
-- Unmatched: **Maiden Voyage, The-Money-Club.Org.png** — No corresponding source essay in the preserved 26-essay inventory; not assigned or published.
+- Missing images: 0. Unresolved duplicate matches: 0. Explicitly resolved filename collisions: 1.
+- Unmatched: **Maiden Voyage, The-Money-Club.Org.png** — Superseded by the exact filename explicitly designated in 02B; original retained untouched.
 - Supporting file: Image-Sources.csv; provenance only, not an image.
-- Shopify for Youth Programs is a 752 × 422 PDF-extracted source in the collection; it is not upscaled. Maiden Voyage is also a PDF extract and remains unmatched.
+- Shopify for Youth Programs is a 752 × 422 PDF-extracted source in the collection; it is not upscaled. Maiden Voyage uses the newly designated 1280px source; the older extract is superseded.
 
 ## Delivery
 

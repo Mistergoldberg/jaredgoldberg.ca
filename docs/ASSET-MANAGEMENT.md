@@ -11,8 +11,8 @@ Keep a small, curated publication bundle in normal Git. Keep source collections 
 | `photography/` original workspace | Retained locally, ignored; never modified by build | Independent gallery and Sharp image pipeline; original landscape and portrait JPEGs differ, so they are not interchangeable duplicates |
 | `src/legacy/photography/index.html` | Tracked exact runtime HTML snapshot | SHA-256 matches original; build changes only navigation, indexing and fallback URLs |
 | `assets/photography/` | 240 referenced, existing AVIF/WebP derivatives, 16,930,323 bytes | All 240 hashes are unique. Every size/format is explicitly referenced by the runtime; no originals, node_modules, pipeline outputs unrelated to those references, or duplicate JPEG fallbacks copied |
-| Hero-Image-Collection | Authoritative originals remain external/read-only | 26 title matches; one unmatched Maiden Voyage image; source hashes and alias evidence recorded |
-| `assets/field-guide/confirmed/` | 102 tracked WebP derivatives, 10,686,838 bytes | One user-confirmed source per essay; 480/800/1200/1600px, capped at original size; originals remain external |
+| Hero-Image-Collection | Authoritative originals remain external/read-only | 27 confirmed matches; one superseded older Maiden Voyage image; source hashes and alias evidence recorded |
+| `assets/field-guide/confirmed/` | 106 tracked WebP derivatives, 10,884,456 bytes | One user-confirmed source per essay; 480/800/1200/1600px, capped at original size; originals remain external |
 | `docs/review/image-library/` | Small review sheets/catalog tracked | Served only at `/review/images/` in this preview, not linked from the publication navigation; omit from any future production artifact |
 
 The gallery preserves responsive source sets, lazy loading, slide markup and original JavaScript transitions. The largest existing WebP replaces each original JPEG fallback in **generated HTML only**. No images are recompressed during a build. This removes an ~82 MB original-JPEG dependency without changing the chosen slide imagery.
@@ -20,7 +20,7 @@ The gallery preserves responsive source sets, lazy loading, slide markup and ori
 ## Manifests and update workflow
 
 - `src/content/photography-assets.json`: original location, output URL, tracked asset, dimensions, bytes, SHA-256, custodian and runtime dependencies. Builds verify all checksums.
-- `src/content/image-associations.json`: authoritative title matches, documented aliases/evidence, source and derivative hashes, intrinsic dimensions and alt text. All 26 assignments are user-confirmed by the collection designation. Historical inferred proposals are superseded, not additional current assignments.
+- `src/content/image-associations.json`: authoritative title matches, documented aliases/evidence, source and derivative hashes, intrinsic dimensions and alt text. All 27 assignments are user-confirmed by the collection designation. Historical inferred proposals are superseded, not additional current assignments.
 - `docs/review/image-library/catalog.json`: source raster IDs, filenames, dimensions, sizes, metadata presence and hashes.
 - `docs/audit/photography-manifest.json`: historical Phase 1 checksums of the untouched original workspace.
 
@@ -36,3 +36,9 @@ The public HTML stays static. Sharp and Playwright are development-only dependen
 ## 01C professional imagery
 
 The China case and professional feature reuse `assets/landing-prototype/photography.webp` without modification. `src/content/professional.json` records the contextual pairing as inferred, with editorial confirmation pending. The existing photography-project text places the portfolio in the China years; the specific client is unknown. No new client attribution, generated documentary image or gallery derivative is introduced. That professional photograph remains outside the Field Guide image manifest. The four old inferred essay associations were superseded by the authoritative collection in 01D.
+
+## 02B About and Maiden Voyage
+
+The existing About portrait is preserved at `assets/jared-profile.png`. Two tracked 360/600px WebP derivatives retain transparency and composition; `src/content/about-assets.json` records source and derivative hashes. `npm run assets:about` regenerates them explicitly. Normal builds verify tracked derivative checksums and require no image tools. About reuses the client-unspecified China photograph with its existing contextual caveat.
+
+Maiden Voyage now has a recovered source and uses the exact user-designated `Maiden-Voyage-The-Money-Club-Org.png`. The older comma-separated filename remains external and untouched with a different hash. An explicit, evidenced filename override resolves the normalized-title collision; it does not weaken default duplicate rejection. The image manifest and current collection audit record that resolution.

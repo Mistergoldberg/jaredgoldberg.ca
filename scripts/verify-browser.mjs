@@ -6,13 +6,13 @@ const guide=JSON.parse(await readFile('src/content/field-guide.json','utf8'));
 const arcCount=id=>guide.arcs.find(a=>a.id===id).slugs.length;
 const workTitles=guide.essays.filter(e=>guide.themes.find(t=>t.id==='work').slugs.includes(e.slug)).map(e=>e.title);
 const origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
-const screenshots='docs/screenshots/phase-2a';await mkdir(screenshots,{recursive:true});
+const screenshots='docs/screenshots/phase-2b';await mkdir(screenshots,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const results=[];
 try{
  const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const audit=await readFile('scripts/audit-landing-layout.js','utf8');
- for(const route of ['/','/writing/if-luck-is-structural/','/writing/','/writing/foreword/','/work/','/work/china.html']){
+ for(const route of ['/','/writing/if-luck-is-structural/','/writing/','/writing/foreword/','/work/','/work/china.html','/about/']){
   const response=await page.goto(origin+route);assert.equal(response.status(),200);assert.match(response.headers()['x-robots-tag'],/noindex/);
   await page.locator('img').evaluateAll(imgs=>imgs.forEach(i=>i.loading='eager'));
   await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));});
@@ -28,7 +28,7 @@ try{
     }
    });
    if([390,834,1440].includes(width)){
-    const name=width===390?'mobile':width===834?'tablet':'desktop';const kind=route==='/'?'landing':route==='/writing/'?'field-guide':route==='/writing/foreword/'?'foreword':route==='/work/'?'professional':route==='/work/china.html'?'china':'essay';
+    const name=width===390?'mobile':width===834?'tablet':'desktop';const kind=route==='/'?'landing':route==='/writing/'?'field-guide':route==='/writing/foreword/'?'foreword':route==='/about/'?'about':route==='/work/'?'professional':route==='/work/china.html'?'china':'essay';
     await page.screenshot({path:`${screenshots}/${kind}-${name}.png`,fullPage:true});
     if(width===1440){
      await page.evaluate(()=>scrollTo(0,0));await page.screenshot({path:`${screenshots}/${kind}-desktop-top.png`});
@@ -98,7 +98,7 @@ try{
  await page.setViewportSize({width:390,height:844});
  await page.waitForFunction(()=>document.querySelector('.project-slide.is-active img')?.complete);
  await page.screenshot({path:`${screenshots}/photography-mobile.png`});
- for(const route of ['/about/','/work/loblaw.html','/work/walmart.html','/work/canadian-tire.html','/contact/']){
+ for(const route of ['/work/loblaw.html','/work/walmart.html','/work/canadian-tire.html','/contact/']){
   await page.goto(origin+route);await page.locator('.menu-icon').click();
   for(const label of ['Projects','Work','About','Writing','Contact'])assert.ok(await page.locator('#side-menu').getByRole('link',{name:label,exact:true}).isVisible());
   await page.keyboard.press('Escape');
@@ -125,5 +125,5 @@ try{
  results.push({professionalIndex:true,professionalCase:true,professionalKeyboardLinks:true,quietEssayHeadings:true,themeFilter:true,seriesKeyboard:true,seriesDeepLinks:true,currentNavigation:true,noJavaScriptArchive:true});
  results.push(await verifyEditorialImages(browser,origin));
  assert.deepEqual(errors,[]);results.push({galleryNavigation:true,slideAdvance:true,browserErrors:errors});
- await writeFile('docs/audit/browser-results-02a.json',JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));
+ await writeFile('docs/audit/browser-results-02b.json',JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));
 }finally{await browser.close();}

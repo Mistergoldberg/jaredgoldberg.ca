@@ -3,6 +3,7 @@ import {resolve,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {imageManifest} from '../src/content/editorial-images.mjs';
 import {fieldGuidePage,forewordPage,guide,essayEntry} from '../src/components/field-guide.mjs';
+import {aboutPage} from '../src/components/about.mjs';
 import {professionalIndex,professionalCase,professional} from '../src/components/professional.mjs';
 import {execFileSync} from 'node:child_process';
 import {page,projectGrid,essayGrid,essayCard,contact} from '../src/components/editorial.mjs';
@@ -28,7 +29,7 @@ export async function build(){
   await put('landing-prototype.html',await read('landing-prototype.html'));
   await put('assets/css/editorial-system.css',await read('assets/css/editorial-system.css'));
   await put('design-system.html',await read('design-system.html'));
-  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css'))+'\n'+(await read('src/styles/editorial-images.css')));
+  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css'))+'\n'+(await read('src/styles/editorial-images.css'))+'\n'+(await read('src/styles/about.css')));
   // Validate all tracked derivatives before using the authoritative image manifest.
   for(const selection of imageManifest.selections)for(const d of selection.derivatives){
     if(createHash('sha256').update(await readFile(resolve(root,d.asset))).digest('hex')!==d.sha256)throw new Error('Editorial asset checksum changed: '+d.asset);
@@ -46,6 +47,13 @@ export async function build(){
   }
   await put('writing/index.html',fieldGuidePage());
   await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));
+  await put('about/index.html',aboutPage(await read('about/index.html')));
+  const aboutAssets=JSON.parse(await read('src/content/about-assets.json'));
+  for(const asset of aboutAssets.files){
+    const bytes=await readFile(resolve(root,asset.asset));
+    if(createHash('sha256').update(bytes).digest('hex')!==asset.sha256)throw new Error('About portrait checksum changed: '+asset.asset);
+    await put(asset.asset,bytes);
+  }
   await put('work/index.html',professionalIndex());
   await put(professional.featured.path.slice(1),professionalCase(await read(professional.featured.source)));
   await put('assets/js/field-guide.js',await read('src/scripts/field-guide.js'));
@@ -66,7 +74,7 @@ export async function build(){
   await put('assets/js/photography-gallery.js',await read('src/legacy/photography-gallery.js'));
   // Review-only asset contact sheets. Never linked from product navigation.
   await cp(resolve(root,'docs/review/image-library'),resolve(output,'review/images'),{recursive:true});
-  await put('review/images/index.html',page({title:'Authoritative editorial imagery · 01D',path:'/review/images/',body:`<section class="wrap guide-introduction"><h1>Editorial image inventory</h1><p>26 user-confirmed title matches. Original source files remain unchanged. Maiden Voyage has no source essay in this inventory.</p><div class="essay-grid layout-grid">${guide.essays.map(w=>essayCard(essayEntry(w.slug))).join('')}</div></section>`}));
+  await put('review/images/index.html',page({title:'Authoritative editorial imagery · 02B',path:'/review/images/',body:`<section class="wrap guide-introduction"><h1>Editorial image inventory</h1><p>${guide.essays.length} user-confirmed title matches. Original source files remain unchanged.</p><div class="essay-grid layout-grid">${guide.essays.map(w=>essayCard(essayEntry(w.slug))).join('')}</div></section>`}));
   // Do not send development traffic into production analytics. Only generated copies change.
   for(const name of ['wiki.js','analytics-placeholders.js']){
     const file=`assets/js/${name}`;

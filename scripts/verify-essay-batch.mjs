@@ -9,7 +9,8 @@ const migration=JSON.parse(await readFile('src/content/essay-migration.json','ut
 const batch=process.env.ESSAY_BATCH||'01-representative';
 const slugs=batch==='all'?migration.activeSlugs:migration.batches.find(b=>b.id===batch)?.slugs;
 assert.ok(slugs?.length,'Unknown migration batch');
-const screenshots='docs/screenshots/phase-2a';await mkdir(screenshots,{recursive:true});
+const phase=process.env.REVIEW_PHASE||'02a';
+const screenshots=phase==='02a'?'docs/screenshots/phase-2a':`docs/screenshots/phase-${phase.replace(/^0/,'')}`;await mkdir(screenshots,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});const results=[],errors=[],externals=new Set();
 try{
  const page=await browser.newPage();page.on('pageerror',e=>errors.push(e.message));
@@ -33,7 +34,7 @@ try{
    if(state.bodyHeads.some(h=>h.level===3)){const sub=page.locator('.essay-subsections a').first();const target=await sub.getAttribute('href');await sub.focus();await page.keyboard.press('Enter');assert.equal(new URL(page.url()).hash,target);}
    await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
    // Representative structures, plus a long plain-heading platform essay.
-   if(migration.batches[0].slugs.includes(slug)||['the-money-club-as-a-deployable-education-system','medium-is-the-message','learning-labs-what-education-becomes-after-ai'].includes(slug)){
+   if(migration.batches[0].slugs.includes(slug)||['the-money-club-as-a-deployable-education-system','medium-is-the-message','learning-labs-what-education-becomes-after-ai','maiden-voyage'].includes(slug)){
     const device=width===390?'mobile':'desktop';await page.screenshot({path:`${screenshots}/${slug}-${device}-top.png`});
     const selector=['medium-is-the-message','learning-labs-what-education-becomes-after-ai'].includes(slug)?'.essay-body ul':slug==='what-systems-literacy-looks-like-at-10'?'.essay-body h3':slug==='schools-built-for-a-different-economy'?'.essay-body cite':slug==='dignity-is-a-systems-output'?'.essay-body a[href^="https"]':'.essay-body h2';
     await page.locator(selector).first().evaluate(el=>scrollTo({top:scrollY+el.getBoundingClientRect().top-24,behavior:'instant'}));
@@ -53,6 +54,6 @@ try{
   results.push({slug,passed:true,widths:[390,1440],textEnlargement:'200%',headings:essay.headings.length,sourceMetadataAndContinuation:true,localLinks:true,keyboard:true,authoritativeHero:true});
  }
  assert.deepEqual(errors,[]);
- await writeFile(`docs/audit/essay-batch-${batch}-02a.json`,JSON.stringify({batch,results,browserErrors:errors,externalLinks:[...externals]},null,2)+'\n');
+ await writeFile(`docs/audit/essay-batch-${batch}-${phase}.json`,JSON.stringify({batch,results,browserErrors:errors,externalLinks:[...externals]},null,2)+'\n');
  console.log(JSON.stringify({batch,passed:results.length,externalLinks:[...externals],browserErrors:errors},null,2));
 }finally{await browser.close();}
