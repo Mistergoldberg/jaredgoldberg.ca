@@ -64,8 +64,13 @@ try{
  await page.locator('#arc-4 summary').focus();await page.keyboard.press('Enter');assert.equal(await page.locator('#arc-4 li a:visible').count(),7);
  await page.goto(origin+'/writing/if-luck-is-structural/');
  assert.equal(await page.locator('.site-nav a[aria-current]').textContent(),'Writing');
- await page.locator('.essay-hero-series a').click();assert.equal(await page.locator('#arc-2 li a:visible').count(),5);
- await page.goto(origin+'/writing/');await page.locator('.guide-feature-series a').click();assert.equal(await page.locator('#arc-2 li a:visible').count(),5);
+ await page.locator('.essay-hero-series a').click();
+ await page.locator('#arc-2[open] li a').first().waitFor({state:'visible'});
+ assert.equal(await page.locator('#arc-2 li a:visible').count(),5);
+ await page.goto(origin+'/writing/');await page.locator('.guide-feature-series a').click();
+ // hashchange runs asynchronously after a same-page anchor click.
+ await page.locator('#arc-2[open] li a').first().waitFor({state:'visible'});
+ assert.equal(await page.locator('#arc-2 li a:visible').count(),5);
  const noScript=await browser.newContext({javaScriptEnabled:false});const plain=await noScript.newPage();await plain.goto(origin+'/writing/');
  assert.equal(await plain.locator('.archive-list > li:visible').count(),26);assert.equal(await plain.locator('.theme-filters').isVisible(),false);await noScript.close();
  results.push({themeFilter:true,seriesKeyboard:true,seriesDeepLinks:true,currentNavigation:true,noJavaScriptArchive:true});
