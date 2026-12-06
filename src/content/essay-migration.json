@@ -17,7 +17,12 @@
     "compounding-bad-luck",
     "real-systems-incentives",
     "the-misaligned-compass",
-    "debt-slavery-treasury"
+    "debt-slavery-treasury",
+    "ai-is-not-about-us",
+    "learning-labs-what-education-becomes-after-ai",
+    "why-ai-belongs-inside-financial-literacy",
+    "run-the-loop-early",
+    "the-maker-market-is-not-a-presentation"
   ],
   "batches": [
     {
@@ -585,8 +590,8 @@
       "source": "writing/ai-is-not-about-us/index.html",
       "sourceSHA256": "1daae3eeff5d20471a2cbbd46a502b7dcaed2964105d2316fe667004700ffec9",
       "batch": "04-learning",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 4,
         "h3": 0,
@@ -611,7 +616,8 @@
         "what-follows"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-04-learning-02a.json"
     },
     {
       "slug": "schools-built-for-a-different-economy",
@@ -656,8 +662,8 @@
       "source": "writing/learning-labs-what-education-becomes-after-ai/index.html",
       "sourceSHA256": "cc34ab71137bf3378e581ed2bf0563b14b294794850e46b872b859092f842c55",
       "batch": "04-learning",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 7,
         "h3": 0,
@@ -685,7 +691,8 @@
         "what-follows"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-04-learning-02a.json"
     },
     {
       "slug": "what-systems-literacy-looks-like-at-10",
@@ -732,8 +739,8 @@
       "source": "writing/why-ai-belongs-inside-financial-literacy/index.html",
       "sourceSHA256": "2feb2dd184a7e6f2ab78b4446a1b7ed7d02c41e0ddf8f6528578ba075b3ff169",
       "batch": "04-learning",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 10,
         "h3": 0,
@@ -764,7 +771,8 @@
         "what-follows"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-04-learning-02a.json"
     },
     {
       "slug": "run-the-loop-early",
@@ -772,8 +780,8 @@
       "source": "writing/run-the-loop-early/index.html",
       "sourceSHA256": "59f4fe6106280702aa59bb738b879439ecfe8b94f1b35ca817fe29ba1ab2f34a",
       "batch": "04-learning",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 10,
         "h3": 0,
@@ -804,7 +812,8 @@
         "what-follows"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-04-learning-02a.json"
     },
     {
       "slug": "the-maker-market-is-not-a-presentation",
@@ -812,8 +821,8 @@
       "source": "writing/the-maker-market-is-not-a-presentation/index.html",
       "sourceSHA256": "ed9d6b1f4c82c11c5df7ac9cf86b70bc2d378b9c2570018d70b3415a82f7846d",
       "batch": "04-learning",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 6,
         "h3": 0,
@@ -840,7 +849,8 @@
         "the-structural-conclusion"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-04-learning-02a.json"
     },
     {
       "slug": "the-money-club-as-a-deployable-education-system",

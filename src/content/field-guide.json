@@ -802,7 +802,7 @@
       "imageId": "hero-ai-is-not-about-us",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -894,7 +894,7 @@
       "imageId": "hero-learning-labs-what-education-becomes-after-ai",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -986,7 +986,7 @@
       "imageId": "hero-why-ai-belongs-inside-financial-literacy",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1033,7 +1033,7 @@
       "imageId": "hero-run-the-loop-early",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1079,7 +1079,7 @@
       "imageId": "hero-the-maker-market-is-not-a-presentation",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true

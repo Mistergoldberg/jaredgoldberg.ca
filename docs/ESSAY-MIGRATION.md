@@ -2,7 +2,7 @@
 
 Baseline: a53bf24. All original source files, dates, metadata, citations, section IDs and published URLs are preserved. Generated output alone adopts the accepted essay template.
 
-16 passed; 10 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
+21 passed; 5 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
 
 | Essay | Batch | Status | Source structures | Evidence / outstanding reason |
 |---|---|---|---|---|
@@ -19,13 +19,13 @@ Baseline: a53bf24. All original source files, dates, metadata, citations, sectio
 | [The Misaligned Compass](https://jaredgoldberg.ca/writing/the-misaligned-compass/) | 03-civic-and-obligation | passed | 9 h2 | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
 | [Debt, Slavery, and the Treasury](https://jaredgoldberg.ca/writing/debt-slavery-treasury/) | 03-civic-and-obligation | passed | 9 h2 | [Validation](../docs/audit/essay-batch-03-civic-and-obligation-02a.json) |
 | [Why Roman Law Still Runs the World](https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/) | 01-representative | passed | 10 h2 | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
-| [AI: This Isn’t About Us](https://jaredgoldberg.ca/writing/ai-is-not-about-us/) | 04-learning | pending | 4 h2 | Awaiting batch preservation and browser validation |
+| [AI: This Isn’t About Us](https://jaredgoldberg.ca/writing/ai-is-not-about-us/) | 04-learning | passed | 4 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
 | [Schools Were Built for a Different Economy](https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/) | 01-representative | passed | 6 h2, 1 cite, 2 ul | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
-| [Learning Labs: What Education Becomes After AI](https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/) | 04-learning | pending | 7 h2, 7 ul | Awaiting batch preservation and browser validation |
+| [Learning Labs: What Education Becomes After AI](https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/) | 04-learning | passed | 7 h2, 7 ul | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
 | [What Systems Literacy Looks Like at 10](https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/) | 01-representative | passed | 6 h2, 5 h3 | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
-| [Why AI Belongs Inside Financial Literacy](https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/) | 04-learning | pending | 10 h2 | Awaiting batch preservation and browser validation |
-| [Run the Loop Early](https://jaredgoldberg.ca/writing/run-the-loop-early/) | 04-learning | pending | 10 h2 | Awaiting batch preservation and browser validation |
-| [The Maker Market Is Not a Presentation](https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/) | 04-learning | pending | 6 h2 | Awaiting batch preservation and browser validation |
+| [Why AI Belongs Inside Financial Literacy](https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/) | 04-learning | passed | 10 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
+| [Run the Loop Early](https://jaredgoldberg.ca/writing/run-the-loop-early/) | 04-learning | passed | 10 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
+| [The Maker Market Is Not a Presentation](https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/) | 04-learning | passed | 6 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
 | [The Money Club as a Deployable Education System](https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/) | 05-platforms | pending | 15 h2 | Awaiting batch preservation and browser validation |
 | [From Friction to First Test](https://jaredgoldberg.ca/writing/from-friction-to-first-test/) | 05-platforms | pending | 10 h2, 4 a | Awaiting batch preservation and browser validation |
 | [Shopify for Youth Programs](https://jaredgoldberg.ca/writing/shopify-for-youth-programs/) | 05-platforms | pending | 7 h2 | Awaiting batch preservation and browser validation |
