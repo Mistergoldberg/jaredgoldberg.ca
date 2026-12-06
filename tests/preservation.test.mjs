@@ -288,3 +288,16 @@ test('professional essay connections cite actual source passages without assigni
  assert.equal(guide.essays.find(e=>e.slug==='maiden-voyage').placementStatus,'proposed');
  assert.ok(JSON.parse(await read('src/content/about.json')).status.includes('proposals'));
 });
+
+test('contact preserves metadata and booking destination with a non-delivering prototype',async()=>{
+ const {contactPage}=await import('../src/components/contact.mjs');
+ const source=await read('contact/index.html'),html=contactPage(source);
+ const metadata=s=>s.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g);
+ assert.deepEqual(metadata(html),metadata(source));
+ assert.ok(html.includes(source.match(/<title>.*?<\/title>/)[0]));
+ assert.ok(html.includes('id="dm"'));assert.ok(html.includes('https://calendly.com/me-mistergoldberg/30min'));
+ assert.ok(html.includes("form-action 'none'; connect-src 'none'"));assert.ok(html.includes('method="dialog"'));assert.ok(html.includes('<fieldset disabled>'));
+ assert.ok(html.includes('Form prototype · Nothing is sent.'));assert.ok(html.includes('<noscript>'));
+ assert.equal((html.match(/<input /g)||[]).length,2);assert.equal((html.match(/<textarea /g)||[]).length,3);
+ assert.equal((html.match(/<(?:input|textarea)[^>]* required /g)||[]).length,4);
+});

@@ -78,3 +78,7 @@ Loblaw, Walmart and Canadian Tire extend the accepted China template with typogr
 A shared navigation strip connects the professional index, four accounts and About, retaining historical directory fragments. Source continuation links remain separate and prominent. One illustrated essay recommendation uses the shared card’s `essay-grid--single` composition: image/text columns above 48rem, stacked below. It keeps contained 16:10 imagery, lazy delivery, meaningful image-link labels and visible focus. Existing multi-card and typographic compositions are unchanged. China keeps its accepted hero, typography and typographic related reading.
 
 These are review-candidate extensions of the accepted system, not a new creative acceptance record.
+
+## Contact · 02D candidate
+
+The contact introduction uses the approved “Have a problem to solve?” and shared supporting copy. A 1.35:1 editorial split pairs a labelled inquiry prototype with direct booking and restrained typographic inquiry categories; below 800px the content follows its source order. No illustration, decorative card treatment or embedded widget is added. Scoped contact styles retain the shared grid, Raleway and ink/red palette. Input labels, error summaries, inline descriptions, visible keyboard focus and polite status messaging belong to the contact component. A prominent prototype notice is necessary until an authorized backend exists. The homepage's “Need a hand?” remains unchanged. Composition and proposed category framing remain for review.

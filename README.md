@@ -47,6 +47,7 @@ npm run assets:editorial # explicit re-import from authoritative external image 
 npm run audit:images    # optional source/title verification; requires that collection
 ESSAY_BATCH=all npm run test:essays # all active essay pages, desktop/mobile
 npm run audit:migration # update the migration inventory
+npm run test:contact # prototype validation, privacy barriers and all shared contact CTAs
 npm run test:professional # all four professional accounts, desktop/tablet/mobile
 npm run test:about      # focused About screenshots, keyboard and fragment checks
 npm run assets:about    # explicit portrait derivative regeneration
@@ -54,7 +55,7 @@ npm run assets:about    # explicit portrait derivative regeneration
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
 
-For current independent review, start with [02C complete professional portfolio](docs/review/02C.md), [02B About and Maiden Voyage](docs/review/02B.md), [02A complete Field Guide](docs/review/02A.md), [publishing workflow](docs/PUBLISHING.md), [migration inventory](docs/ESSAY-MIGRATION.md), and [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
+For current independent review, start with [02D contact experience](docs/review/02D.md), [contact workflow](docs/CONTACT-WORKFLOW.md), [02C complete professional portfolio](docs/review/02C.md), [02B About and Maiden Voyage](docs/review/02B.md), [02A complete Field Guide](docs/review/02A.md), [publishing workflow](docs/PUBLISHING.md), [migration inventory](docs/ESSAY-MIGRATION.md), and [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
 
 ## Architecture
 

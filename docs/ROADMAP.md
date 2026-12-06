@@ -79,3 +79,11 @@ The builder uses `git ls-tree 142a22f` to enumerate the publication baseline; a 
 - Preserved source next-account links, all historical IDs and China’s accepted continuation. Shared professional navigation replaces duplicated site directories.
 - Reviewed both accounts and actual essays before adding illustrated recommendations. Extended the shared card component with a responsive single-card composition, without new image assignments.
 - Validated all four accounts and retained the 27-essay collection, About proposals and proposed Maiden Voyage placement. See PROFESSIONAL-INVENTORY.md and review/02C.md for evidence and screenshots.
+
+## Phase 2D — Have a problem to solve?
+
+- Adapted `/contact/` within the editorial system, retaining original metadata, `#dm` and the existing Calendly destination.
+- Added an explicitly labelled, non-delivering five-field prototype with local validation, keyboard-accessible feedback, a clear action and script-failure fallback. No endpoint or dependency added.
+- Verified all 36 shared CTA routes, including the 27 essays, plus responsive contact layout and preview privacy barriers. Homepage contact copy remains unchanged.
+- Recorded the tracked infrastructure findings and separately authorized future implementation requirements in CONTACT-WORKFLOW.md. Candidate, validation and screenshots: review/02D.md.
+- Outstanding: creative review and authorization/selection of a secure mail handler before any live form or production release. Earlier pending editorial proposals remain pending.

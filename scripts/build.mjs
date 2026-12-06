@@ -3,6 +3,7 @@ import {resolve,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import {imageManifest} from '../src/content/editorial-images.mjs';
 import {fieldGuidePage,forewordPage,guide,essayEntry} from '../src/components/field-guide.mjs';
+import {contactPage} from '../src/components/contact.mjs';
 import {aboutPage} from '../src/components/about.mjs';
 import {professionalIndex,professionalCase,professional} from '../src/components/professional.mjs';
 import {execFileSync} from 'node:child_process';
@@ -29,7 +30,7 @@ export async function build(){
   await put('landing-prototype.html',await read('landing-prototype.html'));
   await put('assets/css/editorial-system.css',await read('assets/css/editorial-system.css'));
   await put('design-system.html',await read('design-system.html'));
-  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css'))+'\n'+(await read('src/styles/editorial-images.css'))+'\n'+(await read('src/styles/about.css')));
+  await put('assets/css/redesign.css',(await read('src/styles/editorial-system.css'))+'\n'+(await read('src/styles/essay.css'))+'\n'+(await read('src/styles/field-guide.css'))+'\n'+(await read('src/styles/professional.css'))+'\n'+(await read('src/styles/editorial-images.css'))+'\n'+(await read('src/styles/about.css'))+'\n'+(await read('src/styles/contact.css')));
   // Validate all tracked derivatives before using the authoritative image manifest.
   for(const selection of imageManifest.selections)for(const d of selection.derivatives){
     if(createHash('sha256').update(await readFile(resolve(root,d.asset))).digest('hex')!==d.sha256)throw new Error('Editorial asset checksum changed: '+d.asset);
@@ -47,6 +48,8 @@ export async function build(){
   }
   await put('writing/index.html',fieldGuidePage());
   await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));
+  await put('contact/index.html',contactPage(await read('contact/index.html')));
+  await put('assets/js/contact.js',await read('src/scripts/contact.js'));
   await put('about/index.html',aboutPage(await read('about/index.html')));
   const aboutAssets=JSON.parse(await read('src/content/about-assets.json'));
   for(const asset of aboutAssets.files){

@@ -27,3 +27,7 @@ The user authorized About development, source recovery/registration for Maiden V
 ## JG-REDESIGN-02C review candidate
 
 The user authorized completion of Loblaw, Walmart and Canadian Tire using the accepted professional foundation, plus commit/push and draft PR #1 updates. The typography-led accounts, section framing and illustrated recommendations are a review candidate; no new creative approval is inferred. The 02B About connective copy, contextual image pairing and Maiden Voyage investigation placement remain explicitly pending editorial acceptance. No merge, production deployment or infrastructure changes are authorized.
+
+## JG-REDESIGN-02D review candidate
+
+The user approved the contact heading/supporting copy and authorized a contact review candidate, local testing, commit/push and draft PR update. The split composition, proposed inquiry headings/categories and local form treatment remain review proposals. No functioning submission infrastructure was established by the tracked source; the inquiry is explicitly a prototype. Calendly retains its original destination. No infrastructure addition, merge or deployment is authorized. Earlier About proposals and Maiden Voyage's proposed Arc IV placement are unchanged.

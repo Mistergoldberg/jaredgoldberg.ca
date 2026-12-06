@@ -21,7 +21,8 @@
     "audit:migration": "node scripts/migration-inventory.mjs",
     "test:about": "node scripts/verify-about.mjs",
     "assets:about": "node scripts/import-about-portrait.mjs",
-    "test:professional": "node scripts/verify-professional.mjs"
+    "test:professional": "node scripts/verify-professional.mjs",
+    "test:contact": "node scripts/verify-contact.mjs"
   },
   "devDependencies": {
     "playwright": "1.63.0",
