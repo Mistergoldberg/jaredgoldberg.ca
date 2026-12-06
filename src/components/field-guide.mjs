@@ -6,7 +6,7 @@ export const guide=JSON.parse(readFileSync(new URL('../content/field-guide.json'
 export const associations=imageManifest.selections;
 export function essayEntry(slug){
  const essay=guide.essays.find(w=>w.slug===slug);if(!essay)throw new Error('Unknown essay: '+slug);
- return {...essay,category:guide.arcs.find(a=>a.id===essay.arcId).title,summary:essay.description||essay.introductoryParagraph,image:essayImage(slug)};
+ return {...essay,category:essay.editorialCategory||guide.arcs.find(a=>a.id===essay.arcId).title,summary:essay.description||essay.introductoryParagraph,image:essayImage(slug)};
 }
 function arcList(){return guide.arcs.map(arc=>`<details class="investigation" id="${arc.id}"><summary><span>${e(arc.title)}</span><span class="investigation-count">${arc.slugs.length} essays</span></summary><div class="investigation-body"><p>${e(arc.subtitle)}</p><ol>${arc.slugs.map(slug=>`<li><a href="/writing/${slug}/">${e(essayEntry(slug).title)}</a></li>`).join('')}</ol></div></details>`).join('');}
 export function fieldGuidePage(){

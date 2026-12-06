@@ -72,3 +72,12 @@
   .editorial .essay-aside li a { display:grid; grid-template-columns:1.75em minmax(0,1fr); gap:var(--jg-space-2); }
   .editorial .essay-aside li a::before { counter-increment:essay-toc; content:counter(essay-toc,decimal-leading-zero); color:var(--jg-accent); font-variant-numeric:tabular-nums; }
 }
+
+/* Authored numbered subsections nest beneath their actual parent section. */
+@layer jg-components {
+  .editorial .essay-aside .essay-subsections { margin:0 0 var(--jg-space-3); padding-inline-start:1.75em; counter-reset:none; }
+  .editorial .essay-aside .essay-subsections a { display:block; }
+  .editorial .essay-aside .essay-subsections a::before { content:none; counter-increment:none; }
+  .editorial .essay-aside .essay-subsections a { font-size:var(--jg-type-caption); }
+  .editorial .essay-body h3[id] { scroll-margin-block-start:var(--jg-space-6); }
+}

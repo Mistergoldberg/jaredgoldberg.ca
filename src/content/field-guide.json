@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "project": "JG-REDESIGN-01D",
+  "project": "JG-REDESIGN-02A",
   "seriesTitle": "The Complete Field Guide to How Systems Actually Work",
   "sourceIndex": "writing/index.html",
   "indexIntroduction": "An ongoing investigation into the systems we inhabit, the incentives that shape our behaviour, and the things we might build differently.",
@@ -224,8 +224,9 @@
         "systems"
       ],
       "imageId": "hero-what-do-the-wealthy",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -266,8 +267,9 @@
         "systems"
       ],
       "imageId": "hero-baseball-bats",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -309,8 +311,9 @@
         "media"
       ],
       "imageId": "hero-medium-is-the-message",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -352,8 +355,9 @@
         "systems"
       ],
       "imageId": "hero-we-behave-like-ants",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -395,8 +399,9 @@
         "systems"
       ],
       "imageId": "hero-what-does-it-all-mean",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -438,8 +443,9 @@
         "education"
       ],
       "imageId": "hero-if-luck-is-structural",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "review-candidate",
+        "template": "passed-01D",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -482,8 +488,9 @@
         "civic"
       ],
       "imageId": "hero-civic-design-failure",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -526,8 +533,9 @@
         "civic"
       ],
       "imageId": "hero-compounding-bad-luck",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -570,8 +578,9 @@
         "media"
       ],
       "imageId": "hero-real-systems-incentives",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -614,8 +623,9 @@
         "civic"
       ],
       "imageId": "hero-building-infrastructure",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -657,8 +667,9 @@
         "media"
       ],
       "imageId": "hero-the-misaligned-compass",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -700,8 +711,9 @@
         "civic"
       ],
       "imageId": "hero-debt-slavery-treasury",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -743,8 +755,9 @@
         "civic"
       ],
       "imageId": "hero-why-roman-law-still-runs-the-world",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -787,8 +800,9 @@
         "technology"
       ],
       "imageId": "hero-ai-is-not-about-us",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -832,8 +846,9 @@
         "technology"
       ],
       "imageId": "hero-schools-built-for-a-different-economy",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -877,8 +892,9 @@
         "technology"
       ],
       "imageId": "hero-learning-labs-what-education-becomes-after-ai",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -921,8 +937,9 @@
         "education"
       ],
       "imageId": "hero-what-systems-literacy-looks-like-at-10",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -967,8 +984,9 @@
         "technology"
       ],
       "imageId": "hero-why-ai-belongs-inside-financial-literacy",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1013,8 +1031,9 @@
         "education"
       ],
       "imageId": "hero-run-the-loop-early",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1058,8 +1077,9 @@
         "education"
       ],
       "imageId": "hero-the-maker-market-is-not-a-presentation",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1105,8 +1125,9 @@
         "civic"
       ],
       "imageId": "hero-the-money-club-as-a-deployable-education-system",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1151,8 +1172,9 @@
         "education"
       ],
       "imageId": "hero-from-friction-to-first-test",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1199,8 +1221,9 @@
         "civic"
       ],
       "imageId": "hero-shopify-for-youth-programs",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1246,8 +1269,9 @@
         "civic"
       ],
       "imageId": "hero-closed-loops-why-communities-leak-value",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1292,8 +1316,9 @@
         "work"
       ],
       "imageId": "hero-the-future-of-work-is-a-design-problem",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "pending",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -1341,8 +1366,9 @@
         "work"
       ],
       "imageId": "hero-dignity-is-a-systems-output",
+      "editorialCategory": null,
       "migrationReadiness": {
-        "template": "source-inventoried-not-migrated",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true

@@ -16,7 +16,9 @@
     "audit:images": "node scripts/verify-image-collection.mjs",
     "assets:editorial": "node scripts/import-editorial-images.mjs",
     "images:review": "node scripts/prepare-editorial-images.mjs",
-    "assets:photography": "node scripts/import-photography.mjs"
+    "assets:photography": "node scripts/import-photography.mjs",
+    "test:essays": "node scripts/verify-essay-batch.mjs",
+    "audit:migration": "node scripts/migration-inventory.mjs"
   },
   "devDependencies": {
     "playwright": "1.63.0",

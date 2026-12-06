@@ -151,11 +151,47 @@ test('every shared illustrated card links its image, title and read action to th
 test('legacy essay imagery is media-only and preserves each original main and metadata',async()=>{
  const {guide}=await import('../src/components/field-guide.mjs');
  const main=s=>s.match(/<main class="wiki-main">[\s\S]*?<\/main>/)[0];
- for(const e of guide.essays.filter(e=>e.slug!=='if-luck-is-structural')){
+ const migration=JSON.parse(await read('src/content/essay-migration.json'));
+ for(const e of guide.essays.filter(e=>!migration.activeSlugs.includes(e.slug))){
   const source=await read(e.source),built=await read('dist/'+e.source);
   assert.equal((built.match(/class="legacy-essay-hero"/g)||[]).length,1);
   assert.equal(main(built).replace(/<figure class="legacy-essay-hero">[\s\S]*?<\/figure>/,''),main(source));
   for(const metadata of source.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g)||[])assert.ok(built.includes(metadata));
   assert.ok(built.includes(`data-essay-image="${e.slug}"`));
  }
+});
+
+
+test('all active essay migrations preserve source content, IDs, metadata and continuation exactly',async()=>{
+ const {guide}=await import('../src/components/field-guide.mjs');
+ const {restoreEssayBody}=await import('../src/components/essay-structure.mjs');
+ const migration=JSON.parse(await read('src/content/essay-migration.json'));
+ for(const slug of migration.activeSlugs){
+  const entry=guide.essays.find(e=>e.slug===slug),source=await read(entry.source),essay=extractEssay(source),built=await read('dist/'+entry.source);
+  assert.equal(restoreEssayBody(essay.adaptedBody),essay.body,slug);
+  assert.ok(built.includes(essay.adaptedBody),slug);assert.ok(built.includes(essay.continuation),slug);assert.ok(built.includes(essay.metadata),slug);
+  assert.ok(!built.includes('legacy-essay-hero'));assert.ok(built.includes('Have a problem to solve?'));
+  assert.equal(hash(Buffer.from(source)),entry.sourceSHA256);
+  for(const id of [...essay.body.matchAll(/id="([^"]+)"/g)].map(m=>m[1]))assert.ok(built.includes(`id="${id}"`),slug+' '+id);
+  for(const heading of essay.headings){assert.ok(built.includes(`href="#${heading.id}"`));assert.ok(built.includes(`id="${heading.id}"`));}
+  if(essay.siteNavigation)assert.ok(built.includes('id="adventure"'));
+  assert.ok(built.includes(`href="/writing/#${entry.arcId}"`));
+ }
+});
+
+test('source heading adapter handles opening h2, nested h3, flags and missing anchors without losing text',async()=>{
+ const {essayStructure,restoreEssayBody,repairSourceLinks}=await import('../src/components/essay-structure.mjs');
+ const {splitHeading}=await import('../src/components/source-headings.mjs');
+ const roman=extractEssay(await read('writing/why-roman-law-still-runs-the-world/index.html'));
+ assert.equal(roman.headings[0].id,'overview');assert.equal(roman.headings.length,10);
+ const literacy=extractEssay(await read('writing/what-systems-literacy-looks-like-at-10/index.html'));
+ assert.equal(literacy.headings.filter(h=>h.level===3).length,5);
+ assert.equal(new Set(literacy.headings.map(h=>h.id)).size,11);
+ assert.equal(restoreEssayBody(literacy.adaptedBody),literacy.body);
+ assert.equal(splitHeading("🇨🇦 Canada's Quintessential Media Theorist").label,"Canada's Quintessential Media Theorist");
+ const building=extractEssay(await read('writing/building-infrastructure/index.html'));
+ assert.ok(building.adaptedBody.includes('href="/writing/if-luck-is-structural/" data-original-href='));
+ assert.equal(restoreEssayBody(building.adaptedBody),building.body);
+ assert.throws(()=>essayStructure('<section id="a"><h2>A</h2></section><section id="a"><h2>B</h2></section>'),/Duplicate/);
+ assert.throws(()=>essayStructure('<section><h3>Orphan</h3></section>'),/without parent/);
 });

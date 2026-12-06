@@ -1,6 +1,6 @@
 // Only decorative leading symbols are adapted. Labels, IDs and source files stay intact.
 export function splitHeading(heading) {
-  const match=heading.match(/^([\p{Extended_Pictographic}\uFE0F\u200D]+\s*)/u);
+  const match=heading.match(/^([\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D]+\s*)/u);
   return {symbol:match?.[0]||'',label:match?heading.slice(match[0].length):heading};
 }
 export function quietEssayHeadings(body) {

@@ -36,10 +36,13 @@ export async function build(){
   await put('assets/css/editorial-images.css',await read('src/styles/editorial-images.css'));
   const home=(await read('src/content/home-intro.html'))+projectGrid()+(await read('src/content/practice.html'))+essayGrid()+contact('Need a hand?');
   await put('index.html',page({title:'Jared Goldberg — Selected work & ideas',description:'Jared Goldberg is a designer, writer, and builder working across education, art, software, and photography.',body:home}));
-  const first=writing[0];
-  await put(`writing/${first.slug}/index.html`,essayPage(await read(`writing/${first.slug}/index.html`),first));
-  for(const entry of guide.essays.filter(e=>e.slug!==first.slug)){
-    await put(entry.source,restrictIndexing(addLegacyEssayHero(await read(entry.source),entry.slug)));
+  const migration=JSON.parse(await read('src/content/essay-migration.json'));
+  for(const entry of guide.essays){
+    const source=await read(entry.source);
+    const selection=writing.find(w=>w.slug===entry.slug);
+    await put(entry.source,migration.activeSlugs.includes(entry.slug)
+      ?essayPage(source,{...essayEntry(entry.slug),...selection})
+      :restrictIndexing(addLegacyEssayHero(source,entry.slug)));
   }
   await put('writing/index.html',fieldGuidePage());
   await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));

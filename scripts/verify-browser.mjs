@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 const origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
-const screenshots='docs/screenshots/phase-1d';await mkdir(screenshots,{recursive:true});
+const screenshots='docs/screenshots/phase-2a';await mkdir(screenshots,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const results=[];
 try{
@@ -122,5 +122,5 @@ try{
  results.push({professionalIndex:true,professionalCase:true,professionalKeyboardLinks:true,quietEssayHeadings:true,themeFilter:true,seriesKeyboard:true,seriesDeepLinks:true,currentNavigation:true,noJavaScriptArchive:true});
  results.push(await verifyEditorialImages(browser,origin));
  assert.deepEqual(errors,[]);results.push({galleryNavigation:true,slideAdvance:true,browserErrors:errors});
- await writeFile('docs/audit/browser-results-01d.json',JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));
+ await writeFile('docs/audit/browser-results-02a.json',JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));
 }finally{await browser.close();}

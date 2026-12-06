@@ -1,0 +1,83 @@
+{
+  "batch": "01-representative",
+  "results": [
+    {
+      "slug": "why-roman-law-still-runs-the-world",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 10,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "what-systems-literacy-looks-like-at-10",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 11,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "schools-built-for-a-different-economy",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "building-infrastructure",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 8,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "dignity-is-a-systems-output",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 7,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    }
+  ],
+  "browserErrors": [],
+  "externalLinks": [
+    "https://the-money-club.org/",
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+    "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-3-general-principles.html",
+    "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+    "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-27-work-and-employment.html"
+  ]
+}
