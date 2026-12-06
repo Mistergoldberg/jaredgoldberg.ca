@@ -1,6 +1,6 @@
 # Rollback plan
 
-No rollback or deployment was executed. Existing September evidence is insufficient for a full restore: the documented /var/backups location is absent and the discovered site backup contains only an older homepage. A new full baseline snapshot and restore rehearsal are prerequisites for production.
+No rollback or deployment was executed. Existing September evidence is insufficient for a full restore: the documented /var/backups location is absent and the discovered site backup contains only three selected files (homepage, About and component CSS). A new full baseline snapshot and restore rehearsal are prerequisites for production.
 
 ## Baseline capture after authorization
 

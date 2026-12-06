@@ -1,3 +1,5 @@
+Local branch/worktree snapshot captured after the initial 03A self-contained-build commit 499729e. Starting HEAD was 156aed8; remote main/default refs remained unchanged.
+
   content/essay-updates-september-2026                   08b59fe [origin/content/essay-updates-september-2026] content: publish Money Club maiden voyage essay
   diagnostic/ios-physical-qa                             8003535 feat: add physical iOS archive diagnostics
   feature/640x480-app                                    6212af3 fix: keep iOS archive rows mounted

@@ -24,7 +24,7 @@ The final validation receipt records browser completion, exact commit and no-his
 - [ ] Issue QA certificate, verify renewal and test complete candidate Nginx configuration.
 - [ ] Prove anonymous/wrong-credential denial for HTML/assets/robots/sitemap and direct origin; authenticated noindex/no-store responses and blocked POSTs.
 - [ ] Verify exact uploaded hashes and rehearse atomic activation/rollback, including first-release failure and wrong-target guards.
-- [ ] Create full production backup plus off-host copy, and verify extracted restoration. Existing homepage-only backup is insufficient.
+- [ ] Create full production backup plus off-host copy, and verify extracted restoration. Existing three-file selective backup is insufficient.
 
 ## Browser, accessibility and performance gates before production
 
@@ -50,3 +50,10 @@ The final validation receipt records browser completion, exact commit and no-his
 Read-only scans cover defined patterns and current advisory data, not every possible secret/vulnerability. No live analytics, email, booking or form submissions occur during testing. External requests in release browser checks are intercepted. Host authentication and TLS remain separately verified activation gates.
 
 Local review: [Calendly-only production contact desktop](../screenshots/phase-3a/production-contact-1440.png) · [mobile](../screenshots/phase-3a/production-contact-390.png). [Release browser receipt](evidence/release-browser.json) covers both 41-page artifacts; [essay receipt](../audit/essay-batch-all-03a.json) covers all 27 essays. Existing 02D, professional and About suites were rerun successfully; earlier screenshots remain historical rather than being overwritten with nondeterministic recaptures.
+
+
+## Final local receipt
+
+[03A validation](evidence/validation-03a.json) records implementation `1539889`: a Git-free export with no node_modules built all three environments, passed 24 preservation and four release tests, and reproduced the workspace's public files exactly. All existing browser suites and both 41-page release browser runs passed. Packaging is deterministic and rejects a tampered file or unexpected extra file. The production package is 29,558,555 bytes and contains 425 public files plus its private sibling manifest; its SHA-256 is `bd3b1c6670d5039480b4994794f26e232d19d9406378e389edf773b3ebe292d4`.
+
+Local artifacts are ignored by Git: `out/production/candidate.tar.gz`, `out/production/candidate.tar.gz.sha256`, `out/production/site/`, and the analogous staging paths. Rebuild/package from the recorded implementation SHA to reproduce these exact packages. Later documentation-only commits do not change site bytes, but supplying a new SOURCE_COMMIT changes the package manifest and package hash.
