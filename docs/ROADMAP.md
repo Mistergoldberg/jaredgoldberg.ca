@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: Phase 1C professional practice review candidate, 2026-12-05. Visual acceptance is pending Jared’s review.
+Status: JG-REDESIGN-01D, 2026-12-06. Homepage, essay template, Field Guide/themes, professional/China direction, numbered headings and contents are user-approved. See CREATIVE-ACCEPTANCE.md. The imagery/functionality increment is prepared for independent review; merge/deployment remain unauthorized.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -14,16 +14,23 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 - Refined first essay with arc identification and a contextual Money Club connection; no bulk essay migration.
 - Tracked only photography's required optimized runtime bundle; fresh clones no longer require the original working folder. Production 410 restoration remains a documented future step.
 
-## Next increment — review before expansion
+## Phase 1D — Editorial imagery and card functionality
 
-1. Review index hierarchy, six browsing themes, featured selection and first-essay project transition.
-2. Confirm/reassign illustrations using `/review/images/`; especially the low-confidence Future of Work pairing.
-3. Prototype provenance is resolved: the original attachment and frozen reference share Git blob `59a3e89ac97885928a8ee17554ba1e4241503d35`. Keep the reference frozen.
-4. Once template direction is accepted, migrate a small next essay group and verify content preservation; do not bulk convert the collection.
+- Reconciled 26 title-matched user-confirmed images against Hero-Image-Collection; no missing or duplicate matches. Maiden Voyage remains unmatched because no source essay exists in the preserved inventory.
+- Added 102 tracked WebP derivatives (10.7 MB), a single shared image resolver, responsive source sets and original/derivative hashes. Normal builds do not read SynologyDrive.
+- Linked illustrated card images to the same essay as the title/read link; preserved frame proportions with contained images and a restrained brightness hover/focus treatment.
+- Applied heroes to the 25 unconverted essays with a media-only adapter; retained their templates, source prose, metadata and navigation. No bulk template migration.
+- Extended preservation/browser tests and captured desktop/mobile review views. See review/01D.md and EDITORIAL-IMAGES.md.
+
+## Next increment — separately scoped
+
+1. Decide whether to add a source essay for Maiden Voyage; its unmatched image does not authorize a new route or invented text.
+2. Migrate a small next essay group under the accepted template, with source-preservation checks; no bulk conversion in 01D.
+3. Retain the approved design conventions and frozen reference. Review new content patterns only as actual sources require them.
 
 ## Phase 2 — Extend the site
 
-- Professional index and China case are implemented in 01C. Review them before extending to Loblaw, Walmart, Canadian Tire or About; obtain actual intervention/outcome evidence where absent.
+- Professional index and China case are implemented in 01C. Their direction is accepted; scope further adaptations to Loblaw, Walmart, Canadian Tire or About separately; obtain actual intervention/outcome evidence where absent.
 - Review long-form tables, pull quotes, captions, references and media against real essays. CSS support exists; complex-content visual fixtures remain to be added when required.
 - Finish photography regression coverage (touch/swipe, all image sets, slow-network and physical devices). Preserve its presentation. The curated runtime bundle is versioned; retain external originals and validate physical-device behavior before release.
 - Extend Field Guide selection/filtering beyond the current six themes only when the editorial need warrants it.
@@ -43,7 +50,7 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 - Built `/work/` from five source-backed experiences and adapted `/work/china.html` as the representative case. Original pages and metadata files remain untouched.
 - Added shared Work navigation, optional case media/relationships, and section labels that fit the source rather than forcing empty outcomes or implementation blocks.
 - Added a quieter numbered treatment for the first essay’s heading symbols, viewport-sized mobile captures, and source-preservation/browser coverage.
-- Resolved prototype identity. Editorial composition, the contextual photography pairing, and proposed related reading still need Jared’s acceptance.
+- Resolved prototype identity. Editorial composition is accepted in 01D. The contextual photograph remains client-unspecified; approval of direction does not establish new image attribution.
 
 ## Architectural maintenance — historical Git objects
 

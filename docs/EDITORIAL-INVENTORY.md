@@ -21,10 +21,10 @@ The original five arc names and chapter order remain authoritative. The index sh
 
 ## Images and relationships
 
-Image associations live in `src/content/image-associations.json`, with confidence/evidence and editorial-confirmation status. All four current selections remain inferred. The Learning Labs image has high-confidence content/date evidence (matching visible title and source publication date), but historical usage and user approval are not claimed. Future of Work's existing image is explicitly low confidence because its `ch-4-6` filename points elsewhere.
+Image associations live exclusively in `src/content/image-associations.json`. In 01D all 26 essays are title-matched and user-confirmed against Hero-Image-Collection. The manifest records exact filenames, explicit title aliases, source hashes and optimized derivatives. The single image resolver supplies every card/feature/hero context. See [the complete inventory](EDITORIAL-IMAGES.md).
 
-All 68 raster sources are presented in six contact sheets at `/review/images/`. No uncertain image is assigned to every archive entry; most archive rows intentionally use typography alone.
+`/review/images/` now displays the 26 authoritative essay cards. The old 68-source sheets/catalog remain historical audit evidence only. Maiden Voyage is unmatched and not published. Typographic archive rows and related cards retain their intentional design.
 
 `src/content/relationships.json` contains explicit candidate essay/investigation/project links with evidence and confirmation status. The first essay connects to The Money Club; its related writing stays within The Civic Response arc. A media/Picarty pairing is recorded as a candidate, not bulk-applied. Duchamped and photography are left unassigned where the collection does not provide sufficient support.
 
-The proposed introduction, selected feature, six themes, new project bridge copy and image pairings await editorial/design review. None is an automated classification or recommendation.
+The homepage, Field Guide layout/themes, essay template and numbered headings are approved in 01D. Image confirmation comes from the user-designated collection; browsing themes remain distinct from unknown original categories. No automated classification or recommendation is introduced.

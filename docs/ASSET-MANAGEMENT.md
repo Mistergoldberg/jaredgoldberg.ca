@@ -11,8 +11,8 @@ Keep a small, curated publication bundle in normal Git. Keep source collections 
 | `photography/` original workspace | Retained locally, ignored; never modified by build | Independent gallery and Sharp image pipeline; original landscape and portrait JPEGs differ, so they are not interchangeable duplicates |
 | `src/legacy/photography/index.html` | Tracked exact runtime HTML snapshot | SHA-256 matches original; build changes only navigation, indexing and fallback URLs |
 | `assets/photography/` | 240 referenced, existing AVIF/WebP derivatives, 16,930,323 bytes | All 240 hashes are unique. Every size/format is explicitly referenced by the runtime; no originals, node_modules, pipeline outputs unrelated to those references, or duplicate JPEG fallbacks copied |
-| LinkedIn Graphics | Original library remains external/read-only | 68 raster sources inspected; two Illustrator sources are not website assets |
-| `assets/field-guide/` | Selected web derivatives only | One new 1200px WebP for Learning Labs; other featured illustrations reuse frozen optimized assets |
+| Hero-Image-Collection | Authoritative originals remain external/read-only | 26 title matches; one unmatched Maiden Voyage image; source hashes and alias evidence recorded |
+| `assets/field-guide/confirmed/` | 102 tracked WebP derivatives, 10,686,838 bytes | One user-confirmed source per essay; 480/800/1200/1600px, capped at original size; originals remain external |
 | `docs/review/image-library/` | Small review sheets/catalog tracked | Served only at `/review/images/` in this preview, not linked from the publication navigation; omit from any future production artifact |
 
 The gallery preserves responsive source sets, lazy loading, slide markup and original JavaScript transitions. The largest existing WebP replaces each original JPEG fallback in **generated HTML only**. No images are recompressed during a build. This removes an ~82 MB original-JPEG dependency without changing the chosen slide imagery.
@@ -20,19 +20,19 @@ The gallery preserves responsive source sets, lazy loading, slide markup and ori
 ## Manifests and update workflow
 
 - `src/content/photography-assets.json`: original location, output URL, tracked asset, dimensions, bytes, SHA-256, custodian and runtime dependencies. Builds verify all checksums.
-- `src/content/image-associations.json`: editable essay/image proposals, source path, web asset, dimensions, alt text, confidence, evidence and editorial confirmation. `inferred` is not `confirmed`.
+- `src/content/image-associations.json`: authoritative title matches, documented aliases/evidence, source and derivative hashes, intrinsic dimensions and alt text. All 26 assignments are user-confirmed by the collection designation. Historical inferred proposals are superseded, not additional current assignments.
 - `docs/review/image-library/catalog.json`: source raster IDs, filenames, dimensions, sizes, metadata presence and hashes.
 - `docs/audit/photography-manifest.json`: historical Phase 1 checksums of the untouched original workspace.
 
 Normal build/preview requires only Node and Git. To update imagery deliberately, install pinned development tools with `npm ci`:
 
-1. Edit the editorial association manifest, including evidence and confirmation status. Do not overwrite the frozen three prototype illustrations.
-2. Run `npm run images:review` to refresh sheets and selected `assets/field-guide/` derivatives. Source folder may be overridden with `JG_IMAGE_LIBRARY`. Existing confirmation fields are retained. Original images are read-only.
-3. Run `npm run audit:editorial` to refresh the index inventory with those image IDs. Review the diff and preview.
+1. Add the correctly titled original to Hero-Image-Collection. If its title differs, record a documented title alias; do not guess from themes or imagery.
+2. Run `npm run assets:editorial` (optional `JG_IMAGE_LIBRARY` override). Missing/duplicate normalized title matches fail before derivative writes. Originals are read-only. Only `assets/field-guide/confirmed/`, the manifest and image inventory are generated. `images:review` delegates to this importer; the historical inferred sheets remain audit evidence only.
+3. Run `npm run audit:editorial` and `npm run audit:images`. Review unmatched files and the generated inventory. Build verifies every derivative checksum without needing originals. Preserve the frozen prototype assets and unrelated historical derivatives.
 4. To deliberately refresh the gallery snapshot from its external workspace, run `npm run assets:photography`. This is an explicit import, never a build step. It enumerates referenced derivatives and fails if a fallback is unavailable. Inspect manifest changes before committing; remove obsolete tracked assets only after proving they are unreferenced.
 
 The public HTML stays static. Sharp and Playwright are development-only dependencies. Source photographs remain in the user's existing storage; this repository is not an archival replacement for their originals.
 
 ## 01C professional imagery
 
-The China case and professional feature reuse `assets/landing-prototype/photography.webp` without modification. `src/content/professional.json` records the contextual pairing as inferred, with editorial confirmation pending. The existing photography-project text places the portfolio in the China years; the specific client is unknown. No new client attribution, generated documentary image or gallery derivative is introduced. All four Field Guide image-association statuses remain unchanged.
+The China case and professional feature reuse `assets/landing-prototype/photography.webp` without modification. `src/content/professional.json` records the contextual pairing as inferred, with editorial confirmation pending. The existing photography-project text places the portfolio in the China years; the specific client is unknown. No new client attribution, generated documentary image or gallery derivative is introduced. That professional photograph remains outside the Field Guide image manifest. The four old inferred essay associations were superseded by the authoritative collection in 01D.

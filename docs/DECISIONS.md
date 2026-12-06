@@ -69,3 +69,12 @@ The existing photography project explicitly locates its commercial portfolio in 
 The first essay’s leading heading emoji are wrapped and hidden in generated output, with matching numbered headings/contents. The source is untouched; a test removes only the presentation wrappers and compares the entire original body byte-for-byte. No other essay has been adapted. This visual alternative remains subject to Jared’s acceptance.
 
 Add Work to the single shared navigation dataset so the professional index is discoverable beyond the homepage. Existing routes remain available, including `/work/index.html` and `/work/china.html`. Mobile navigation wraps at enlarged type sizes.
+
+## 2026-12-06 · JG-REDESIGN-01D
+
+- Recorded explicit creative acceptance in `CREATIVE-ACCEPTANCE.md`; retain approved composition, essay/Field Guide/professional direction and numbered headings/contents.
+- Replaced inferred essay image proposals with 26 title matches to the user-designated Hero-Image-Collection. Exact aliases explain published title variants. Maiden Voyage is unmatched; no new essay/route is inferred. All source images are read-only.
+- Tracked optimized derivatives rather than 52 MB of originals. Builds verify the derivative hashes and require neither Sharp nor SynologyDrive; explicit imports use pinned Sharp. Source hashes and the source audit make the selection reviewable.
+- Introduced one slug-based image resolver for cards, feature and heroes. Card images link separately to their essay with an accessible name and existing focus outline; typography-only cards remain unchanged. Contained media retains the approved frame dimensions and full source composition.
+- Added only a media adapter to 25 unconverted essays so their heroes can be consistent now without migrating templates. Tests remove the added figure and compare original main markup exactly; source metadata and files are preserved.
+- Preserved historical inferred contact sheets as audit evidence; the preview review route now shows the authoritative collection. No production release actions.

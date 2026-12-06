@@ -1,4 +1,4 @@
-# Editorial conventions · evolving, not locked
+# Editorial conventions · approved direction
 
 The unmodified landing prototype is the master. `design-system.html` documents the original components; working styles are `src/styles/editorial-system.css` plus the essay, Field Guide and professional extensions in `src/styles/`.
 
@@ -16,7 +16,7 @@ The unmodified landing prototype is the master. `design-system.html` documents t
 
 Hero: title/deck/metadata beside illustration, stacked on mobile. Dates come from the source structured data. Category and deck currently reuse the prototype’s editorial framing, not newly invented taxonomies. Reading time counts body words at 220 wpm and rounds up; it is an estimate, not a measured reading duration.
 
-Body: 12-track layout with a three-track contents column and a seven-track reading column beginning at track five; at very wide viewports the body uses six tracks. Reading blocks inherit both column edges. Source headings, paragraphs and IDs remain intact. In the 01C review alternative, generated spans hide leading decorative emoji while small red section numbers introduce headings and contents entries. The source markup is recoverable byte-for-byte by removing those spans. The contents list links to the original IDs.
+Body: 12-track layout with a three-track contents column and a seven-track reading column beginning at track five; at very wide viewports the body uses six tracks. Reading blocks inherit both column edges. Source headings, paragraphs and IDs remain intact. In the approved numbered heading treatment, generated spans hide leading decorative emoji while small red section numbers introduce headings and contents entries. The source markup is recoverable byte-for-byte by removing those spans. The contents list links to the original IDs.
 
 Long-form CSS supports h2/h3, lists, blockquotes, figures/captions, references/footnotes, tables and media. Use a `.table-scroll` wrapper for a wide table. There is no new embed service, arbitrary third-party embed activation, or chart library. The first selected source has no footnotes or embedded charts; verify those patterns with real sources before adopting them broadly.
 
@@ -24,7 +24,7 @@ After the body: original continuation links, compact Selected Projects, manually
 
 This cycle preserves copy and the landing visual direction. Later page-specific layouts should be reviewed through screenshots and working previews rather than treated as permanent rules prematurely.
 
-## Phase 1B extensions (review candidates)
+## Field Guide conventions (accepted in 01D)
 
 The Field Guide combines a large 7/5 illustrated feature, three existing essay-card components, a quiet surface for the five investigations, and typographic archive rows. Reuse the landing type/spacing/rules; avoid a wall of identical image cards. Six theme buttons filter only the archive and announce the count. Without JavaScript all 26 entries remain visible. Native details elements expose chapters by keyboard. On narrow/enlarged-text layouts, chapter counts sit below the investigation title.
 
@@ -35,7 +35,7 @@ The essay hero now links to its original arc. A focused Selected Projects varian
 Current primary sections use a red underline in addition to `aria-current`; descendants use `location`, exact index pages use `page`. Direct investigation links reveal the native disclosure without moving keyboard focus.
 
 
-## Phase 1C professional composition (review candidate)
+## Professional composition (direction accepted in 01D)
 
 The index uses a 7/5 introduction and image-led feature followed by five record rows on a 1/4/7 grid: sequence number, organization/context, and source excerpt/destination. Mobile keeps the number alongside the title, with the excerpt aligned beneath it. All five experiences remain connected; only one case is newly rendered.
 
@@ -44,3 +44,13 @@ The case has a wide display title, a four-column definition list for context, an
 The existing photograph remains client-unspecified. Captions distinguish contextual imagery from evidence of a particular commission. Proposed image and related-reading associations require editorial confirmation. Reuse the shared project component and data for the photography connection.
 
 Work joins the shared primary navigation. Mobile navigation wraps when text enlargement requires it. GitHub review captures include full pages and separate 390 × 844 opening/content views; the latter are easier to read without scaling a long document to a thumbnail.
+
+## 01D authoritative editorial imagery
+
+Homepage composition, essay template, Field Guide layout/themes, professional/China direction, numbered headings and contents are approved. Retain them; see [creative acceptance](CREATIVE-ACCEPTANCE.md).
+
+All essay imagery resolves by slug through `src/content/editorial-images.mjs` and `image-associations.json`. Components must not store image filenames. Each essay has one title-matched user-confirmed source with responsive WebP derivatives. Card frames retain 16:10 and use `object-fit:contain` so no important source content is cropped. Hero images retain the original aspect ratio; the Field Guide feature retains its existing contained frame. Typography-only related cards and archive rows remain typography-only.
+
+The image, heading and read action are separate sibling links to the same essay URL. Image links have meaningful accessible names, descriptive image alt text, native keyboard navigation and the shared red focus outline. Hover/focus reduces image brightness to 96% over 180ms; reduced-motion disables the transition. No zoom, overlay, shadow or new geometry is introduced.
+
+Use card/hero/featured/legacy sizing contexts from the resolver. All images carry intrinsic dimensions, `srcset`, `sizes`, and async decoding. Cards default to lazy loading; the page hero and Field Guide feature are eager with high fetch priority. The 25 legacy pages receive a contained, intrinsically proportioned hero without adopting the new template.

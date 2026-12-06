@@ -38,11 +38,13 @@ npm ci                  # pinned Playwright + Sharp, for browser tests and asset
 npm run test:browser     # keep the preview server running; requires installed Google Chrome
 npm run audit:content   # original SEO inventory
 npm run audit:editorial # structured essay/arc index (Python 3 standard library)
+npm run assets:editorial # explicit re-import from authoritative external image collection
+npm run audit:images    # optional source/title verification; requires that collection
 ```
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
 
-For independent review, start with [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
+For current independent review, start with [01D imagery and card functionality](docs/review/01D.md), [the image inventory](docs/EDITORIAL-IMAGES.md), and [creative acceptance](docs/CREATIVE-ACCEPTANCE.md). Earlier professional review: [the professional practice review guide and viewport-sized mobile captures](docs/review/01C.md), [design system](docs/DESIGN-SYSTEM.md), and [01C validation record](docs/audit/validation-01c.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
 
 ## Architecture
 
@@ -54,11 +56,11 @@ For independent review, start with [the professional practice review guide and v
 - `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
 - No framework, database, CMS, client-side content rendering or production deployment command was introduced.
 
-The first essay is read directly from its existing HTML. The adapter retains body prose, section IDs, dates, citations and previous/next links. Generated heading wrappers hide decorative emoji while small section numbers provide a quieter reading hierarchy; removing those wrappers recovers the exact source body markup. The hero adds existing prototype summary/category/imagery; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
+The first essay is read directly from its existing HTML. The adapter retains body prose, section IDs, dates, citations and previous/next links. Generated heading wrappers hide decorative emoji while small section numbers provide a quieter reading hierarchy; removing those wrappers recovers the exact source body markup. The hero retains the prototype summary/category and uses the user-confirmed image manifest; the displayed reading time is 642 body words / 220 words per minute, rounded up to 3 minutes.
 
 **Asset strategy:** `assets/photography/` contains only the 240 referenced optimized derivatives (16.9 MB), with a tracked runtime snapshot and checksum manifest. Original `photography/` and `money/` working folders are ignored, retained locally and excluded from the build. See `docs/ASSET-MANAGEMENT.md` for import/update commands and ownership. The gallery can now be previewed from a fresh clone.
 
-**Editorial records:** `src/content/field-guide.json` supplies all 26 essays and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
+**Editorial records:** `src/content/field-guide.json` supplies all 26 essays and five original arcs. Browsing themes, image associations and project relationships are separate, explicit reviewable records. All 26 essay images resolve through one authoritative manifest and 102 tracked WebP derivatives. The 25 unconverted essay pages receive only a media addition to their generated output. The index alone uses a small progressive-enhancement script for filtering; all writing stays accessible without JavaScript. See `docs/EDITORIAL-INVENTORY.md` and `docs/review/01B.md`.
 
 Professional pages read existing About/Work excerpts directly. `src/content/professional.json` maps the five experiences and the case study’s source sections; `src/components/professional.mjs` renders them with optional media, related writing and shared projects. Only China is adapted in this increment. Other professional accounts and About remain available in their existing presentation. Full-history Git requirements are documented as future maintenance in `docs/ROADMAP.md`.
 

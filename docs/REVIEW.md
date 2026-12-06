@@ -1,3 +1,5 @@
+> Current review: [JG-REDESIGN-01D](review/01D.md). The record below is historical; its outstanding design/image questions are superseded by [creative acceptance](CREATIVE-ACCEPTANCE.md) and the authoritative image inventory.
+
 # Phase 1 review · 2026-12-05
 
 Development branch: `redesign/JG-REDESIGN-01`.
