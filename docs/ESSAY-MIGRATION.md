@@ -2,7 +2,7 @@
 
 Baseline: a53bf24. All original source files, dates, metadata, citations, section IDs and published URLs are preserved. Generated output alone adopts the accepted essay template.
 
-21 passed; 5 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
+26 passed; 0 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
 
 | Essay | Batch | Status | Source structures | Evidence / outstanding reason |
 |---|---|---|---|---|
@@ -26,11 +26,11 @@ Baseline: a53bf24. All original source files, dates, metadata, citations, sectio
 | [Why AI Belongs Inside Financial Literacy](https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/) | 04-learning | passed | 10 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
 | [Run the Loop Early](https://jaredgoldberg.ca/writing/run-the-loop-early/) | 04-learning | passed | 10 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
 | [The Maker Market Is Not a Presentation](https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/) | 04-learning | passed | 6 h2 | [Validation](../docs/audit/essay-batch-04-learning-02a.json) |
-| [The Money Club as a Deployable Education System](https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/) | 05-platforms | pending | 15 h2 | Awaiting batch preservation and browser validation |
-| [From Friction to First Test](https://jaredgoldberg.ca/writing/from-friction-to-first-test/) | 05-platforms | pending | 10 h2, 4 a | Awaiting batch preservation and browser validation |
-| [Shopify for Youth Programs](https://jaredgoldberg.ca/writing/shopify-for-youth-programs/) | 05-platforms | pending | 7 h2 | Awaiting batch preservation and browser validation |
-| [Closed Loops: Why Communities Leak Value](https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/) | 05-platforms | pending | 11 h2 | Awaiting batch preservation and browser validation |
-| [The Future of Work Is a Design Problem](https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/) | 05-platforms | pending | 7 h2 | Awaiting batch preservation and browser validation |
+| [The Money Club as a Deployable Education System](https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/) | 05-platforms | passed | 15 h2 | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
+| [From Friction to First Test](https://jaredgoldberg.ca/writing/from-friction-to-first-test/) | 05-platforms | passed | 10 h2, 4 a | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
+| [Shopify for Youth Programs](https://jaredgoldberg.ca/writing/shopify-for-youth-programs/) | 05-platforms | passed | 7 h2 | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
+| [Closed Loops: Why Communities Leak Value](https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/) | 05-platforms | passed | 11 h2 | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
+| [The Future of Work Is a Design Problem](https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/) | 05-platforms | passed | 7 h2 | [Validation](../docs/audit/essay-batch-05-platforms-02a.json) |
 | [The Conditions of Dignity Are a Systems Output](https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/) | 01-representative | passed | 7 h2, 10 a | [Validation](../docs/audit/essay-batch-01-representative-02a.json) |
 
 ## Source audit findings

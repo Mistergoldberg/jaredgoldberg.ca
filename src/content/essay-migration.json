@@ -22,7 +22,12 @@
     "learning-labs-what-education-becomes-after-ai",
     "why-ai-belongs-inside-financial-literacy",
     "run-the-loop-early",
-    "the-maker-market-is-not-a-presentation"
+    "the-maker-market-is-not-a-presentation",
+    "the-money-club-as-a-deployable-education-system",
+    "from-friction-to-first-test",
+    "shopify-for-youth-programs",
+    "closed-loops-why-communities-leak-value",
+    "the-future-of-work-is-a-design-problem"
   ],
   "batches": [
     {
@@ -858,8 +863,8 @@
       "source": "writing/the-money-club-as-a-deployable-education-system/index.html",
       "sourceSHA256": "6ecbbc7fe832979d850c4c1747119cb481519ba145d5aaca2adfb5c1c05db117",
       "batch": "05-platforms",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 15,
         "h3": 0,
@@ -895,7 +900,8 @@
         "the-operator-test"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-05-platforms-02a.json"
     },
     {
       "slug": "from-friction-to-first-test",
@@ -903,8 +909,8 @@
       "source": "writing/from-friction-to-first-test/index.html",
       "sourceSHA256": "21eb10d0bb3864f79fa90c3e014b61d3874a607caacffeaf18c9176a9a215dc8",
       "batch": "05-platforms",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 10,
         "h3": 0,
@@ -940,7 +946,8 @@
         "../why-ai-belongs-inside-financial-literacy/",
         "../what-systems-literacy-looks-like-at-10/"
       ],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-05-platforms-02a.json"
     },
     {
       "slug": "shopify-for-youth-programs",
@@ -948,8 +955,8 @@
       "source": "writing/shopify-for-youth-programs/index.html",
       "sourceSHA256": "1591dee16ba897c3967baccfa7d7ef30d7b238e6155529655ff924a5e008ca61",
       "batch": "05-platforms",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 7,
         "h3": 0,
@@ -977,7 +984,8 @@
         "from-platform-to-civic-infrastructure"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-05-platforms-02a.json"
     },
     {
       "slug": "closed-loops-why-communities-leak-value",
@@ -985,8 +993,8 @@
       "source": "writing/closed-loops-why-communities-leak-value/index.html",
       "sourceSHA256": "d5a04ef2b5ffe1da8a21b65acc0918ec3486c512d44c6cce295d28d3864e654e",
       "batch": "05-platforms",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 11,
         "h3": 0,
@@ -1018,7 +1026,8 @@
         "harder-to-extract-from"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-05-platforms-02a.json"
     },
     {
       "slug": "the-future-of-work-is-a-design-problem",
@@ -1026,8 +1035,8 @@
       "source": "writing/the-future-of-work-is-a-design-problem/index.html",
       "sourceSHA256": "1c0d612f40f2ad8c3933e2370589656b2d803246cdde2c2f7c7151ff68cc375f",
       "batch": "05-platforms",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 7,
         "h3": 0,
@@ -1055,7 +1064,8 @@
         "rewire-the-job"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-05-platforms-02a.json"
     },
     {
       "slug": "dignity-is-a-systems-output",
