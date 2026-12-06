@@ -23,3 +23,11 @@ Do not automate irreversible cleanup. If remote access is lost, report rollback 
 ## Rehearsal acceptance
 
 Before activation, demonstrate candidate → predecessor → candidate on isolated QA storage and verify exact hashes after each switch; test wrong expected-current, missing manifest, checksum failure and failed post-switch verification. Complete a full production-backup extraction rehearsal in a non-served directory. Local packaging/integrity tests in 03A do not substitute for these host-specific exercises. Record operator, full source hashes and results in the private ledger.
+
+## JG-BACKUP-01 recovery requirement
+
+The pre-deployment B2 snapshot must be remotely restored and verified before any production activation. Follow [backup architecture](../backup/ARCHITECTURE.md) and [restore procedure](../backup/RESTORE.md); the current disaster-recovery gate is [HOLD](../backup/VERIFICATION.md).
+
+Retain a verified local predecessor, its configuration and the successful backup receipt under the same production deployment lock used by activation. Rollback must not create a post-deployment backup, replace the remote pre-deployment object, or delete a verified recovery copy. Use the local predecessor for fast rollback; use the verified B2 archive for disaster recovery when local storage is unavailable. Reverify bytes, identity and configuration after rollback. Never claim success from a link switch alone.
+
+The first production migration still requires explicit authorization because `public_html` is a physical directory. Preserve it and the old Nginx configuration until the migration and observation window are accepted. The JG-BACKUP-01 initial backup authorization does not authorize this migration or any activation.

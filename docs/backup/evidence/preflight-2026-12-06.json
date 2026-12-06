@@ -1,0 +1,46 @@
+{
+  "task": "JG-BACKUP-01",
+  "date": "2026-12-06",
+  "starting_commit": "f3e44352ac81ab2f8baf03eef71a37b4189b0f84",
+  "gate": "HOLD",
+  "credential_values_in_receipt": false,
+  "credential_storage": {"outside_git": true, "directory_mode": "0700", "file_mode": "0600", "owner_entered_through_hidden_prompts": true},
+  "b2": {
+    "authentication": "PASS",
+    "restricted_bucket_count": 1,
+    "bucket_name": "jaredgoldberg-ca-backups",
+    "bucket_type": "allPrivate",
+    "s3_endpoint": "https://s3.us-east-005.backblazeb2.com",
+    "object_name": "jaredgoldberg-ca-production-latest.tar.gz.age",
+    "name_prefix": null,
+    "lifecycle_rules": [{"fileNamePrefix": "", "daysFromHidingToDeleting": 1, "daysFromUploadingToHiding": null, "daysFromStartingToCancelingUnfinishedLargeFiles": null}],
+    "object_lock": {"isClientAuthorizedToRead": false, "value": null},
+    "missing_inspection_capability": "readBucketRetentions",
+    "permissions_changed": false,
+    "lifecycle_changed": false,
+    "remote_mutations": 0
+  },
+  "origin_metadata_only": {
+    "regular_files": 69,
+    "regular_file_bytes": 1623910,
+    "directories_including_root": 42,
+    "symlinks_in_document_root": 0,
+    "special_files": 0,
+    "entries_with_xattrs": 0,
+    "owner_pairs": [[0, 0], [501, 50]],
+    "modes": ["0644", "0755"],
+    "money_directory_present": true,
+    "enabled_vhost_is_symlink": true
+  },
+  "validation": {
+    "offline_preflight_tests_passed": 15,
+    "preview_build": "PASS",
+    "preservation_tests_passed": 24,
+    "browser_tests": "NOT_APPLICABLE: no public UI or generated site behavior changed",
+    "real_upload": "NOT_RUN",
+    "remote_restore": "NOT_RUN",
+    "requested_backup_failure_matrix": "NOT_RUN",
+    "production_activation": "NOT_RUN"
+  },
+  "unresolved": ["Object Lock configuration confirmation", "Authenticated Cloudflare configuration source", "Snapshot and deployment implementation after policy confirmation", "Initial encrypted upload and complete remote restoration rehearsal", "Independent encryption recovery identity and access verification"]
+}

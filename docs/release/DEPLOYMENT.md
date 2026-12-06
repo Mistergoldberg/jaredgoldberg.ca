@@ -1,6 +1,28 @@
 # Deployment preparation — no remote apply authorized
 
-03A produces local artifacts and a reviewable procedure. It does not install a CI workflow, deploy script, default-branch change or live endpoint. No repository-root upload is appropriate: it would expose documents/configuration and bypass build safeguards.
+03A produces local artifacts and a reviewable procedure. JG-BACKUP-01 adds the mandatory deployment-integrated recovery contract below; its current status is [HOLD](../backup/VERIFICATION.md). No repository-root upload is appropriate: it would expose documents/configuration and bypass build safeguards.
+
+## Mandatory production backup gate — JG-BACKUP-01
+
+The owner superseded recurring backup proposals: backup only during an authorized production update or an explicitly invoked manual backup. No cron, systemd backup timers, scheduled retention, or automatic post-deployment backup. The initial manual backup and restoration rehearsal are authorized; production deployment and staging activation are not.
+
+Every future authorized production release must follow this sequence:
+
+1. Validate the exact candidate package and its full source SHA, file set, hashes, environment and authorization.
+2. Obtain one production deployment lock, shared by manual backup, activation and rollback. Fail on contention; hold it until verification/rollback finishes.
+3. Verify current production identity against the expected release/content digest. Abort on drift or an unexpected physical-root/symlink layout.
+4. Capture the complete current document root including `/money/`, metadata/symlinks, site Nginx/routing configuration, deployment identity and relevant DNS/Cloudflare records.
+5. Encrypt locally with age and validate a decrypted local copy against the full manifest.
+6. Upload to the confirmed B2 bucket as `jaredgoldberg-ca-production-latest.tar.gz.age`. Never delete the previous remote version first or use timestamped remote names.
+7. Verify size/integrity; download the exact uploaded version into isolated storage, decrypt and verify restored files, ownership information, links and configuration without source-root access.
+8. Durably record the successful backup receipt with source identity, ciphertext/version identity and verified restoration results. Preserve a verified local predecessor.
+9. Recheck current identity under the same lock. Permit activation only when all backup steps passed for this specific predecessor and this run; stale receipts are insufficient.
+10. Validate the activated release. If validation fails, restore the verified local predecessor under the same lock and verify rollback.
+11. Retain the predecessor, private receipt, configuration and recovery materials through the rollback window. Never remove the only verified recovery copy.
+
+Any failure in steps 1–8 aborts before activation. An interrupted/ambiguous upload is a failed gate until reconciled and restored successfully. No post-deployment snapshot automatically replaces the pre-deployment object. Remote version expiration is handled solely by the existing bucket lifecycle policy, which must not be changed.
+
+The executable presently available is `python3 scripts/backup/preflight.py inspect` (read-only). Snapshot/upload/deployment implementation is gated by lifecycle/Object Lock confirmation as requested by the owner. This procedure is a permanent release requirement, not evidence that executable integration or disaster recovery already passed. See [architecture](../backup/ARCHITECTURE.md), [security](../backup/SECURITY.md), and [restore](../backup/RESTORE.md).
 
 ## Exact source and local package
 
