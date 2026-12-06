@@ -1,0 +1,8 @@
+{
+  "command": "npm audit --json",
+  "sharp": "0.35.6",
+  "vulnerabilities": {},
+  "total": 0,
+  "installScriptsRun": false,
+  "existingImageDerivativesRegenerated": false
+}

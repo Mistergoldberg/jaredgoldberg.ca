@@ -31,3 +31,7 @@ The user authorized completion of Loblaw, Walmart and Canadian Tire using the ac
 ## JG-REDESIGN-02D review candidate
 
 The user approved the contact heading/supporting copy and authorized a contact review candidate, local testing, commit/push and draft PR update. The split composition, proposed inquiry headings/categories and local form treatment remain review proposals. No functioning submission infrastructure was established by the tracked source; the inquiry is explicitly a prototype. Calendly retains its original destination. No infrastructure addition, merge or deployment is authorized. Earlier About proposals and Maiden Voyage's proposed Arc IV placement are unchanged.
+
+## JG-REDESIGN-03A release preparation
+
+Release architecture, read-only infrastructure investigation and local artifacts are authorized. No creative proposal is marked accepted by technical validation. The explicit pending register is docs/release/ACCEPTANCE-REGISTER.md. Jared requested planning a redirect for the discovered /money/ student-resource hub to the Money Club site; this does not authorize activating the redirect. Calendly-only launch and analytics-off defaults remain recommendations for final release acceptance. Staging activation, production deployment, merge and infrastructure changes remain unauthorized.

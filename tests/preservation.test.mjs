@@ -25,10 +25,10 @@ test('project selection shares data and can render a curated subset',()=>{
  assert.equal((subset.match(/<article /g)||[]).length,2);assert.ok(subset.includes('The Money Club'));assert.ok(subset.includes('Picarty'));assert.ok(!subset.includes('Duchamped'));
  assert.throws(()=>projectGrid({ids:['not-a-project']}));
 });
-test('preview has indexing barriers and refuses a production build',async()=>{
+test('preview has indexing barriers and rejects unknown build environments',async()=>{
  for(const file of ['dist/index.html','dist/writing/if-luck-is-structural/index.html','dist/photography/index.html'])assert.match(await read(file),/name="robots" content="noindex, nofollow"/);
  assert.match(await read('dist/robots.txt'),/Disallow: \//);
- assert.throws(()=>execFileSync(process.execPath,['scripts/build.mjs'],{env:{...process.env,BUILD_ENV:'production'},stdio:'pipe'}));
+ assert.throws(()=>execFileSync(process.execPath,['scripts/build.mjs'],{env:{...process.env,BUILD_ENV:'unknown'},stdio:'pipe'}));
 });
 test('gallery data/markup stays intact and recovered behavior matches original Git object',async()=>{
  const bundle=JSON.parse(await read('src/content/photography-assets.json'));

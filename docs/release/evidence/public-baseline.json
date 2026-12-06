@@ -1,0 +1,471 @@
+[
+  {
+    "path": "about/index.html",
+    "url": "https://jaredgoldberg.ca/about/",
+    "status": 200,
+    "sha256": "8bfd8b5118e2b1a374a0ae25edacebe6acba3eca82a7efc8da6634a97c3ec209",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/about/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "contact/index.html",
+    "url": "https://jaredgoldberg.ca/contact/",
+    "status": 200,
+    "sha256": "cd9fc7dc8934e83ddeed3ca60fd05a8d785e90261abb2feafd1e213db825a648",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/contact/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "index.html",
+    "url": "https://jaredgoldberg.ca/",
+    "status": 200,
+    "sha256": "39ad21ed8cd38d333f3e47be41a2e860f104cf39f8a7c86e821ad54dcac4084d",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "projects/capital-works/index.html",
+    "url": "https://jaredgoldberg.ca/projects/capital-works/",
+    "status": 200,
+    "sha256": "4e8a0918ee0b92e49d0a5c06cb92228c931f2882926a5347cca42dfe1af8308f",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/projects/capital-works/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "projects/index.html",
+    "url": "https://jaredgoldberg.ca/projects/",
+    "status": 200,
+    "sha256": "2ce53c9f8a2ee50e26055340fa1390579c1c2d9733da604bc4b32ee58a935f62",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/projects/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "projects/the-money-club/index.html",
+    "url": "https://jaredgoldberg.ca/projects/the-money-club/",
+    "status": 200,
+    "sha256": "8d3dc169c8015315aeac8e0228bc26614fadb43f6c59fd4038e88e8aae31ac15",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/projects/the-money-club/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "projects/the-money-club/maiden-voyage/index.html",
+    "url": "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/",
+    "status": 200,
+    "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "work/canadian-tire.html",
+    "url": "https://jaredgoldberg.ca/work/canadian-tire.html",
+    "status": 200,
+    "sha256": "dd6e8d190b9845d837f87d267c093f8ec89f02ad682a6b8660e14034942e3fae",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/work/canadian-tire.html"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "work/china.html",
+    "url": "https://jaredgoldberg.ca/work/china.html",
+    "status": 200,
+    "sha256": "0d2d4ba93bbbc5f8ed5fe8d1bf8fd3fe00b5c487802d271ae88271e7a64fb3a0",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/work/china.html"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "work/index.html",
+    "url": "https://jaredgoldberg.ca/work/",
+    "status": 200,
+    "sha256": "d9b8a52bfef3ceec9ffc7071ff68f57eab09a42a4a76eea68a9bf788a0d2f907",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/work/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "work/loblaw.html",
+    "url": "https://jaredgoldberg.ca/work/loblaw.html",
+    "status": 200,
+    "sha256": "7d32e2e6b007a583a4603ba840afc167f6a94297f565db2dab1fce925caa6c96",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/work/loblaw.html"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "work/walmart.html",
+    "url": "https://jaredgoldberg.ca/work/walmart.html",
+    "status": 200,
+    "sha256": "63f5d51c31bbf2a05dcaa1bda1e58f9aebb1b425f9cd6081d4560a53cb632de3",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/work/walmart.html"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/ai-is-not-about-us/index.html",
+    "url": "https://jaredgoldberg.ca/writing/ai-is-not-about-us/",
+    "status": 200,
+    "sha256": "1daae3eeff5d20471a2cbbd46a502b7dcaed2964105d2316fe667004700ffec9",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/ai-is-not-about-us/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/baseball-bats/index.html",
+    "url": "https://jaredgoldberg.ca/writing/baseball-bats/",
+    "status": 200,
+    "sha256": "de8768c602910cebb7d7dc69b9786e5eb5e8f8e5a76756c4c42389348f4d0c1d",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/baseball-bats/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/building-infrastructure/index.html",
+    "url": "https://jaredgoldberg.ca/writing/building-infrastructure/",
+    "status": 200,
+    "sha256": "2bbaacf2ef7dcee5886242a96b2aa1549b62ff58143846de6755757e8542dd8d",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/building-infrastructure/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/civic-design-failure/index.html",
+    "url": "https://jaredgoldberg.ca/writing/civic-design-failure/",
+    "status": 200,
+    "sha256": "ca93bfab4452023f9265e00f5f09c99a8b80b4ee75dc333ae00e7726577aebf0",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/civic-design-failure/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/closed-loops-why-communities-leak-value/index.html",
+    "url": "https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/",
+    "status": 200,
+    "sha256": "d5a04ef2b5ffe1da8a21b65acc0918ec3486c512d44c6cce295d28d3864e654e",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/compounding-bad-luck/index.html",
+    "url": "https://jaredgoldberg.ca/writing/compounding-bad-luck/",
+    "status": 200,
+    "sha256": "b34839c491aadbb8290b0868211e4676c5859d1a36a5b8783ab4b163842aa35c",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/compounding-bad-luck/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/debt-slavery-treasury/index.html",
+    "url": "https://jaredgoldberg.ca/writing/debt-slavery-treasury/",
+    "status": 200,
+    "sha256": "6e4bd9eac4eb72b4581a3ee67635a7621328b318f7601ce260c13ba7e2d77bad",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/debt-slavery-treasury/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/dignity-is-a-systems-output/index.html",
+    "url": "https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/",
+    "status": 200,
+    "sha256": "d547977d7a485293e9e618fd0a0acf2758182f88bfe8abdfc526d3eba3ad77c9",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/from-friction-to-first-test/index.html",
+    "url": "https://jaredgoldberg.ca/writing/from-friction-to-first-test/",
+    "status": 200,
+    "sha256": "21eb10d0bb3864f79fa90c3e014b61d3874a607caacffeaf18c9176a9a215dc8",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/from-friction-to-first-test/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/if-luck-is-structural/index.html",
+    "url": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+    "status": 200,
+    "sha256": "8b7755b8a17739898a80620782c4b28c191a293b4bb0fdee0919bd614d7c9389",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/if-luck-is-structural/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/index.html",
+    "url": "https://jaredgoldberg.ca/writing/",
+    "status": 200,
+    "sha256": "5622544944d36109446388522e5387d6afe81a54b02ea9396c3d6dc404e24f1b",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+    "url": "https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/",
+    "status": 200,
+    "sha256": "cc34ab71137bf3378e581ed2bf0563b14b294794850e46b872b859092f842c55",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/medium-is-the-message/index.html",
+    "url": "https://jaredgoldberg.ca/writing/medium-is-the-message/",
+    "status": 200,
+    "sha256": "ab0e35e4afaa9cf5e1711bd26ce7579b58ebe0bb76f8aa9e05a993c05ffc6034",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/medium-is-the-message/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/real-systems-incentives/index.html",
+    "url": "https://jaredgoldberg.ca/writing/real-systems-incentives/",
+    "status": 200,
+    "sha256": "cc8ed93780845606349b21354cc685a286913819d9a1faabdb73ea7ce8d0fb21",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/real-systems-incentives/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/run-the-loop-early/index.html",
+    "url": "https://jaredgoldberg.ca/writing/run-the-loop-early/",
+    "status": 200,
+    "sha256": "59f4fe6106280702aa59bb738b879439ecfe8b94f1b35ca817fe29ba1ab2f34a",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/run-the-loop-early/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/schools-built-for-a-different-economy/index.html",
+    "url": "https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/",
+    "status": 200,
+    "sha256": "96a05921bcc99e3daa3654c1d7237832ea107ae44f2860b8dd03f6ccd5f71a74",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/shopify-for-youth-programs/index.html",
+    "url": "https://jaredgoldberg.ca/writing/shopify-for-youth-programs/",
+    "status": 200,
+    "sha256": "1591dee16ba897c3967baccfa7d7ef30d7b238e6155529655ff924a5e008ca61",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/shopify-for-youth-programs/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/the-future-of-work-is-a-design-problem/index.html",
+    "url": "https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/",
+    "status": 200,
+    "sha256": "1c0d612f40f2ad8c3933e2370589656b2d803246cdde2c2f7c7151ff68cc375f",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/the-maker-market-is-not-a-presentation/index.html",
+    "url": "https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/",
+    "status": 200,
+    "sha256": "ed9d6b1f4c82c11c5df7ac9cf86b70bc2d378b9c2570018d70b3415a82f7846d",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/the-misaligned-compass/index.html",
+    "url": "https://jaredgoldberg.ca/writing/the-misaligned-compass/",
+    "status": 200,
+    "sha256": "14c44f71171e7dc1d7c3a28a3d477c94a8cb2ac2670c7a2314b4235cde23e372",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/the-misaligned-compass/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/the-money-club-as-a-deployable-education-system/index.html",
+    "url": "https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/",
+    "status": 200,
+    "sha256": "6ecbbc7fe832979d850c4c1747119cb481519ba145d5aaca2adfb5c1c05db117",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/we-behave-like-ants/index.html",
+    "url": "https://jaredgoldberg.ca/writing/we-behave-like-ants/",
+    "status": 200,
+    "sha256": "57cd88828ad6692f4e2e83d529234a96e817d5dc28ab57281594408c78329448",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/we-behave-like-ants/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/what-do-the-wealthy/index.html",
+    "url": "https://jaredgoldberg.ca/writing/what-do-the-wealthy/",
+    "status": 200,
+    "sha256": "74871fe1d38bd4c76b0f95da42f058a802202fb9e9aafe0d388a48b77f725619",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/what-do-the-wealthy/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/what-does-it-all-mean/index.html",
+    "url": "https://jaredgoldberg.ca/writing/what-does-it-all-mean/",
+    "status": 200,
+    "sha256": "85cb1e06c3187cb09e44ea25dc0286d58b76502a5b74dddf4d897e0d6dea711c",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/what-does-it-all-mean/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/what-systems-literacy-looks-like-at-10/index.html",
+    "url": "https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/",
+    "status": 200,
+    "sha256": "971e6676ea298b58a0b0c27173c8d913f466e3aad4f5a6caed5ef30e48d86131",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+    "url": "https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/",
+    "status": 200,
+    "sha256": "2feb2dd184a7e6f2ab78b4446a1b7ed7d02c41e0ddf8f6528578ba075b3ff169",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "writing/why-roman-law-still-runs-the-world/index.html",
+    "url": "https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/",
+    "status": 200,
+    "sha256": "c0e660a7d1ac0f78ebc489f51e78502038ce77c547196cef5af999b9ddce4968",
+    "matchesSource": true,
+    "canonical": [
+      "https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/"
+    ],
+    "measurementIDs": []
+  },
+  {
+    "path": "robots.txt",
+    "url": "https://jaredgoldberg.ca/robots.txt",
+    "status": 200,
+    "sha256": "b5d30e0d1366bebebd4a3ebf6e30155cb7751bbcbeed7ce7623c1852f473664f",
+    "matchesSource": true,
+    "canonical": [],
+    "measurementIDs": []
+  },
+  {
+    "path": "sitemap.xml",
+    "url": "https://jaredgoldberg.ca/sitemap.xml",
+    "status": 200,
+    "sha256": "b67f44d45f6b3c8f8d92d5adb21d96fb716d9bfb12da620fd671b2fce923c823",
+    "matchesSource": true,
+    "canonical": [],
+    "measurementIDs": []
+  },
+  {
+    "path": "assets/js/wiki.js",
+    "url": "https://jaredgoldberg.ca/assets/js/wiki.js",
+    "status": 200,
+    "sha256": "6ccd7161233850b44144c0efe44411851dd9dffd1e06ffbc396f55fba7ce436a",
+    "matchesSource": true,
+    "canonical": [],
+    "measurementIDs": [
+      "G-ZRH4L4ENS0"
+    ]
+  },
+  {
+    "path": "assets/js/analytics-placeholders.js",
+    "url": "https://jaredgoldberg.ca/assets/js/analytics-placeholders.js",
+    "status": 200,
+    "sha256": "de972448e690968ed21b53b1737c2530269625dd4561f8413766d000aecfd43b",
+    "matchesSource": true,
+    "canonical": [],
+    "measurementIDs": [
+      "G-ZRH4L4ENS0"
+    ]
+  }
+]

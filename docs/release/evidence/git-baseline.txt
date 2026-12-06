@@ -1,0 +1,27 @@
+  content/essay-updates-september-2026                   08b59fe [origin/content/essay-updates-september-2026] content: publish Money Club maiden voyage essay
+  diagnostic/ios-physical-qa                             8003535 feat: add physical iOS archive diagnostics
+  feature/640x480-app                                    6212af3 fix: keep iOS archive rows mounted
+  feature/player-frame-navigation-desktop                942e7ca Add desktop frame and wheel navigation
+  feature/player-frame-navigation-mobile                 130271f Remove migrated 640 app
+  fix/exact-archive-restoration                          5c90b7b fix: preserve exact archive photo restoration
+  main                                                   142a22f docs: fix release hash list formatting
+  pixilation-app-main                                    91cc717 Document Phase 3 cutover state
+  project/seo-integration-09-2026                        c87b9b4 [origin/project/seo-integration-09-2026] seo: integrate updated essays into site architecture
+* redesign/JG-REDESIGN-01                                499729e [origin/redesign/JG-REDESIGN-01: ahead 1] build: replace historical Git reads with checksummed publication inventory
+  redesign/album-showcase-contact-sheet                  bf62284 Add solo and paired album feature rows
+  redesign/archive-navigation-labels                     a5a6fd8 Simplify archive navigation and album labels
+  refactor/year-windowed-archive                         a7536df refine: split mobile landscape controls
++ release/seo-integration-09-2026                        9751ebe (/Users/jaredgoldberg/Desktop/jaredgoldberg-ca-seo-release) [origin/refactor/year-windowed-archive: ahead 1] seo: integrate updated essays into site architecture
+  remotes/origin/HEAD                                    -> origin/refactor/year-windowed-archive
+  remotes/origin/content/essay-updates-september-2026    08b59fe content: publish Money Club maiden voyage essay
+  remotes/origin/feature/player-frame-navigation-desktop 942e7ca Add desktop frame and wheel navigation
+  remotes/origin/feature/player-frame-navigation-mobile  593f538 Document Phase 3 cutover state
+  remotes/origin/main                                    142a22f docs: fix release hash list formatting
+  remotes/origin/project/seo-integration-09-2026         c87b9b4 seo: integrate updated essays into site architecture
+  remotes/origin/redesign/JG-REDESIGN-01                 156aed8 docs: record 02D clean-checkout and contact validation
+  remotes/origin/redesign/album-showcase-contact-sheet   bf62284 Add solo and paired album feature rows
+  remotes/origin/redesign/archive-navigation-labels      a5a6fd8 Simplify archive navigation and album labels
+  remotes/origin/refactor/year-windowed-archive          5c90b7b fix: preserve exact archive photo restoration
+
+/Users/jaredgoldberg/Desktop/jaredgoldberg.ca              499729e [redesign/JG-REDESIGN-01]
+/Users/jaredgoldberg/Desktop/jaredgoldberg-ca-seo-release  9751ebe [release/seo-integration-09-2026]

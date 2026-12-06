@@ -1,0 +1,18 @@
+--- a/deploy/nginx/jaredgoldberg.ca.conf
++++ b/deploy/nginx/jaredgoldberg.ca.conf
+@@ -44,8 +44,13 @@
+     location = /essays/art.html { return 410; }
+     location = /essays/food { return 410; }
+     location ^~ /essays/food/ { return 410; }
+-    location = /photography { return 410; }
+-    location ^~ /photography/ { return 410; }
++    location = /photography { return 301 /photography/; }
++    location ^~ /photography/ { try_files $uri $uri/ =404; }
++
++    # Proposed external ownership redirect; drop query strings deliberately.
++    location = /money { return 301 https://the-money-club.org/money/; }
++    location = /money/ { return 301 https://the-money-club.org/money/; }
++    location = /money/index.html { return 301 https://the-money-club.org/money/; }
+     location = /media { return 410; }
+     location ^~ /media/ { return 410; }
+     location = /food { return 410; }

@@ -1,0 +1,23 @@
+# Editorial and release acceptance register
+
+Technical test success does not grant creative or release approval. Prior approved homepage, essay template, Field Guide composition, professional/China direction and numbered headings remain approved. This register supplements CREATIVE-ACCEPTANCE.md without changing earlier statuses.
+
+| Decision | Current status | Required before public release |
+|---|---|---|
+| About connective copy and narrative labels | Proposed, unchanged from 02B | Jared accepts or supplies revisions; see src/content/about.json and review/02B.md |
+| Maiden Voyage in Arc IV | Proposed, original project URL/hero confirmed | Explicit placement decision; no source/category rewrite |
+| New professional account presentation | Review candidate from 02C | Accept Loblaw/Walmart/Canadian Tire framing; original prose unchanged |
+| Professional-to-essay relationships | Source-supported proposals | Accept documented relationships, not inferred from test success |
+| Contact split composition | 02D review candidate | Accept composition for future form use |
+| Calendly-only launch | Recommended A; implemented as selectable mode | Explicit launch acceptance; original destination already authorized/preserved |
+| Contextual China photograph pairing | Contextual/client-unspecified; not a commission attribution | Accept context use, retain provenance; do not invent employer attribution |
+| About portrait | Existing original portrait; established source | No new image identity claim; retain accepted source |
+| Confirmed essay hero images | User-confirmed authoritative collection | Keep all 27 assignments and derivatives; no reassignment |
+| `/money/` migration | User instructed **plan a redirect** during 03A | Redirect proposal targets verified https://the-money-club.org/money/; activation still needs approval |
+| Analytics-off initial release | Explicit technical default, recommended pending verified integration | Owner accepts analytics-off OR authorizes a separately validated integration |
+| Photography public restoration | Procedure prepared, gallery technically preserved | Route activation approval, edge-rule review and device accessibility validation |
+| Internal-file exclusion | Candidate omits old root docs/deploy config | Confirm cleanup in production release plan; no original narrative retired |
+
+The local production artifact contains pending About prose, professional presentation and Maiden Voyage placement so it can be reviewed. These are **public release blockers**, not reasons to prevent protected staging review. Production removes review-only annotations from markup, while source records and this register retain their proposed status. That transformation does not imply editorial acceptance.
+
+Outstanding technical/operational blockers: verified full rollback snapshot, protected QA authorization/authentication/TLS tests, Cloudflare account configuration review, Search Console indexed-URL reconciliation, cross-browser/physical-device and manual assistive-technology checks, production root migration/route approval, and final release authorization. See RELEASE-CHECKLIST.md.

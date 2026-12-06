@@ -4,6 +4,7 @@ import {watch} from 'node:fs';
 import {resolve,extname,sep} from 'node:path';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
+if(process.env.BUILD_ENV&&process.env.BUILD_ENV!=='preview')throw new Error('Development server only accepts BUILD_ENV=preview');
 const root=new URL('..',import.meta.url).pathname;
 const output=resolve(root,'dist');
 const build=async()=>{const {stdout}=await promisify(execFile)(process.execPath,[resolve(root,'scripts/build.mjs')],{cwd:root});process.stdout.write(stdout);};

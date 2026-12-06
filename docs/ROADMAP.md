@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-02C, 2026-12-06. All four professional accounts now use the shared editorial template. Source prose, metadata, URLs and continuation links are preserved. The 27-essay collection and 02B proposal states remain intact. Review candidate committed for draft PR #1; no merge, deployment or infrastructure changes authorized.
+Status: JG-REDESIGN-03A, 2026-12-06. Release architecture and local staging/production candidates prepared. Protected staging activation remains HOLD pending authorization and infrastructure gates; no merge or deployment.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -62,7 +62,7 @@ Completed: existing Git/deployment/content audit; dedicated branch; frozen proto
 
 ## Architectural maintenance — historical Git objects
 
-The builder uses `git ls-tree 142a22f` to enumerate the publication baseline; a preservation test uses `git show 669dbfb:assets/js/photography-gallery.js` to verify recovered gallery behavior. Full-history clones are currently required, as documented in README. Future maintenance should replace historical-object reads with a reviewed, tracked baseline path manifest and a checksum of the curated gallery snapshot. Preserve provenance and verify identical output before removing the dependency. Do not rewrite history or change the frozen baseline to remove it during a design increment.
+Completed in 03A: tracked publication path/checksum inventory replaces historical Git reads, with recovered-gallery provenance retained and 438 preview files proven identical. Shallow/Git-free exports now build and run preservation tests. No history rewrite.
 
 ## Phase 2B — About and recovered Maiden Voyage
 
@@ -87,3 +87,12 @@ The builder uses `git ls-tree 142a22f` to enumerate the publication baseline; a 
 - Verified all 36 shared CTA routes, including the 27 essays, plus responsive contact layout and preview privacy barriers. Homepage contact copy remains unchanged.
 - Recorded the tracked infrastructure findings and separately authorized future implementation requirements in CONTACT-WORKFLOW.md. Candidate, validation and screenshots: review/02D.md.
 - Outstanding: creative review and authorization/selection of a secure mail handler before any live form or production release. Earlier pending editorial proposals remain pending.
+
+
+## Phase 3A — Release architecture and staging preparation
+
+- Reconciled remote default/main and read-only origin checksums, Nginx, public DNS/TLS, analytics and backup state. All 43 public HTTP audits match source; all 62 origin files represented in main match it. The owner requested a planned external redirect for the additional /money/ hub.
+- Added isolated preview/staging/production settings, Calendly-only launch mode, public output allowlisting, original metadata restoration, unique sitemap/canonicals and legacy fragment compatibility. No endpoint or analytics activation.
+- Added release integrity/link/security/browser checks, a deterministic local package and Git-free build verification. Patched the existing Sharp development dependency without regenerating images.
+- Prepared nine release documents and unapplied QA/production-route proposals. Pending creative decisions are explicit. No infrastructure activation, merge or production deployment is authorized.
+- Next: approve protected QA infrastructure, verify authentication/TLS and full rollback, then complete cross-browser/device/editorial gates. See release/RELEASE-CHECKLIST.md.

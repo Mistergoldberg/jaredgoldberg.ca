@@ -1,6 +1,8 @@
 import {readFile,writeFile,mkdir,rm,cp,access,open} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
 import {createHash} from 'node:crypto';
+import {buildConfig} from './build-config.mjs';
+import {finalizeRelease} from './release-artifact.mjs';
 import {imageManifest} from '../src/content/editorial-images.mjs';
 import {fieldGuidePage,forewordPage,guide,essayEntry} from '../src/components/field-guide.mjs';
 import {contactPage} from '../src/components/contact.mjs';
@@ -10,20 +12,21 @@ import {page,projectGrid,essayGrid,essayCard,contact} from '../src/components/ed
 import {essayPage,addLegacyEssayHero} from '../src/components/essay.mjs';
 import {writing,navigation} from '../src/content/editorial.mjs';
 const root=resolve(new URL('..',import.meta.url).pathname);
-export const output=resolve(root,'dist');
+const config=buildConfig();
+export const output=resolve(root,config.output);
 const read=p=>readFile(resolve(root,p),'utf8');
 async function put(path,text){const target=resolve(output,path);await mkdir(dirname(target),{recursive:true});await writeFile(target,text);}
 function restrictIndexing(html){return html.replace(/<meta\s+name=["']robots["'][^>]*>/gi,'').replace(/<head>/i,'<head><meta name="robots" content="noindex, nofollow">');}
 export async function build(){
-  if(process.env.BUILD_ENV && process.env.BUILD_ENV!=='preview')throw new Error('Phase 1 supports preview builds only. Production packaging requires a reviewed release implementation.');
   const lockPath=resolve(root,'.build.lock');
   let lock;
   try{lock=await open(lockPath,'wx');}catch{throw new Error('Another build is running. Wait for it to finish; remove .build.lock only after a crashed build.');}
   try{
+  if(config.environment!=='preview'){await rm(resolve(output,'../artifact-manifest.json'),{force:true});await rm(resolve(output,'../seo-report.json'),{force:true});}
   await rm(output,{recursive:true,force:true});await mkdir(output,{recursive:true});
   // Copy the known static site, not repository files, secrets, or deployment configuration.
   const baseline=JSON.parse(await read('src/content/publication-baseline.json'));
-  for(const file of baseline.files)if(createHash('sha256').update(await readFile(resolve(root,file.path))).digest('hex')!==file.sha256)throw new Error('Publication baseline changed: '+file.path);
+  for(const file of [...baseline.files,...baseline.referenceAssets])if(createHash('sha256').update(await readFile(resolve(root,file.path))).digest('hex')!==file.sha256)throw new Error('Publication baseline changed: '+file.path);
   const published=baseline.files.map(file=>file.path);
   for(const file of published){await mkdir(dirname(resolve(output,file)),{recursive:true});await cp(resolve(root,file),resolve(output,file));if(file.endsWith('.html'))await put(file,restrictIndexing(await read(file)));}
   await cp(resolve(root,'assets/landing-prototype'),resolve(output,'assets/landing-prototype'),{recursive:true});
@@ -49,7 +52,7 @@ export async function build(){
   }
   await put('writing/index.html',fieldGuidePage());
   await put('writing/foreword/index.html',forewordPage(await read('writing/index.html')));
-  await put('contact/index.html',contactPage(await read('contact/index.html')));
+  await put('contact/index.html',contactPage(await read('contact/index.html'),{mode:config.contact}));
   await put('assets/js/contact.js',await read('src/scripts/contact.js'));
   await put('about/index.html',aboutPage(await read('about/index.html')));
   const aboutAssets=JSON.parse(await read('src/content/about-assets.json'));
@@ -88,7 +91,8 @@ export async function build(){
   }
   await put('robots.txt','User-agent: *\nDisallow: /\n');
   await put('preview.json',JSON.stringify({project:'JG-REDESIGN-01',environment:'preview',productionReady:false,photographyAvailable:true},null,2));
-  console.log('Built JG-REDESIGN-01 preview in dist/ (production sources unchanged).');
+  if(config.environment!=='preview')await finalizeRelease({root,output,config});
+  console.log(`Built ${config.environment} in ${config.output}/ (production sources unchanged).`);
   }finally{await lock.close();await rm(lockPath,{force:true});}
 }
 if(process.argv[1]===new URL(import.meta.url).pathname)await build();

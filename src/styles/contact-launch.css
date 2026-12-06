@@ -1,0 +1,4 @@
+/* Release-only spacing for the Calendly-only configuration; prototype stays unchanged. */
+.contact-launch h2 { margin-bottom: 1rem; }
+.contact-launch > p { margin-bottom: 1.5rem; line-height: 1.65; }
+.contact-launch .booking-privacy { margin-top: 1rem; }

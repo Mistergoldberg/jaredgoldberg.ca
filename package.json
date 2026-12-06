@@ -22,10 +22,17 @@
     "test:about": "node scripts/verify-about.mjs",
     "assets:about": "node scripts/import-about-portrait.mjs",
     "test:professional": "node scripts/verify-professional.mjs",
-    "test:contact": "node scripts/verify-contact.mjs"
+    "test:contact": "node scripts/verify-contact.mjs",
+    "build:staging": "BUILD_ENV=staging node scripts/build.mjs",
+    "build:production": "BUILD_ENV=production node scripts/build.mjs",
+    "test:release": "node --test tests/release.test.mjs",
+    "audit:release": "python3 scripts/audit-release.py",
+    "test:release:browser": "node scripts/verify-release-browser.mjs",
+    "package:production": "python3 scripts/package-release.py production",
+    "package:staging": "python3 scripts/package-release.py staging"
   },
   "devDependencies": {
     "playwright": "1.63.0",
-    "sharp": "0.34.2"
+    "sharp": "0.35.6"
   }
 }

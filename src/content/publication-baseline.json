@@ -239,5 +239,47 @@
     "historicalCommit": "669dbfb",
     "path": "src/legacy/photography-gallery.js",
     "sha256": "2fa47ec4391c8b8175985263edfd196c51bf9f37b87086d78ec504e437c6f27a"
-  }
+  },
+  "referenceAssets": [
+    {
+      "path": "assets/landing-prototype/photography.webp",
+      "sha256": "5dcbfe05d34c86f02994fea2e0dd0cf4f4963c9bb13b3c62be770898a46d3ba1"
+    },
+    {
+      "path": "assets/landing-prototype/raleway.woff2",
+      "sha256": "10f1a0ef3f3497901c1c3e9987d0cb97d092a6ce1ff45669a1aed503cf67e6ef"
+    },
+    {
+      "path": "assets/landing-prototype/field-guide-work.webp",
+      "sha256": "b30c8491e16ffa42a3563905bcb3359412ada97f0e33bebdd7f672210ea2dc2f"
+    },
+    {
+      "path": "assets/landing-prototype/the-money-club.webp",
+      "sha256": "b194b07311f5b0bdd8ad4b20625c15ae3b3cdebe506b880981b03e442c33134f"
+    },
+    {
+      "path": "assets/landing-prototype/field-guide-education.webp",
+      "sha256": "3cf0c93f88bd01af4cb196923f16021a51d9126e9d2b5331696b3dd1da5ec1b4"
+    },
+    {
+      "path": "assets/landing-prototype/duchamped-fountain.webp",
+      "sha256": "56874ea683b2b1ea026695392c61a9612cb73866f593ada17d3f0d657b4f40fa"
+    },
+    {
+      "path": "assets/landing-prototype/picarty.jpg",
+      "sha256": "6f5df92c05e24c0c5edda997946eb076609492d5e3698c2377fae578ceb9bbc7"
+    },
+    {
+      "path": "assets/landing-prototype/duchamped.webp",
+      "sha256": "ec32601b3bd6d530f9dd53f6b146c538f25704b8f0e186292f5ac752291e9b80"
+    },
+    {
+      "path": "assets/landing-prototype/jared-goldberg.webp",
+      "sha256": "8b47b7ca739e40237de993abb31091d713f7d3e60c2223a87c072320a30e587a"
+    },
+    {
+      "path": "assets/landing-prototype/field-guide-incentives.webp",
+      "sha256": "458c5f84a37ee59b76ef1d35157ebe0657681fababccc360884656bed4e81850"
+    }
+  ]
 }
