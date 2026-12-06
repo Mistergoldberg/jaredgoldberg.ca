@@ -1,0 +1,77 @@
+{
+  "batch": "02-foundations",
+  "results": [
+    {
+      "slug": "what-do-the-wealthy",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 8,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "baseball-bats",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "medium-is-the-message",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 11,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "we-behave-like-ants",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 7,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "what-does-it-all-mean",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    }
+  ],
+  "browserErrors": [],
+  "externalLinks": []
+}

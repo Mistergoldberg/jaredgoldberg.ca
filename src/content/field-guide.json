@@ -226,7 +226,7 @@
       "imageId": "hero-what-do-the-wealthy",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -269,7 +269,7 @@
       "imageId": "hero-baseball-bats",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -313,7 +313,7 @@
       "imageId": "hero-medium-is-the-message",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -357,7 +357,7 @@
       "imageId": "hero-we-behave-like-ants",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true
@@ -401,7 +401,7 @@
       "imageId": "hero-what-does-it-all-mean",
       "editorialCategory": null,
       "migrationReadiness": {
-        "template": "pending",
+        "template": "passed",
         "completeSource": true,
         "hasContinuation": true,
         "dateAvailable": true

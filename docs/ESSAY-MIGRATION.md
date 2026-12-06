@@ -2,15 +2,15 @@
 
 Baseline: a53bf24. All original source files, dates, metadata, citations, section IDs and published URLs are preserved. Generated output alone adopts the accepted essay template.
 
-6 passed; 20 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
+11 passed; 15 outstanding. Maiden Voyage remains unmatched and outside this 26-essay migration.
 
 | Essay | Batch | Status | Source structures | Evidence / outstanding reason |
 |---|---|---|---|---|
-| [What Do the Wealthy, the Sun, and Popular Kids Have in Common?](https://jaredgoldberg.ca/writing/what-do-the-wealthy/) | 02-foundations | pending | 8 h2, 3 ul | Awaiting batch preservation and browser validation |
-| [Baseball Bats and Dominance Hierarchies](https://jaredgoldberg.ca/writing/baseball-bats/) | 02-foundations | pending | 6 h2, 2 ul | Awaiting batch preservation and browser validation |
-| [Why the Medium Is the Message](https://jaredgoldberg.ca/writing/medium-is-the-message/) | 02-foundations | pending | 11 h2, 2 ul | Awaiting batch preservation and browser validation |
-| [We Behave Like Ants: Feedback Loops and Collective Failure](https://jaredgoldberg.ca/writing/we-behave-like-ants/) | 02-foundations | pending | 7 h2, 2 ul | Awaiting batch preservation and browser validation |
-| [What Does It All Mean?](https://jaredgoldberg.ca/writing/what-does-it-all-mean/) | 02-foundations | pending | 6 h2 | Awaiting batch preservation and browser validation |
+| [What Do the Wealthy, the Sun, and Popular Kids Have in Common?](https://jaredgoldberg.ca/writing/what-do-the-wealthy/) | 02-foundations | passed | 8 h2, 3 ul | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
+| [Baseball Bats and Dominance Hierarchies](https://jaredgoldberg.ca/writing/baseball-bats/) | 02-foundations | passed | 6 h2, 2 ul | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
+| [Why the Medium Is the Message](https://jaredgoldberg.ca/writing/medium-is-the-message/) | 02-foundations | passed | 11 h2, 2 ul | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
+| [We Behave Like Ants: Feedback Loops and Collective Failure](https://jaredgoldberg.ca/writing/we-behave-like-ants/) | 02-foundations | passed | 7 h2, 2 ul | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
+| [What Does It All Mean?](https://jaredgoldberg.ca/writing/what-does-it-all-mean/) | 02-foundations | passed | 6 h2 | [Validation](../docs/audit/essay-batch-02-foundations-02a.json) |
 | [If Luck Is Structural, What Do We Teach Our Kids?](https://jaredgoldberg.ca/writing/if-luck-is-structural/) | 00-accepted | passed-01D | 7 h2 | Accepted template baseline |
 | [Civic Design Failure: Why We Teach Money Too Late](https://jaredgoldberg.ca/writing/civic-design-failure/) | 03-civic-and-obligation | pending | 6 h2, 1 ul | Awaiting batch preservation and browser validation |
 | [Compounding Bad Luck Is Expensive for You Too](https://jaredgoldberg.ca/writing/compounding-bad-luck/) | 03-civic-and-obligation | pending | 6 h2 | Awaiting batch preservation and browser validation |

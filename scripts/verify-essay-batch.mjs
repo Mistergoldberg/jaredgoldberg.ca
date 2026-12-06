@@ -33,9 +33,9 @@ try{
    if(state.bodyHeads.some(h=>h.level===3)){const sub=page.locator('.essay-subsections a').first();const target=await sub.getAttribute('href');await sub.focus();await page.keyboard.press('Enter');assert.equal(new URL(page.url()).hash,target);}
    await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
    // Representative structures, plus a long plain-heading platform essay.
-   if(migration.batches[0].slugs.includes(slug)||slug==='the-money-club-as-a-deployable-education-system'){
+   if(migration.batches[0].slugs.includes(slug)||['the-money-club-as-a-deployable-education-system','medium-is-the-message','learning-labs-what-education-becomes-after-ai'].includes(slug)){
     const device=width===390?'mobile':'desktop';await page.screenshot({path:`${screenshots}/${slug}-${device}-top.png`});
-    const selector=slug==='what-systems-literacy-looks-like-at-10'?'.essay-body h3':slug==='schools-built-for-a-different-economy'?'.essay-body cite':slug==='dignity-is-a-systems-output'?'.essay-body a[href^="https"]':'.essay-body h2';
+    const selector=['medium-is-the-message','learning-labs-what-education-becomes-after-ai'].includes(slug)?'.essay-body ul':slug==='what-systems-literacy-looks-like-at-10'?'.essay-body h3':slug==='schools-built-for-a-different-economy'?'.essay-body cite':slug==='dignity-is-a-systems-output'?'.essay-body a[href^="https"]':'.essay-body h2';
     await page.locator(selector).first().evaluate(el=>scrollTo({top:scrollY+el.getBoundingClientRect().top-24,behavior:'instant'}));
     await page.screenshot({path:`${screenshots}/${slug}-${device}-reading.png`});
    }

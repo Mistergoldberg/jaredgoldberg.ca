@@ -7,7 +7,12 @@
     "what-systems-literacy-looks-like-at-10",
     "schools-built-for-a-different-economy",
     "building-infrastructure",
-    "dignity-is-a-systems-output"
+    "dignity-is-a-systems-output",
+    "what-do-the-wealthy",
+    "baseball-bats",
+    "medium-is-the-message",
+    "we-behave-like-ants",
+    "what-does-it-all-mean"
   ],
   "batches": [
     {
@@ -68,8 +73,8 @@
       "source": "writing/what-do-the-wealthy/index.html",
       "sourceSHA256": "74871fe1d38bd4c76b0f95da42f058a802202fb9e9aafe0d388a48b77f725619",
       "batch": "02-foundations",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 8,
         "h3": 0,
@@ -98,7 +103,8 @@
         "section-9"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-02-foundations-02a.json"
     },
     {
       "slug": "baseball-bats",
@@ -106,8 +112,8 @@
       "source": "writing/baseball-bats/index.html",
       "sourceSHA256": "de8768c602910cebb7d7dc69b9786e5eb5e8f8e5a76756c4c42389348f4d0c1d",
       "batch": "02-foundations",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 6,
         "h3": 0,
@@ -134,7 +140,8 @@
         "section-7"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-02-foundations-02a.json"
     },
     {
       "slug": "medium-is-the-message",
@@ -142,8 +149,8 @@
       "source": "writing/medium-is-the-message/index.html",
       "sourceSHA256": "ab0e35e4afaa9cf5e1711bd26ce7579b58ebe0bb76f8aa9e05a993c05ffc6034",
       "batch": "02-foundations",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 11,
         "h3": 0,
@@ -175,7 +182,8 @@
         "section-11"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-02-foundations-02a.json"
     },
     {
       "slug": "we-behave-like-ants",
@@ -183,8 +191,8 @@
       "source": "writing/we-behave-like-ants/index.html",
       "sourceSHA256": "57cd88828ad6692f4e2e83d529234a96e817d5dc28ab57281594408c78329448",
       "batch": "02-foundations",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 7,
         "h3": 0,
@@ -212,7 +220,8 @@
         "section-8"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-02-foundations-02a.json"
     },
     {
       "slug": "what-does-it-all-mean",
@@ -220,8 +229,8 @@
       "source": "writing/what-does-it-all-mean/index.html",
       "sourceSHA256": "85cb1e06c3187cb09e44ea25dc0286d58b76502a5b74dddf4d897e0d6dea711c",
       "batch": "02-foundations",
-      "status": "pending",
-      "reason": "Awaiting batch preservation and browser validation",
+      "status": "passed",
+      "reason": "Source/body/metadata preservation and desktop/mobile browser checks passed",
       "structure": {
         "h2": 6,
         "h3": 0,
@@ -248,7 +257,8 @@
         "section-7"
       ],
       "bodyLinks": [],
-      "notes": []
+      "notes": [],
+      "validation": "docs/audit/essay-batch-02-foundations-02a.json"
     },
     {
       "slug": "if-luck-is-structural",

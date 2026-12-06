@@ -81,3 +81,7 @@
   .editorial .essay-aside .essay-subsections a { font-size:var(--jg-type-caption); }
   .editorial .essay-body h3[id] { scroll-margin-block-start:var(--jg-space-6); }
 }
+@layer jg-components {
+  /* List text needs the same long-word wrapping as paragraphs at enlarged sizes. */
+  .editorial .essay-body li { overflow-wrap:anywhere; }
+}
