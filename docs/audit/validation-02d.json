@@ -1,0 +1,202 @@
+{
+  "baseline": "7964eda",
+  "unchangedGeneratedPages": [
+    {
+      "path": "index.html",
+      "baseline": "7f75af9f8f5b56482f02f785343c409c9e55faa313d9f5690fcaaec88886739f",
+      "candidate": "7f75af9f8f5b56482f02f785343c409c9e55faa313d9f5690fcaaec88886739f"
+    },
+    {
+      "path": "about/index.html",
+      "baseline": "ff1a732e8db38fe4b25f4212ac0e503b131395eb63f5f930daaadd181af4497f",
+      "candidate": "ff1a732e8db38fe4b25f4212ac0e503b131395eb63f5f930daaadd181af4497f"
+    },
+    {
+      "path": "writing/index.html",
+      "baseline": "e245e0a407c4b122e9952067b88ec3189b8d473bce4934547480be2abd295b9a",
+      "candidate": "e245e0a407c4b122e9952067b88ec3189b8d473bce4934547480be2abd295b9a"
+    },
+    {
+      "path": "writing/foreword/index.html",
+      "baseline": "deb9c89f0e0c6bf5b0d645412e50db7dac6e93dd52b64de01ffd45f51f549a24",
+      "candidate": "deb9c89f0e0c6bf5b0d645412e50db7dac6e93dd52b64de01ffd45f51f549a24"
+    },
+    {
+      "path": "work/index.html",
+      "baseline": "bdf5738c106bf0460cfce49c924e43fd3c4b03eea0f30c71d14500516ecc0564",
+      "candidate": "bdf5738c106bf0460cfce49c924e43fd3c4b03eea0f30c71d14500516ecc0564"
+    },
+    {
+      "path": "writing/what-do-the-wealthy/index.html",
+      "baseline": "afbcf0f3f8918e93842a2c2120ee33caf17a40aff4e1253c580944080ea3bf83",
+      "candidate": "afbcf0f3f8918e93842a2c2120ee33caf17a40aff4e1253c580944080ea3bf83"
+    },
+    {
+      "path": "writing/baseball-bats/index.html",
+      "baseline": "cf5532586ecbe9b8da12a88f8b7eada6ab11b21cf775060e15506a72a2092131",
+      "candidate": "cf5532586ecbe9b8da12a88f8b7eada6ab11b21cf775060e15506a72a2092131"
+    },
+    {
+      "path": "writing/medium-is-the-message/index.html",
+      "baseline": "d1bbe7c27c51c5d33a64ccf2949b7ddf2276a3efda103a289da7a7e2808cc130",
+      "candidate": "d1bbe7c27c51c5d33a64ccf2949b7ddf2276a3efda103a289da7a7e2808cc130"
+    },
+    {
+      "path": "writing/we-behave-like-ants/index.html",
+      "baseline": "0183db9df8e20a237c359070139da4a410f974a0f09ea80f3bf530d29b82e703",
+      "candidate": "0183db9df8e20a237c359070139da4a410f974a0f09ea80f3bf530d29b82e703"
+    },
+    {
+      "path": "writing/what-does-it-all-mean/index.html",
+      "baseline": "a19d5b157641030a035b6a208304523f171f1503a85f2c5f64a7c2901584e933",
+      "candidate": "a19d5b157641030a035b6a208304523f171f1503a85f2c5f64a7c2901584e933"
+    },
+    {
+      "path": "writing/if-luck-is-structural/index.html",
+      "baseline": "c77d1a0eff60499a1ad7e698e41da788751ec89584aa52a28ba42a86aa66ce77",
+      "candidate": "c77d1a0eff60499a1ad7e698e41da788751ec89584aa52a28ba42a86aa66ce77"
+    },
+    {
+      "path": "writing/civic-design-failure/index.html",
+      "baseline": "839defb637908f03facd61d06ec3d21396ad315f186bff471ee6482f04c9f1a2",
+      "candidate": "839defb637908f03facd61d06ec3d21396ad315f186bff471ee6482f04c9f1a2"
+    },
+    {
+      "path": "writing/compounding-bad-luck/index.html",
+      "baseline": "9d7b9025d6007b0780c43ce16ef4c1567088661012d72e66f99eb20ec1bdf4f1",
+      "candidate": "9d7b9025d6007b0780c43ce16ef4c1567088661012d72e66f99eb20ec1bdf4f1"
+    },
+    {
+      "path": "writing/real-systems-incentives/index.html",
+      "baseline": "65b137cd85c10a69966e8c3a9a0cb2aa92a2197c45bf13d3b4b3464dbeb4eecf",
+      "candidate": "65b137cd85c10a69966e8c3a9a0cb2aa92a2197c45bf13d3b4b3464dbeb4eecf"
+    },
+    {
+      "path": "writing/building-infrastructure/index.html",
+      "baseline": "963c6bf27975b4dbc58d33b2fbd38835d1db12b97625c008fd31b994377a7f9d",
+      "candidate": "963c6bf27975b4dbc58d33b2fbd38835d1db12b97625c008fd31b994377a7f9d"
+    },
+    {
+      "path": "writing/the-misaligned-compass/index.html",
+      "baseline": "cef748997fe4e3f93d4bafb792099473dba9efec38f0d9e6ce283287e827a184",
+      "candidate": "cef748997fe4e3f93d4bafb792099473dba9efec38f0d9e6ce283287e827a184"
+    },
+    {
+      "path": "writing/debt-slavery-treasury/index.html",
+      "baseline": "8a322fc7a083b29e2aa8fcbc6027e779749c62b31f170985a59c35fb22d7bd28",
+      "candidate": "8a322fc7a083b29e2aa8fcbc6027e779749c62b31f170985a59c35fb22d7bd28"
+    },
+    {
+      "path": "writing/why-roman-law-still-runs-the-world/index.html",
+      "baseline": "5adbb1026c30096f7bcbeabf0f267a96b3c2cf8d4e5151bcff89f89bdf1d10e2",
+      "candidate": "5adbb1026c30096f7bcbeabf0f267a96b3c2cf8d4e5151bcff89f89bdf1d10e2"
+    },
+    {
+      "path": "writing/ai-is-not-about-us/index.html",
+      "baseline": "c93c52bc86c2aac2d11b5f8912d0544e87f1fe3fe56b6c400c92821a1b175be0",
+      "candidate": "c93c52bc86c2aac2d11b5f8912d0544e87f1fe3fe56b6c400c92821a1b175be0"
+    },
+    {
+      "path": "writing/schools-built-for-a-different-economy/index.html",
+      "baseline": "f046871ed37394632b4251fb8bea1ce7861c0c677465315297ffd638f6ecceec",
+      "candidate": "f046871ed37394632b4251fb8bea1ce7861c0c677465315297ffd638f6ecceec"
+    },
+    {
+      "path": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+      "baseline": "b297c5da7300d7fbef41d946ca8a234cbe62f1633de0c90b139be8d63926f7cd",
+      "candidate": "b297c5da7300d7fbef41d946ca8a234cbe62f1633de0c90b139be8d63926f7cd"
+    },
+    {
+      "path": "writing/what-systems-literacy-looks-like-at-10/index.html",
+      "baseline": "bac31d9e7d4621ffe107f9382fd3aa7f739c461181cd3f90ca372624d2ab5181",
+      "candidate": "bac31d9e7d4621ffe107f9382fd3aa7f739c461181cd3f90ca372624d2ab5181"
+    },
+    {
+      "path": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+      "baseline": "7dceb3c353bd7b2056d5251edac1f323cc83dd036a9f78ed7f9a1b2c9227d000",
+      "candidate": "7dceb3c353bd7b2056d5251edac1f323cc83dd036a9f78ed7f9a1b2c9227d000"
+    },
+    {
+      "path": "writing/run-the-loop-early/index.html",
+      "baseline": "c71cb2df6c82a1b3ecff60e34bbe77ad7a607ce8231d6677d0051160f893205b",
+      "candidate": "c71cb2df6c82a1b3ecff60e34bbe77ad7a607ce8231d6677d0051160f893205b"
+    },
+    {
+      "path": "writing/the-maker-market-is-not-a-presentation/index.html",
+      "baseline": "c0711a0f12b70f47cba25f70e4d2065690bda5c93358f5b7d727086c283e2344",
+      "candidate": "c0711a0f12b70f47cba25f70e4d2065690bda5c93358f5b7d727086c283e2344"
+    },
+    {
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "baseline": "509c2e80d4f660876575bbf44420c6a4a46d2a14ab23eb17db08b552d7cd2897",
+      "candidate": "509c2e80d4f660876575bbf44420c6a4a46d2a14ab23eb17db08b552d7cd2897"
+    },
+    {
+      "path": "writing/the-money-club-as-a-deployable-education-system/index.html",
+      "baseline": "a98c059177971061775f6f11deeef108eff091c11c03741cd575fdab6ed6bbcd",
+      "candidate": "a98c059177971061775f6f11deeef108eff091c11c03741cd575fdab6ed6bbcd"
+    },
+    {
+      "path": "writing/from-friction-to-first-test/index.html",
+      "baseline": "5699304b94de8c103e8d7d67f26929d21c44c6a4a7ab5bc715663b21e281568e",
+      "candidate": "5699304b94de8c103e8d7d67f26929d21c44c6a4a7ab5bc715663b21e281568e"
+    },
+    {
+      "path": "writing/shopify-for-youth-programs/index.html",
+      "baseline": "fe937ced01005a1d44aec335d5fa5001eb9434d989a6b9ed288f79a1988b355c",
+      "candidate": "fe937ced01005a1d44aec335d5fa5001eb9434d989a6b9ed288f79a1988b355c"
+    },
+    {
+      "path": "writing/closed-loops-why-communities-leak-value/index.html",
+      "baseline": "f6b97759fcc35c6508df28a097f0a5ee4024f778f2d5b5e0e2c8368a19b07029",
+      "candidate": "f6b97759fcc35c6508df28a097f0a5ee4024f778f2d5b5e0e2c8368a19b07029"
+    },
+    {
+      "path": "writing/the-future-of-work-is-a-design-problem/index.html",
+      "baseline": "f71e01b5d11e1e0ecc85b2bedc753ccda5daddfd9382df6086788f435d6383ca",
+      "candidate": "f71e01b5d11e1e0ecc85b2bedc753ccda5daddfd9382df6086788f435d6383ca"
+    },
+    {
+      "path": "writing/dignity-is-a-systems-output/index.html",
+      "baseline": "32c2ceb1a6e96e77a727b959601f3c8ec895c8cf06fad336b8f47c915e6b0246",
+      "candidate": "32c2ceb1a6e96e77a727b959601f3c8ec895c8cf06fad336b8f47c915e6b0246"
+    },
+    {
+      "path": "work/china.html",
+      "baseline": "d119ab1632bca7d27f82d693f82b452c3bdcf67583b13e4169635397c6b70ec2",
+      "candidate": "d119ab1632bca7d27f82d693f82b452c3bdcf67583b13e4169635397c6b70ec2"
+    },
+    {
+      "path": "work/loblaw.html",
+      "baseline": "911c39810146c855b5b4ee8c119e2d0a040b2afa357cf527421ab2317ce79a50",
+      "candidate": "911c39810146c855b5b4ee8c119e2d0a040b2afa357cf527421ab2317ce79a50"
+    },
+    {
+      "path": "work/walmart.html",
+      "baseline": "9553739585664ced6740a13dc7caa864733fd3c2ff84ad909785d284d626ac83",
+      "candidate": "9553739585664ced6740a13dc7caa864733fd3c2ff84ad909785d284d626ac83"
+    },
+    {
+      "path": "work/canadian-tire.html",
+      "baseline": "9890594a616f45eb59ce07309cf5d3450e4eed571169e268012462fdd72467d3",
+      "candidate": "9890594a616f45eb59ce07309cf5d3450e4eed571169e268012462fdd72467d3"
+    }
+  ],
+  "implementation": "401ee58cc39044d6e944378a53d4adbbdc70bb1c",
+  "cleanFullHistoryCheckout": true,
+  "buildPassed": true,
+  "preservationTestsPassed": 24,
+  "nodeModulesRequiredForBuild": false,
+  "synologyDriveRequired": false,
+  "cleanContactOutputMatches": true,
+  "layoutChecksPassed": 77,
+  "sharedCTANavigationsPassed": 36,
+  "essayBrowserPagesPassed": 27,
+  "professionalViewportChecksPassed": 12,
+  "aboutBrowserSuitePassed": true,
+  "contactBrowserSuitePassed": true,
+  "submissionRequests": 0,
+  "realEmailSent": false,
+  "manualScreenReaderTest": false,
+  "productionDeployment": false
+}
