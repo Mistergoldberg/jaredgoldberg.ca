@@ -1,5 +1,12 @@
 # Changelog
 
+## JG-REDESIGN-01 · Public review preparation · 2026-12-05
+
+- Verified a clean-checkout build, nine preservation tests, and Chrome checks across seven viewport widths; recorded results and refreshed review captures.
+- Fixed a browser-test race by waiting for series disclosures to open after navigation.
+- Reviewed tracked files and branch history for credentials, private materials, and sensitive configuration; documented the checksum-only scanner false positive.
+- Added full-history clone instructions and direct links to source, design documentation, screenshots, and validation evidence. Draft review targets `main`, the redesign baseline; production release remains HOLD.
+
 ## JG-REDESIGN-01B · Field Guide review candidate · 2026-12-05
 
 - Added illustrated Field Guide, complete theme-filterable archive and preserved five-arc reading paths.

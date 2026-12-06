@@ -6,6 +6,17 @@ An evolutionary redesign of Jared Goldberg’s editorial and creative hub. The m
 
 Requires Node 22+ (verified with 24.12.0) and Git. All runtime assets are tracked; the original photography and LinkedIn working folders are not needed to build. The build uses Node built-ins; no install is needed to preview.
 
+Clone the review branch with its history (the builder and preservation tests reference historical Git objects; do not use a shallow clone):
+
+```sh
+git clone --branch redesign/JG-REDESIGN-01 https://github.com/Mistergoldberg/jaredgoldberg.ca.git
+cd jaredgoldberg.ca
+npm run build
+npm test
+```
+
+Then start the preview:
+
 ```sh
 npm run dev
 # http://127.0.0.1:4173/
@@ -28,6 +39,8 @@ npm run audit:editorial # structured essay/arc index (Python 3 standard library)
 ```
 
 Browser tests write screenshots and results into `docs/`. No browser is downloaded by the build. `PREVIEW_URL` can point tests to a different local preview port.
+
+For independent review, start with [the review guide and desktop/mobile captures](docs/review/01B.md), [design system](docs/DESIGN-SYSTEM.md), and [public-review verification record](docs/audit/public-review-2026-12-05.json). Landing composition is in `scripts/build.mjs`, shared components in `src/components/editorial.mjs`, and the essay template in `src/components/essay.mjs`. Styles live in `src/styles/`; fonts and required images are tracked under `assets/`.
 
 ## Architecture
 
