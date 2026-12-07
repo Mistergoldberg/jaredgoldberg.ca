@@ -5,6 +5,7 @@ import {buildConfig} from './build-config.mjs';
 import {finalizeRelease} from './release-artifact.mjs';
 import {imageManifest} from '../src/content/editorial-images.mjs';
 import {fieldGuidePage,forewordPage,guide,essayEntry} from '../src/components/field-guide.mjs';
+import {photographyPage} from '../src/components/photography.mjs';
 import {contactPage} from '../src/components/contact.mjs';
 import {aboutPage} from '../src/components/about.mjs';
 import {professionalIndex,professionalCase,professional} from '../src/components/professional.mjs';
@@ -67,18 +68,17 @@ export async function build(){
   await cp(resolve(root,'assets/field-guide'),resolve(output,'assets/field-guide'),{recursive:true});
   // Curated, tracked gallery bundle; no dependency on the original untracked workspace.
   const galleryAssets=JSON.parse(await read('src/content/photography-assets.json'));
-  for(const file of galleryAssets.files){
+  const galleryAdditions=JSON.parse(await read('src/content/photography-high-resolution.json'));
+  for(const file of [...galleryAssets.files,...galleryAdditions.files]){
     const bytes=await readFile(resolve(root,file.asset));
     if(createHash('sha256').update(bytes).digest('hex')!==file.sha256)throw new Error('Gallery asset checksum changed: '+file.asset);
     await put(file.output.slice(1),bytes);
   }
-  let gallery=restrictIndexing(await read('src/legacy/photography/index.html'));
-  for(const [original,derivative] of Object.entries(galleryAssets.fallbacks))gallery=gallery.replaceAll(original,derivative);
-  gallery=gallery.replace(/<nav class="menu-panel__nav"[\s\S]*?<\/nav>/,`<nav class="menu-panel__nav" aria-label="Primary"><ul class="menu-panel__links">${[{label:'Home',href:'/'},...navigation].map(n=>`<li><a class="menu-panel__link" href="${n.href}"><span class="menu-panel__text">${n.label}</span></a></li>`).join('')}</ul></nav>`);
-  gallery=gallery.replace('site-header__inner--no-brand">','site-header__inner--no-brand"><a class="portfolio-home" href="/">jaredgoldberg.ca</a>').replace('</head>','<link rel="stylesheet" href="/assets/css/photography-navigation.css"></head>');
+  const gallery=photographyPage(restrictIndexing(await read('src/legacy/photography/index.html')),galleryAssets,galleryAdditions);
   await put('photography/index.html',gallery);
   await put('assets/css/photography-navigation.css',await read('src/styles/photography-navigation.css'));
   await put('assets/js/photography-gallery.js',await read('src/legacy/photography-gallery.js'));
+  for(const name of ['photography-stage','photography-navigation'])await put(`assets/js/${name}.js`,await read(`src/legacy/${name}.js`));
   // Review-only asset contact sheets. Never linked from product navigation.
   await cp(resolve(root,'docs/review/image-library'),resolve(output,'review/images'),{recursive:true});
   await put('review/images/index.html',page({title:'Authoritative editorial imagery · 02B',path:'/review/images/',body:`<section class="wrap guide-introduction"><h1>Editorial image inventory</h1><p>${guide.essays.length} user-confirmed title matches. Original source files remain unchanged.</p><div class="essay-grid layout-grid">${guide.essays.map(w=>essayCard(essayEntry(w.slug))).join('')}</div></section>`}));

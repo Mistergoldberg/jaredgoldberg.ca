@@ -1,0 +1,139 @@
+{
+  "project": "JG-REDESIGN-02C",
+  "results": [
+    {
+      "account": "china",
+      "width": 390,
+      "sections": 8,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "china",
+      "width": 834,
+      "sections": 8,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "china",
+      "width": 1440,
+      "sections": 8,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "loblaw",
+      "width": 390,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "loblaw",
+      "width": 834,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "loblaw",
+      "width": 1440,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "walmart",
+      "width": 390,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "walmart",
+      "width": 834,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "walmart",
+      "width": 1440,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "canadian-tire",
+      "width": 390,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "canadian-tire",
+      "width": 834,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    },
+    {
+      "account": "canadian-tire",
+      "width": 1440,
+      "sections": 6,
+      "originalFragments": true,
+      "sourceContinuation": true,
+      "keyboard": true,
+      "textEnlargement": "200%",
+      "localLinks": true,
+      "imageLoading": true
+    }
+  ],
+  "noJavaScript": true,
+  "browserErrors": []
+}

@@ -1,0 +1,90 @@
+{
+  "origin": "http://127.0.0.1:4173",
+  "conditions": "Chrome; fresh context; cache disabled; reduced motion; 150ms latency; 1.6Mbps down; no CPU throttle; single lab samples, not physical-device/field metrics.",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "resources": [
+        {
+          "url": "/photography/dist/portrait/image-1-480.avif",
+          "bytes": 7381,
+          "durationMs": 413.09999999403954
+        },
+        {
+          "url": "/photography/dist/portrait/image-2-480.avif",
+          "bytes": 23392,
+          "durationMs": 430.80000001192093
+        },
+        {
+          "url": "/photography/dist/portrait/image-17-480.avif",
+          "bytes": 8418,
+          "durationMs": 273.5
+        }
+      ],
+      "active": "http://127.0.0.1:4173/photography/dist/portrait/image-1-480.avif",
+      "preview": "http://127.0.0.1:4173/photography/dist/portrait/image-2-480.avif",
+      "hydratedSlides": 3,
+      "uniqueInitialSlides": 3,
+      "totalImageTransferBytes": 39191,
+      "nextClickToDecodedActiveMs": 73
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "resources": [
+        {
+          "url": "/photography/dist/portrait/image-1-1440.avif",
+          "bytes": 131700,
+          "durationMs": 2475
+        },
+        {
+          "url": "/photography/dist/portrait/image-2-1440.avif",
+          "bytes": 259248,
+          "durationMs": 2947.2000000178814
+        },
+        {
+          "url": "/photography/dist/portrait/image-17-1440.avif",
+          "bytes": 150758,
+          "durationMs": 2405
+        }
+      ],
+      "active": "http://127.0.0.1:4173/photography/dist/portrait/image-1-1440.avif",
+      "preview": "http://127.0.0.1:4173/photography/dist/portrait/image-2-1440.avif",
+      "hydratedSlides": 3,
+      "uniqueInitialSlides": 3,
+      "totalImageTransferBytes": 541706,
+      "nextClickToDecodedActiveMs": 81
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dpr": 2,
+      "resources": [
+        {
+          "url": "/photography/dist/landscape/image-1-2560.avif",
+          "bytes": 97848,
+          "durationMs": 2008.199999988079
+        },
+        {
+          "url": "/photography/dist/landscape/image-2-2560.avif",
+          "bytes": 288021,
+          "durationMs": 2982.4000000059605
+        },
+        {
+          "url": "/photography/dist/landscape/image-17-2560.avif",
+          "bytes": 158263,
+          "durationMs": 2330.2999999821186
+        }
+      ],
+      "active": "http://127.0.0.1:4173/photography/dist/landscape/image-1-2560.avif",
+      "preview": "http://127.0.0.1:4173/photography/dist/landscape/image-2-2560.avif",
+      "hydratedSlides": 3,
+      "uniqueInitialSlides": 3,
+      "totalImageTransferBytes": 544132,
+      "nextClickToDecodedActiveMs": 58
+    }
+  ]
+}

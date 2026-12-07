@@ -1,0 +1,48 @@
+[
+  {
+    "environment": "staging",
+    "htmlPages": 41,
+    "contactWidths": [
+      390,
+      834,
+      1440
+    ],
+    "canonicalAndNoAnalytics": true,
+    "legacyFragments": true,
+    "galleryRuntime": true,
+    "privatePathsBlocked": true,
+    "nonGetRejected": true,
+    "errors": [],
+    "missing": [],
+    "blockedExternalOrigins": [],
+    "performance": {
+      "resources": 7,
+      "localTransferredBytes": 452051,
+      "domContentLoadedMs": 40.5
+    },
+    "performanceScope": "Unthrottled localhost smoke measurement, not field/Core Web Vitals evidence."
+  },
+  {
+    "environment": "production",
+    "htmlPages": 41,
+    "contactWidths": [
+      390,
+      834,
+      1440
+    ],
+    "canonicalAndNoAnalytics": true,
+    "legacyFragments": true,
+    "galleryRuntime": true,
+    "privatePathsBlocked": true,
+    "nonGetRejected": true,
+    "errors": [],
+    "missing": [],
+    "blockedExternalOrigins": [],
+    "performance": {
+      "resources": 8,
+      "localTransferredBytes": 454840,
+      "domContentLoadedMs": 68
+    },
+    "performanceScope": "Unthrottled localhost smoke measurement, not field/Core Web Vitals evidence."
+  }
+]

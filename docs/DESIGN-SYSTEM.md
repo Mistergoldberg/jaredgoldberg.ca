@@ -82,3 +82,9 @@ These are review-candidate extensions of the accepted system, not a new creative
 ## Contact · 02D candidate
 
 The contact introduction uses the approved “Have a problem to solve?” and shared supporting copy. A 1.35:1 editorial split pairs a labelled inquiry prototype with direct booking and restrained typographic inquiry categories; below 800px the content follows its source order. No illustration, decorative card treatment or embedded widget is added. Scoped contact styles retain the shared grid, Raleway and ink/red palette. Input labels, error summaries, inline descriptions, visible keyboard focus and polite status messaging belong to the contact component. A prominent prototype notice is necessary until an authorized backend exists. The homepage's “Need a hand?” remains unchanged. Composition and proposed category framing remain for review.
+
+## 03C independent photography navigation
+
+The gallery retains its full-screen stage. Its sole menu trigger is a semantic `jaredgoldberg.ca` wordmark button, using local Raleway and the editorial wordmark weight, with a dark surface for photographic contrast. The slide-out menu uses shared destinations with an explicit Home link; it is not the standard editorial header. Title-case labels, visible focus, background inertness, focus containment and restoration support keyboard navigation. Previous and pause controls complement the existing next preview; reduced motion disables automatic advance and transitions. The accessible “Behind the Camera” h1 is visually hidden. Browser zoom is unrestricted.
+
+Preview source sizing must account for the image's cover-crop proportions. A narrow but full-height strip may need a desktop-sized source. Preserve the original stage proportions and decode the next full-stage source before transition. Do not reintroduce first-srcset-candidate selection in either initialization or subsequent updates.

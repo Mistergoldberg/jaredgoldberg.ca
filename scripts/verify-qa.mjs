@@ -7,7 +7,9 @@ const origin=process.env.PREVIEW_URL;
 assert.equal(origin,'https://qa.jaredgoldberg.ca');
 const engine=process.env.REVIEW_BROWSER||'chromium';
 const manifest=JSON.parse(await readFile('out/staging/artifact-manifest.json','utf8'));
-const folder='docs/screenshots/phase-3b';await mkdir(folder,{recursive:true});
+const phase=process.env.REVIEW_PHASE||'03b';
+assert.match(phase,/^\d{2}[a-z]$/);
+const folder=`docs/screenshots/phase-${phase.replace(/^0/,'')}`;await mkdir(folder,{recursive:true});
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const route=f=>'/'+f.path.replace(/index\.html$/,'');
 const browser=await launchReviewBrowser();
@@ -36,8 +38,7 @@ try{
   assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://jaredgoldberg.ca'+path);
   assert.equal(await page.evaluate(()=>typeof window.gtag),'undefined');
   assert.ok(await page.locator('html').getAttribute('lang'));
-  if(path==='/photography/')result.galleryHeadingLimitation='Preserved legacy gallery has no h1; record for accessibility review.';
-  else assert.ok(await page.locator('h1').count(),path);
+  assert.ok(await page.locator('h1').count(),path);
   for(const card of await page.locator('article.essay').all()){
    const links=await card.locator('a').evaluateAll(a=>a.map(x=>x.getAttribute('href')));if(links.length)assert.equal(new Set(links).size,1);
   }
@@ -58,5 +59,5 @@ try{
  await page.goto(origin+'/photography/');await page.locator('[data-hero-next]').click();assert.ok(await page.locator('.project-slide.is-active').count());
  assert.deepEqual(result.errors,[]);assert.ok(![...external].some(u=>/analytics|googletagmanager|cloudflareinsights/.test(u)));
  result.blockedExternalOrigins=[...external];result.status='PASS';
- await writeFile(`docs/release/evidence/03b/qa-${engine}.json`,JSON.stringify(result,null,2)+'\n');console.log(`${engine}: QA pages, protection, navigation and responsive checks passed`);
+ await writeFile(`docs/release/evidence/${phase}/qa-${engine}.json`,JSON.stringify(result,null,2)+'\n');console.log(`${engine}: QA pages, protection, navigation and responsive checks passed`);
 }finally{await browser.close();}

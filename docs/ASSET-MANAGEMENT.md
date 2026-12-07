@@ -46,3 +46,13 @@ Maiden Voyage now has a recovered source and uses the exact user-designated `Mai
 ## 02C professional imagery
 
 No assets were added or remapped. Loblaw, Walmart and Canadian Tire use typographic heroes because their public sources and reviewed historical/approved records establish no employer-specific photograph with publication rights. Their essay recommendations resolve through the unchanged 27-essay authoritative manifest. China’s existing contextual image remains client-unspecified. See audit/professional-sources-02c.json.
+
+## 03C gallery resolution and public caption
+
+The owner requested the public caption “Commercial photography from the China years.” The client remains unknown in provenance records; this wording does not establish an attribution.
+
+All 34 original JPEGs and all 240 previously tracked gallery derivatives remain unchanged. The explicit `node scripts/prepare-photography-resolution.mjs` import reads the source audit and writes only new `assets/photography/high-resolution/` assets. It adds 68 AVIF/WebP files (19,306,081 bytes), with source and derivative hashes in `src/content/photography-high-resolution.json`. Normal Git builds verify and copy those tracked files without the original working folder or Sharp. Do not run the original workspace optimizer, which clears its output directory.
+
+Landscape sources are 2560×1440; 16 portraits are 1440×2560 and portrait 12 is 3328×4992. New landscape derivatives are 2560px wide; portraits are 1440px except portrait 12 at 2160px. No upscaling. New encoder settings are AVIF quality 65/effort 4 and WebP quality 82. Historical pipeline settings were AVIF 42/48/56/62 and WebP 58/63/72/78 across increasing widths; these are recorded source-pipeline settings, not reverse-engineered quality measurements.
+
+The original recovered gallery runtime is retained at `src/legacy/original/photography-gallery.js`. An explicit adapter evolves generated markup and gallery-scoped runtime copies. Responsive source selection accounts for cover-crop height as well as width, leaving DPR selection to the browser. Only active/adjacent slides are hydrated initially. A full-size image is decoded before activation. Native 2560px landscape originals cannot supply true 5120px detail at 2560px/DPR2; larger originals would be needed. See release/JG-REDESIGN-03C-HANDOFF.md for measurements and visual evidence.

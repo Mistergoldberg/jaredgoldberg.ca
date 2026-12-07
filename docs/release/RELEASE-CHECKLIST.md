@@ -1,4 +1,4 @@
-# Release checklist · 03B
+# Release checklist · 03C
 
 Protected QA activation is authorized. Production activation, routing, analytics changes and merge remain unauthorized. Current execution evidence: [03B handoff](JG-REDESIGN-03B-HANDOFF.md).
 
@@ -28,7 +28,7 @@ Protected QA activation is authorized. Production activation, routing, analytics
 
 - [ ] Resolve every pending decision in ACCEPTANCE-REGISTER.md; QA does not imply editorial acceptance.
 - [ ] Accept Calendly-only and analytics-off launch, or separately authorize alternatives. Existing production analytics stays unchanged during QA.
-- [ ] Manual VoiceOver/NVDA review, physical iOS/Android touch/swipe/orientation, enlarged text, reduced motion and slow-network checks. Review inherited gallery zoom-lock concern.
+- [ ] Manual VoiceOver/NVDA review, physical iOS/Android touch/swipe/orientation, enlarged text, reduced motion and slow-network checks. 03C removes gallery zoom restrictions and supplies its accessible heading; physical pinch/assistive-technology validation remains outstanding.
 - [ ] Review measured performance; lab results do not establish real-user INP or physical-device performance.
 - [ ] Reconcile Search Console indexed URLs and preserve legitimate published destinations.
 - [ ] Verify replacement student resources before separately authorized `/money/` activation; preserve current hub meanwhile.
@@ -41,3 +41,13 @@ Protected QA activation is authorized. Production activation, routing, analytics
 `python3 -B tests/release-gate.test.py`, `python3 -B tests/qa-host.test.py`, historical `tests/backup-preflight.test.py` and `tests/backup-recovery.test.py` (isolated fixtures only), `npm test`, `npm run test:release`, `npm run audit:release`, `python3 scripts/scan-release-secrets.py`, existing browser suites and protected-host checks.
 
 Use `REVIEW_PHASE=03b` to preserve earlier screenshots/receipts. QA browser credentials are loaded from a private file by `scripts/review-browser.mjs`, scoped only to https://qa.jaredgoldberg.ca. Never place passwords in URLs, Git, command-line arguments or reports. Contact prototype tests run against local preview; QA contact is deliberately Calendly-only and cannot submit.
+
+## 03C gallery increment
+
+- [x] Public caption matches owner wording; internal attribution limitations retained.
+- [x] Wordmark menu, local Raleway, Home/shared destinations, focus handling, accessible h1 and zoom-lock removal.
+- [x] All sources/responsive selections audited; no upscaling or source modifications; full-size decode before activation.
+- [x] Existing preservation/release and local browser checks; gallery axe checks with menu open/closed.
+- [ ] Physical-device and supported-platform Firefox/WebKit checks; manual assistive technology and owner visual acceptance.
+- Contact and Mailtrap are explicitly deferred by the owner. Keep QA POST denial, authentication, CSP, noindex/no-store and analytics disabled. No mail credential setup is required for this gallery release.
+- Current artifact/deployment/rollback evidence: [03C handoff](JG-REDESIGN-03C-HANDOFF.md). Earlier checked 03B gates remain historical evidence, not a claim about new files. Use `REVIEW_PHASE=03c` for current receipts.

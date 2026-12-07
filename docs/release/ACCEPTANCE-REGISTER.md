@@ -22,4 +22,10 @@ The local production artifact contains pending About prose, professional present
 
 JG-REDESIGN-03B authorizes protected QA only. The owner discontinued mandatory future Backblaze backups, Object Lock checks and Cloudflare disaster-recovery exports; completed JG-BACKUP-01 remains successful historical evidence. No new backup or backup schedule is required. Legacy sunset permission does not authorize removing published routes or student resources.
 
-Outstanding technical/operational gates: QA authentication/TLS/rollback passed; remaining gates include cross-browser/physical-device/manual assistive-technology checks and the inherited gallery zoom restriction/missing heading, performance review, Search Console indexed-URL reconciliation, production root migration and routing approval, and final release authorization. Current results: JG-REDESIGN-03B-HANDOFF.md. No pending editorial decision is silently accepted by infrastructure work.
+Outstanding technical/operational gates: QA authentication/TLS/rollback passed; remaining gates include cross-browser/physical-device/manual assistive-technology checks (03C resolves the inherited gallery zoom restriction/missing heading), performance review, Search Console indexed-URL reconciliation, production root migration and routing approval, and final release authorization. Current results: JG-REDESIGN-03B-HANDOFF.md. No pending editorial decision is silently accepted by infrastructure work.
+
+## 03C owner-reviewed refinements
+
+The exact China caption and wordmark/menu/resolution/accessibility changes were explicitly requested. The public caption now omits the attribution caveat; internal client identity remains unknown. Gallery implementation and visual evidence are a review candidate, not blanket creative acceptance.
+
+The owner subsequently instructed: “complete the other updates, then we'll do the form and set up mailtrap.” Contact redesign and Mailtrap integration are deferred. Existing Calendly-only QA and local non-delivering prototype remain unchanged. No Sandbox success, live email activation or production publication is claimed. Earlier About, Arc IV, professional relationship and release decisions remain pending. See JG-REDESIGN-03C-HANDOFF.md.

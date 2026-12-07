@@ -30,14 +30,17 @@ test('preview has indexing barriers and rejects unknown build environments',asyn
  assert.match(await read('dist/robots.txt'),/Disallow: \//);
  assert.throws(()=>execFileSync(process.execPath,['scripts/build.mjs'],{env:{...process.env,BUILD_ENV:'unknown'},stdio:'pipe'}));
 });
-test('gallery data/markup stays intact and recovered behavior matches original Git object',async()=>{
+test('original gallery snapshot/runtime preserved; authorized navigation and resolution adapter is explicit',async()=>{
  const bundle=JSON.parse(await read('src/content/photography-assets.json'));
  let source=await read('src/legacy/photography/index.html');
  assert.equal(hash(Buffer.from(source)),bundle.sourceHTMLSHA256);
  for(const [original,derivative] of Object.entries(bundle.fallbacks))source=source.replaceAll(original,derivative);
  const built=await read('dist/photography/index.html');
- const main=s=>s.match(/<main\b[\s\S]*?<\/main>/)[0];assert.equal(main(built),main(source));
- assert.equal(hash(await readFile('src/legacy/photography-gallery.js')),JSON.parse(await read('src/content/publication-baseline.json')).galleryRuntime.sha256);
+ const {photographyPage}=await import('../src/components/photography.mjs');
+ const expected=photographyPage(await read('src/legacy/photography/index.html'),bundle,JSON.parse(await read('src/content/photography-high-resolution.json')));
+ const main=s=>s.match(/<main\b[\s\S]*?<\/main>/)[0];assert.equal(main(built),main(expected));
+ assert.deepEqual([...built.matchAll(/data-slide-id="([^"]+)"/g)].map(m=>m[1]),[...source.matchAll(/data-slide-id="([^"]+)"/g)].map(m=>m[1]));
+ assert.equal(hash(await readFile('src/legacy/original/photography-gallery.js')),JSON.parse(await read('src/content/publication-baseline.json')).galleryRuntime.sha256);
 });
 
 test('editorial inventory retains all 26 source titles, dates, URLs and published arc order',async()=>{
@@ -98,7 +101,7 @@ test('professional case retains all source sections, prose and metadata; index e
  for(const record of professional.experiences){assert.ok(index.includes(experienceExcerpt(record)));assert.ok(index.includes(record.href));}
  assert.equal(professional.featured.hero.association,'inferred');
  assert.equal(professional.featured.hero.editorialConfirmation,'pending');
- assert.ok(professional.featured.hero.caption.includes('Client unspecified'));
+ assert.equal(professional.featured.hero.caption,'Commercial photography from the China years.');
  assert.ok(built.includes(projects.find(p=>p.id==='project-photography').paragraphs[0]));
  assert.throws(()=>professionalCase(source,{...professional.featured,sections:professional.featured.sections.slice(1)}),/Unmapped/);
  const withoutMedia=professionalCase(source,{...professional.featured,hero:null,relatedProjects:[],relatedWriting:[],next:null});
@@ -300,4 +303,14 @@ test('contact preserves metadata and booking destination with a non-delivering p
  assert.ok(html.includes('Form prototype · Nothing is sent.'));assert.ok(html.includes('<noscript>'));
  assert.equal((html.match(/<input /g)||[]).length,2);assert.equal((html.match(/<textarea /g)||[]).length,3);
  assert.equal((html.match(/<(?:input|textarea)[^>]* required /g)||[]).length,4);
+});
+
+test('03C native gallery additions are checksummed and capped at supplied source resolution',async()=>{
+ const additions=JSON.parse(await read('src/content/photography-high-resolution.json'));
+ const originals=JSON.parse(await read('docs/release/evidence/03c/photography-sources.json'));
+ assert.equal(additions.files.length,68);
+ for(const f of additions.files){const original=originals.find(o=>o.source===f.source);assert.ok(original);assert.equal(f.sourceSHA256,original.sha256);assert.ok(f.width<=original.width);assert.ok(f.height<=original.height);assert.equal(hash(await readFile(f.asset)),f.sha256);}
+ const html=await read('dist/photography/index.html');assert.ok(!html.includes('maximum-scale'));assert.ok(!html.includes('user-scalable=no'));assert.ok(!html.includes('data-zoom-lock'));assert.ok(html.includes('<h1 class="u-sr-only">Behind the Camera</h1>'));
+ assert.equal((html.match(/data-menu-toggle/g)||[]).length,1);assert.ok(html.includes('class="portfolio-menu-trigger"'));
+ for(const file of ['dist/work/china.html','dist/work/index.html','dist/about/index.html'])assert.ok(!(await read(file)).includes('Client unspecified.'));
 });

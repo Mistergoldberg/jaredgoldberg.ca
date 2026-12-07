@@ -7,7 +7,8 @@ export async function finalizeRelease({root,output,config}){
  const baseline=JSON.parse(await readFile(resolve(root,'src/content/publication-baseline.json'),'utf8'));
  const originals=new Set(baseline.files.filter(f=>f.path.endsWith('.html')).map(f=>f.path));
  const gallery=JSON.parse(await readFile(resolve(root,'src/content/photography-assets.json'),'utf8'));
- const galleryFiles=new Set(gallery.files.map(f=>f.output.slice(1)));
+ const galleryAdditions=JSON.parse(await readFile(resolve(root,'src/content/photography-high-resolution.json'),'utf8'));
+ const galleryFiles=new Set([...gallery.files,...galleryAdditions.files].map(f=>f.output.slice(1)));
  const imageManifest=JSON.parse(await readFile(resolve(root,'src/content/image-associations.json'),'utf8'));
  const about=JSON.parse(await readFile(resolve(root,'src/content/about-assets.json'),'utf8'));
  const allowedAssets=new Set([
@@ -15,7 +16,7 @@ export async function finalizeRelease({root,output,config}){
   ...baseline.referenceAssets.map(f=>f.path),...about.files.map(f=>f.asset),
   ...imageManifest.selections.flatMap(s=>s.derivatives.map(d=>d.asset)),
   'assets/css/redesign.css','assets/css/editorial-images.css','assets/css/photography-navigation.css',
-  'assets/js/field-guide.js','assets/js/contact.js','assets/js/photography-gallery.js'
+  'assets/js/field-guide.js','assets/js/contact.js','assets/js/photography-gallery.js','assets/js/photography-stage.js','assets/js/photography-navigation.js'
  ]);
  const publicPages=new Set([...originals,'writing/foreword/index.html','photography/index.html']);
  // Explicit public page allowlist. No review pages, prototypes, source or internal docs.

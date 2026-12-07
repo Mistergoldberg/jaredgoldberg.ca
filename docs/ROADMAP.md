@@ -105,3 +105,11 @@ Completed in 03A: tracked publication path/checksum inventory replaces historica
 - Production root, routing, analytics and student access remain protected. Pending editorial decisions remain pending; production authorization is separate.
 - All 141 protected production/configuration inventory entries remain unchanged. Automated gallery zoom restriction and missing heading, unsupported local Firefox/WebKit, physical-device/manual screen-reader checks and editorial acceptance remain explicit production gates.
 - Execution evidence, host rollback and browser/device status are recorded in release/JG-REDESIGN-03B-HANDOFF.md.
+
+## Phase 3C — Gallery refinements; contact deferred by owner
+
+- Applied the exact requested public China caption; unknown-client provenance remains internal.
+- Added wordmark-operated shared navigation in local Raleway, keyboard/focus handling, an accessible heading, unrestricted zoom and reduced-motion/pause controls within the independent gallery.
+- Audited all 34 originals and 17 slide pairs across eight viewport/density combinations. Added native-resolution derivatives without changing originals; unified responsive preview selection and decode-before-transition behavior.
+- Current owner instruction: complete these updates first, then return to the form and Mailtrap. No contact handler, credentials, provider calls, email delivery, CSP/POST exception or mail DNS change belongs to this increment. QA remains Calendly-only.
+- Protected QA release and verification are recorded in release/JG-REDESIGN-03C-HANDOFF.md. Production, original narratives, confirmed editorial imagery and pending copy/placement proposals remain unchanged. Physical-device/manual screen-reader and supported-platform Firefox/WebKit checks remain outstanding.
