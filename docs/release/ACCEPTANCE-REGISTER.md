@@ -1,5 +1,7 @@
 # Editorial and release acceptance register
 
+**JG-CLOSEOUT-01:** Jared accepted the redesign and production launch as complete. The earlier proposal/gate statuses below are historical; they do not reopen the accepted website. Future changes require specific maintenance requirements. See [closeout](../JG-CLOSEOUT-01.md).
+
 Technical test success does not grant creative or release approval. The owner’s explicit 04 acceptance below now governs the initial production launch; earlier pending statuses are retained as historical records. Prior approved homepage, essay template, Field Guide composition, professional/China direction and numbered headings remain approved. This register supplements CREATIVE-ACCEPTANCE.md without changing earlier statuses.
 
 | Decision | Historical pre-launch status | Original requirement |
