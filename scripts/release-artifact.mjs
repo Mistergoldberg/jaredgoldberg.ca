@@ -15,7 +15,7 @@ export async function finalizeRelease({root,output,config}){
   ...baseline.files.filter(f=>f.path.startsWith('assets/')).map(f=>f.path),
   ...baseline.referenceAssets.map(f=>f.path),...about.files.map(f=>f.asset),
   ...imageManifest.selections.flatMap(s=>s.derivatives.map(d=>d.asset)),
-  'assets/css/redesign.css','assets/css/editorial-images.css','assets/css/photography-navigation.css',
+  'assets/Jared-Profile-4-3.jpg','assets/css/redesign.css','assets/css/editorial-images.css','assets/css/photography-navigation.css',
   'assets/js/field-guide.js','assets/js/contact.js','assets/js/photography-gallery.js','assets/js/photography-stage.js','assets/js/photography-navigation.js'
  ]);
  const publicPages=new Set([...originals,'writing/foreword/index.html','photography/index.html']);

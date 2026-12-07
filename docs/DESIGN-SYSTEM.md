@@ -3,7 +3,7 @@
 The unmodified landing prototype is the master. `design-system.html` documents the original components; working styles are `src/styles/editorial-system.css` plus the essay, Field Guide and professional extensions in `src/styles/`.
 
 - Raleway, locally served. Body 18px; desktop essay body 20px/1.75; mobile 18px. Rem units preserve reader settings.
-- Ink #191919, supporting text #626262, restrained red #B52D20, paper white, essay-band surface #F3F4F3.
+- Ink #191919, supporting text #626262, accent #871721 (JGCA-01), paper white, essay-band surface #F3F4F3. Frozen references retain their original palette.
 - Maximum outer frame 80rem, fluid 20–56px insets. Twelve tracks and a shared 32px gutter (24px at <=1024px).
 - Homepage split 5/7; projects 6/6; essays 4/4/4; paired related essays 6/6. Compact essay projects use four columns, two at <=1024px, one at <=768px.
 - Images, category labels, titles, paragraphs and links fill their assigned columns. Use natural ragged text, never justification or ad hoc text-only padding.
