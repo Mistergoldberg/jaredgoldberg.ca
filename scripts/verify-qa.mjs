@@ -48,6 +48,7 @@ try{
   await page.setViewportSize({width,height:1000});
   for(const [name,path] of [['home','/'],['field-guide','/writing/'],['essay','/writing/if-luck-is-structural/'],['about','/about/'],['contact','/contact/'],['photography','/photography/']]){
    await page.goto(origin+path);await page.evaluate(()=>document.fonts.ready);
+   if(name==='photography')await page.locator('.project-slide.is-active img, [data-hero-preview-image]').evaluateAll(images=>Promise.all(images.map(i=>i.decode())));
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,name);
    const file=`${folder}/${engine}-${name}-${width}.png`;await page.screenshot({path:file});result.screenshots.push(file);
    await page.keyboard.press('Tab');assert.ok(await page.evaluate(()=>document.activeElement!==document.body),name);

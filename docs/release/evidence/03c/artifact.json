@@ -1,0 +1,12 @@
+{
+  "sourceCommit": "2dde8d23210178b896494b89d7426d1d864b1487",
+  "packageSHA256": "90cecbd73946ee67077d2072d9fccfd38120a88317df96c36ea4e8139cb4a474",
+  "packageBytes": 48883966,
+  "manifestSHA256": "406d2016f0ce2e66b3a19aa79662f562390edfad09fff8b27550179519c1009e",
+  "files": 495,
+  "pages": 41,
+  "reproduced": true,
+  "gitFreeBuild": true,
+  "originalCollectionRequired": false,
+  "nodeModulesRequired": false
+}

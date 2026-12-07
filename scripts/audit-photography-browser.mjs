@@ -1,6 +1,6 @@
 import {chromium} from 'playwright';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
-const phase=process.env.PHOTO_PHASE||'before',origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
+const phase=process.env.PHOTO_PHASE||'after',origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
 const manifest=JSON.parse(await readFile('src/content/photography-assets.json','utf8'));
 const extras=JSON.parse(await readFile('src/content/photography-high-resolution.json','utf8').catch(()=>' {"files":[]}'));
 const files=[...manifest.files,...extras.files];

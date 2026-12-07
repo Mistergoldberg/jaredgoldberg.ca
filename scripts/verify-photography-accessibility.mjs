@@ -1,12 +1,13 @@
 import {launchReviewBrowser} from './review-browser.mjs';
 import {writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+if(!process.env.AXE_PATH)throw new Error('Set AXE_PATH to the axe-core 4.14.1 axe.min.js file; see the 03C handoff.');
 const browser=await launchReviewBrowser(),origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173',results=[];
 try{
  for(const width of [390,1440]){
   const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
   await page.goto(origin+'/photography/');
-  await page.addScriptTag({path:process.env.AXE_PATH||'/private/tmp/jg-03b-a11y/node_modules/axe-core/axe.min.js'});
+  await page.addScriptTag({path:process.env.AXE_PATH});
   for(const menu of ['closed','open']){
    if(menu==='open')await page.locator('[data-menu-toggle]').click();
    const audit=await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}}));

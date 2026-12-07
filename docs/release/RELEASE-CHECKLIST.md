@@ -51,3 +51,7 @@ Use `REVIEW_PHASE=03b` to preserve earlier screenshots/receipts. QA browser cred
 - [ ] Physical-device and supported-platform Firefox/WebKit checks; manual assistive technology and owner visual acceptance.
 - Contact and Mailtrap are explicitly deferred by the owner. Keep QA POST denial, authentication, CSP, noindex/no-store and analytics disabled. No mail credential setup is required for this gallery release.
 - Current artifact/deployment/rollback evidence: [03C handoff](JG-REDESIGN-03C-HANDOFF.md). Earlier checked 03B gates remain historical evidence, not a claim about new files. Use `REVIEW_PHASE=03c` for current receipts.
+
+- [x] 03C exact Git export reproduced twice; 41 pages/495 files verified on protected HTTPS, including anonymous/wrong-credential denial for every file.
+- [x] Candidate → prior full 03B website → candidate rollback passed; all 141 protected production/configuration entries unchanged.
+- [x] Hosted gallery functional and axe checks pass; existing QA security configuration and deployment tools unchanged.

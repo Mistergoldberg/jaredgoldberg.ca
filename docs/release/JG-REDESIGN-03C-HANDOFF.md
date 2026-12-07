@@ -49,4 +49,28 @@ Firefox/WebKit remain unavailable with pinned Playwright on this mac12-arm64 wor
 
 ## Exact artifact and protected QA execution
 
-Deployment receipts and final source/package identity are appended after exact-Git export verification and protected activation. The established lock, immutable directories, checksum verification, atomic switch and predecessor rollback are retained. Production remains unchanged.
+The Git-free export of `2dde8d23210178b896494b89d7426d1d864b1487` built and passed preservation/release checks without node_modules or original photo storage. Two complete staging builds/packages produced identical SHA-256 values.
+
+- Package SHA-256: `90cecbd73946ee67077d2072d9fccfd38120a88317df96c36ea4e8139cb4a474`
+- Package size: 48,883,966 bytes; 495 files, 41 canonical pages.
+- Manifest SHA-256: `406d2016f0ce2e66b3a19aa79662f562390edfad09fff8b27550179519c1009e`
+- Active immutable QA release: `2dde8d232101-90cecbd73946`.
+- Retained prior website release: `3ebe4ce7fc08-13b3f61b83e9`.
+
+The exact package was uploaded, checksum-verified and sealed. Candidate → prior full 03B website → candidate passed under the deployment lock. Each activation verifies every served file through trusted TLS at the direct origin and checks anonymous/wrong-credential denial and privacy headers. Both releases remain available. No backup, Nginx reload, authentication change or security-policy exception was needed.
+
+Public HTTPS checks verify all 495 files against the manifest and confirm that every one rejects anonymous and incorrect credentials. All 41 pages retain canonicals; analytics is absent, private files are excluded and POST remains denied. Hosted gallery keyboard/mobile/orientation/decode and axe checks pass. The existing shared QA suite also passes its 77 viewport checks, all 54 essay hero viewports and illustrated-card navigation checks. Existing QA credentials remain private and unchanged. Trusted TLS/SAN/expiry and DNS-only resolution are verified; the vhost and deployment tool hashes match 03B.
+
+All 141 protected production/non-QA Nginx entries are identical before and after. The earlier successful backup evidence remains untouched. Historical backup fixture tests also pass (16 preflight, 20 recovery), with no live backup operations.
+
+[Artifact identity](evidence/03c/artifact.json) · [Install](evidence/03c/install.json) · [Activation and rollback](evidence/03c/activation.json) · [DNS/TLS/configuration](evidence/03c/infrastructure.json) · [All-file HTTPS validation](evidence/03c/qa-chromium.json) · [Gallery functionality](evidence/03c/photography-functional.json) · [Accessibility](evidence/03c/photography-accessibility.json) · [Production before](evidence/03c/protected-before.json) / [after](evidence/03c/protected-after.json).
+
+Final evidence/documentation commits do not change the deployed public artifact. Production deployment, photography route restoration, `/money/` activation, analytics and merge still require separate authorization. Contact/Mailtrap will be handled in the later step requested by the owner.
+
+## Repeating focused gallery checks
+
+Run the existing local preview, then `node scripts/verify-photography-03c.mjs`, `node scripts/verify-photography-network.mjs` and `PHOTO_PHASE=after node scripts/audit-photography-browser.mjs`. The historical before capture was made against the prior implementation; do not overwrite it with the new gallery.
+
+For axe, install its pinned test-only package outside the repository (`npm install --prefix /tmp/jg-axe --no-save axe-core@4.14.1`), then run `AXE_PATH=/tmp/jg-axe/node_modules/axe-core/axe.min.js node scripts/verify-photography-accessibility.mjs`. No runtime dependency is added. Hosted functional/axe checks use `PREVIEW_URL=https://qa.jaredgoldberg.ca` and `QA_CREDENTIALS_FILE` pointing to the existing private JSON file; never put a password in the command.
+
+Hosted visual captures: [gallery desktop](../screenshots/phase-3c/chromium-photography-1440.png), [gallery mobile](../screenshots/phase-3c/chromium-photography-390.png), [China desktop](../screenshots/phase-3c/china-desktop-top.png), [China mobile](../screenshots/phase-3c/china-mobile.png). Unchanged-page regression captures are retained in the local review workspace; representative changed-page captures are tracked here.

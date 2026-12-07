@@ -1,0 +1,30 @@
+{
+  "engine": "chromium",
+  "sourceCommit": "2dde8d23210178b896494b89d7426d1d864b1487",
+  "files": 495,
+  "pages": 41,
+  "errors": [],
+  "screenshots": [
+    "docs/screenshots/phase-3c/chromium-home-390.png",
+    "docs/screenshots/phase-3c/chromium-field-guide-390.png",
+    "docs/screenshots/phase-3c/chromium-essay-390.png",
+    "docs/screenshots/phase-3c/chromium-about-390.png",
+    "docs/screenshots/phase-3c/chromium-contact-390.png",
+    "docs/screenshots/phase-3c/chromium-photography-390.png",
+    "docs/screenshots/phase-3c/chromium-home-1440.png",
+    "docs/screenshots/phase-3c/chromium-field-guide-1440.png",
+    "docs/screenshots/phase-3c/chromium-essay-1440.png",
+    "docs/screenshots/phase-3c/chromium-about-1440.png",
+    "docs/screenshots/phase-3c/chromium-contact-1440.png",
+    "docs/screenshots/phase-3c/chromium-photography-1440.png"
+  ],
+  "blockedExternalOrigins": [
+    "https://fonts.googleapis.com"
+  ],
+  "accessibilityScope": "Automated semantic/keyboard/layout checks; manual VoiceOver/NVDA and physical devices outstanding.",
+  "fullHttpIntegrity": true,
+  "everyFileAnonymousAndWrongCredentialsDenied": true,
+  "privateFilesExcluded": true,
+  "postDenied": true,
+  "status": "PASS"
+}
