@@ -1,0 +1,688 @@
+[
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/.DS_Store",
+    "sha256": "880a9c5a7c93bead57f4e6ae7efe3ea88200b0ec126cbbacafec9d9f32139804",
+    "bytes": 8196
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/.env.example",
+    "sha256": "bf82c9b9fe33dbb62fd44a78514ea5a40d7d341a4b952faf081d71aaa14a4ace",
+    "bytes": 333
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/.gitignore",
+    "sha256": "d7ea92029a9236c92feee976de84e55d3625ff10beabbfdd0c3e9a3845c4f8a9",
+    "bytes": 439
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/README.md",
+    "sha256": "a6c67cca6f7644eda1613978617d711b131b17cbe4b796c00fb4b65ebf07f0f3",
+    "bytes": 622
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/SEARCH_CONSOLE_SETUP.md",
+    "sha256": "829a7057fe1afc94a56efcb050fb6ab54fd878afda84891f8b4a0697b31dba9e",
+    "bytes": 936
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/index.html",
+    "sha256": "39ad21ed8cd38d333f3e47be41a2e860f104cf39f8a7c86e821ad54dcac4084d",
+    "bytes": 18142
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/robots.txt",
+    "sha256": "b5d30e0d1366bebebd4a3ebf6e30155cb7751bbcbeed7ce7623c1852f473664f",
+    "bytes": 1319
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/sitemap.xml",
+    "sha256": "b67f44d45f6b3c8f8d92d5adb21d96fb716d9bfb12da620fd671b2fce923c823",
+    "bytes": 4839
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/.githooks/pre-commit",
+    "sha256": "111cb3a1e01a096107d75cb33ffe1c1e24c8333ae6d1afa08859084908c39bcf",
+    "bytes": 899
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/about/index.html",
+    "sha256": "8bfd8b5118e2b1a374a0ae25edacebe6acba3eca82a7efc8da6634a97c3ec209",
+    "bytes": 14655
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/apple-touch-icon.png",
+    "sha256": "3c6f524eb12843a2b77747f12e20cced7fbcc38778289313a6a993622f3784ae",
+    "bytes": 33239
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/community-service.jpg",
+    "sha256": "f67ecde29b1f9769aee31f308b8c8dce1f25d5137afa5d27097a579527150f88",
+    "bytes": 74531
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/favicon-16.png",
+    "sha256": "113ba05989bed7dce5d97c2ef4dd4bce0affb7ea71d15e7d6812a4cd482ea5d0",
+    "bytes": 1193
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/favicon-192.png",
+    "sha256": "1742214b4ee1e153dbee44a52d6b3f770e75205865b1f4757c4a8ab9767568a8",
+    "bytes": 37057
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/favicon-32.png",
+    "sha256": "758ce457ca95bb21e8b764d611a9532e94b2a50637259bbdec5024078b5956c1",
+    "bytes": 2489
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/favicon-48.png",
+    "sha256": "65bf87a902e222247c7ecb8c3c345b545ef93a6bd1dfd19c32aab1737d5a9c4b",
+    "bytes": 4251
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/favicon-512.png",
+    "sha256": "3855f1bbf1c20e9047366e29f71aa2cd02186a015a02fe6d62983f209ac5e059",
+    "bytes": 151371
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/jared-profile.png",
+    "sha256": "b47bd80b82cda8e4bab2bb2966a966d2cd8f96a28922b448af533242574041bc",
+    "bytes": 319652
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/site-preview-icon.jpg",
+    "sha256": "a6d0d57350df29c029e18f0038b3673342ec5b78ecc02f5c21ed76db05136b8b",
+    "bytes": 63611
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/css/components.css",
+    "sha256": "fda13b6e600b23714ee1b37356808119b1f4dd06f8a398ea1ee3eeb6503b3a51",
+    "bytes": 17193
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/css/global.css",
+    "sha256": "3c6ddd0f2a83356f3a30923958a78619453ab3185749dc11e2b4db99a21fb014",
+    "bytes": 4802
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/css/responsive.css",
+    "sha256": "4c0d92caa484c089b1099b713735d2278b2f39eae6fa61e6dce0dfb4b805936a",
+    "bytes": 9575
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/css/tokens.css",
+    "sha256": "511e64ed822fd3db44ea9bca7ac64489526f6166c681bf9942c52fb8b0b16ed8",
+    "bytes": 5080
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/css/wiki.css",
+    "sha256": "6247bb57557650b975659c3153484b8f4f0be93f29f11c51a4a6971358f42fa5",
+    "bytes": 20836
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/js/analytics-placeholders.js",
+    "sha256": "de972448e690968ed21b53b1737c2530269625dd4561f8413766d000aecfd43b",
+    "bytes": 4184
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/js/main.js",
+    "sha256": "f79cd331d4fa0a66950c764e575e9b3c449ffd43a46f1cb6bcf0d06332b3c6a0",
+    "bytes": 18484
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/js/navigation.js",
+    "sha256": "fd45dda82006f49d083bea32785f792559b7285241f5650641bccb2bc167d162",
+    "bytes": 6938
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/assets/js/wiki.js",
+    "sha256": "6ccd7161233850b44144c0efe44411851dd9dffd1e06ffbc396f55fba7ce436a",
+    "bytes": 15389
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/contact/index.html",
+    "sha256": "cd9fc7dc8934e83ddeed3ca60fd05a8d785e90261abb2feafd1e213db825a648",
+    "bytes": 8394
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/deploy/nginx/jaredgoldberg.ca.conf",
+    "sha256": "176ba05a105b75aeadaa82011c982b7e0d43d946bf08ab1ea62dc6166cdad65b",
+    "bytes": 4676
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/money/index.html",
+    "sha256": "8343bea3f1bda7234b5fbb470f3244c89a67be7b329abb45c49f65d939f1b7d8",
+    "bytes": 21247
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/projects/.DS_Store",
+    "sha256": "934aa16a723303d44213277697573d4925e3f3e6cb61659d3ee4f09ebdfa13ec",
+    "bytes": 6148
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/projects/index.html",
+    "sha256": "2ce53c9f8a2ee50e26055340fa1390579c1c2d9733da604bc4b32ee58a935f62",
+    "bytes": 9689
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/projects/capital-works/index.html",
+    "sha256": "4e8a0918ee0b92e49d0a5c06cb92228c931f2882926a5347cca42dfe1af8308f",
+    "bytes": 20456
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/projects/the-money-club/index.html",
+    "sha256": "8d3dc169c8015315aeac8e0228bc26614fadb43f6c59fd4038e88e8aae31ac15",
+    "bytes": 21013
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/projects/the-money-club/maiden-voyage/index.html",
+    "sha256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+    "bytes": 11868
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/work/canadian-tire.html",
+    "sha256": "dd6e8d190b9845d837f87d267c093f8ec89f02ad682a6b8660e14034942e3fae",
+    "bytes": 18309
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/work/china.html",
+    "sha256": "0d2d4ba93bbbc5f8ed5fe8d1bf8fd3fe00b5c487802d271ae88271e7a64fb3a0",
+    "bytes": 18748
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/work/index.html",
+    "sha256": "d9b8a52bfef3ceec9ffc7071ff68f57eab09a42a4a76eea68a9bf788a0d2f907",
+    "bytes": 10124
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/work/loblaw.html",
+    "sha256": "7d32e2e6b007a583a4603ba840afc167f6a94297f565db2dab1fce925caa6c96",
+    "bytes": 18425
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/work/walmart.html",
+    "sha256": "63f5d51c31bbf2a05dcaa1bda1e58f9aebb1b425f9cd6081d4560a53cb632de3",
+    "bytes": 19007
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/.DS_Store",
+    "sha256": "7172bc92f7f4981ca2c5e8a7d97003ee122eef307ffa9fca1a55214176fc81db",
+    "bytes": 6148
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/index.html",
+    "sha256": "5622544944d36109446388522e5387d6afe81a54b02ea9396c3d6dc404e24f1b",
+    "bytes": 24467
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/ai-is-not-about-us/index.html",
+    "sha256": "1daae3eeff5d20471a2cbbd46a502b7dcaed2964105d2316fe667004700ffec9",
+    "bytes": 14415
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/baseball-bats/index.html",
+    "sha256": "de8768c602910cebb7d7dc69b9786e5eb5e8f8e5a76756c4c42389348f4d0c1d",
+    "bytes": 18034
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/building-infrastructure/index.html",
+    "sha256": "2bbaacf2ef7dcee5886242a96b2aa1549b62ff58143846de6755757e8542dd8d",
+    "bytes": 18494
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/civic-design-failure/index.html",
+    "sha256": "ca93bfab4452023f9265e00f5f09c99a8b80b4ee75dc333ae00e7726577aebf0",
+    "bytes": 19595
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/closed-loops-why-communities-leak-value/index.html",
+    "sha256": "d5a04ef2b5ffe1da8a21b65acc0918ec3486c512d44c6cce295d28d3864e654e",
+    "bytes": 29655
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/compounding-bad-luck/index.html",
+    "sha256": "b34839c491aadbb8290b0868211e4676c5859d1a36a5b8783ab4b163842aa35c",
+    "bytes": 20135
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/debt-slavery-treasury/index.html",
+    "sha256": "6e4bd9eac4eb72b4581a3ee67635a7621328b318f7601ce260c13ba7e2d77bad",
+    "bytes": 19088
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/dignity-is-a-systems-output/index.html",
+    "sha256": "d547977d7a485293e9e618fd0a0acf2758182f88bfe8abdfc526d3eba3ad77c9",
+    "bytes": 19489
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/from-friction-to-first-test/index.html",
+    "sha256": "21eb10d0bb3864f79fa90c3e014b61d3874a607caacffeaf18c9176a9a215dc8",
+    "bytes": 28898
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/if-luck-is-structural/index.html",
+    "sha256": "8b7755b8a17739898a80620782c4b28c191a293b4bb0fdee0919bd614d7c9389",
+    "bytes": 18525
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/learning-labs-what-education-becomes-after-ai/index.html",
+    "sha256": "cc34ab71137bf3378e581ed2bf0563b14b294794850e46b872b859092f842c55",
+    "bytes": 26222
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/medium-is-the-message/index.html",
+    "sha256": "ab0e35e4afaa9cf5e1711bd26ce7579b58ebe0bb76f8aa9e05a993c05ffc6034",
+    "bytes": 19979
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/real-systems-incentives/index.html",
+    "sha256": "cc8ed93780845606349b21354cc685a286913819d9a1faabdb73ea7ce8d0fb21",
+    "bytes": 18967
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/run-the-loop-early/index.html",
+    "sha256": "59f4fe6106280702aa59bb738b879439ecfe8b94f1b35ca817fe29ba1ab2f34a",
+    "bytes": 28723
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/schools-built-for-a-different-economy/index.html",
+    "sha256": "96a05921bcc99e3daa3654c1d7237832ea107ae44f2860b8dd03f6ccd5f71a74",
+    "bytes": 20998
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/shopify-for-youth-programs/index.html",
+    "sha256": "1591dee16ba897c3967baccfa7d7ef30d7b238e6155529655ff924a5e008ca61",
+    "bytes": 20923
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/the-future-of-work-is-a-design-problem/index.html",
+    "sha256": "1c0d612f40f2ad8c3933e2370589656b2d803246cdde2c2f7c7151ff68cc375f",
+    "bytes": 16769
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/the-maker-market-is-not-a-presentation/index.html",
+    "sha256": "ed9d6b1f4c82c11c5df7ac9cf86b70bc2d378b9c2570018d70b3415a82f7846d",
+    "bytes": 19749
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/the-misaligned-compass/index.html",
+    "sha256": "14c44f71171e7dc1d7c3a28a3d477c94a8cb2ac2670c7a2314b4235cde23e372",
+    "bytes": 19736
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/the-money-club-as-a-deployable-education-system/index.html",
+    "sha256": "6ecbbc7fe832979d850c4c1747119cb481519ba145d5aaca2adfb5c1c05db117",
+    "bytes": 31845
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/we-behave-like-ants/index.html",
+    "sha256": "57cd88828ad6692f4e2e83d529234a96e817d5dc28ab57281594408c78329448",
+    "bytes": 18831
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/what-do-the-wealthy/index.html",
+    "sha256": "74871fe1d38bd4c76b0f95da42f058a802202fb9e9aafe0d388a48b77f725619",
+    "bytes": 19587
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/what-does-it-all-mean/index.html",
+    "sha256": "85cb1e06c3187cb09e44ea25dc0286d58b76502a5b74dddf4d897e0d6dea711c",
+    "bytes": 16519
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/what-systems-literacy-looks-like-at-10/index.html",
+    "sha256": "971e6676ea298b58a0b0c27173c8d913f466e3aad4f5a6caed5ef30e48d86131",
+    "bytes": 26084
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/why-ai-belongs-inside-financial-literacy/index.html",
+    "sha256": "2feb2dd184a7e6f2ab78b4446a1b7ed7d02c41e0ddf8f6528578ba075b3ff169",
+    "bytes": 30145
+  },
+  {
+    "path": "/var/www/jaredgoldberg.ca/public_html/writing/why-roman-law-still-runs-the-world/index.html",
+    "sha256": "c0e660a7d1ac0f78ebc489f51e78502038ce77c547196cef5af999b9ddce4968",
+    "bytes": 23531
+  },
+  {
+    "path": "/etc/nginx/.htpasswd-pixilation-qa",
+    "sha256": "0fcd734cb446b99f7f48fdeda60f94c925457ff81ecb4e69099016c584d6ad5b",
+    "bytes": 43
+  },
+  {
+    "path": "/etc/nginx/.htpasswd-qa-duchamped",
+    "sha256": "1be582f2e2b0c83ede624117ef3ec624329ae6eee3670227eaf2c95010bfc67e",
+    "bytes": 74
+  },
+  {
+    "path": "/etc/nginx/.htpasswd-qa-picarty",
+    "sha256": "419cb4897f02e29665465830f184d6e59d44ed8bbf314b7f170ec5ada6186c4d",
+    "bytes": 120
+  },
+  {
+    "path": "/etc/nginx/.htpasswd-staging-duchamped",
+    "sha256": "797960bfe1b857795af5604919ec31e64a69ba6a36eb717fe953699f3062e06d",
+    "bytes": 46
+  },
+  {
+    "path": "/etc/nginx/fastcgi.conf",
+    "sha256": "dc4a3e6f16eb08000fb4a4ba6aaf9faeb50d55a3eaf152907938632f5b85b3aa",
+    "bytes": 1125
+  },
+  {
+    "path": "/etc/nginx/fastcgi_params",
+    "sha256": "4e0945432e68d9d7cac62356766fbea8652790c15a7332a42af1a78877225c32",
+    "bytes": 1055
+  },
+  {
+    "path": "/etc/nginx/koi-utf",
+    "sha256": "b5f8a6d411db5e5d11d151d50cd1e962444732593adec0e1ef0a8c6eebec63ee",
+    "bytes": 2837
+  },
+  {
+    "path": "/etc/nginx/koi-win",
+    "sha256": "de518a9eafe86c8bc705e296d0ef26135835b46bdc0de01d1d50a630fa5d341e",
+    "bytes": 2223
+  },
+  {
+    "path": "/etc/nginx/mime.types",
+    "sha256": "36c77daa2d85803e87c91ba723dd2bc6aaa6543ae4bd4a569034a7bf8bce464d",
+    "bytes": 5465
+  },
+  {
+    "path": "/etc/nginx/nginx.conf",
+    "sha256": "1076e6df4824be93131ec8f31b4d3d2dfe3e1fe376b396b1a3707b4c02707cd3",
+    "bytes": 1645
+  },
+  {
+    "path": "/etc/nginx/proxy_params",
+    "sha256": "7cff43a9768c1112bb074e9f26aaa1173da6ef85a7a20838242e846835c8eeb2",
+    "bytes": 180
+  },
+  {
+    "path": "/etc/nginx/scgi_params",
+    "sha256": "f27b2027c571ccafcfb0fbb3f54d7aeee11a984e3a0f5a1fdf14629030fc9011",
+    "bytes": 636
+  },
+  {
+    "path": "/etc/nginx/uwsgi_params",
+    "sha256": "015cb581c2eb84b1a1ac9b575521d5881f791f632bfa62f34b26ba97d70c0d4f",
+    "bytes": 664
+  },
+  {
+    "path": "/etc/nginx/win-utf",
+    "sha256": "400bc5c78ad9e194069f8ce65db4284378fc95a89a70b17f4b0150a9af54b05b",
+    "bytes": 3071
+  },
+  {
+    "path": "/etc/nginx/conf.d/00-default-deny.conf",
+    "sha256": "0a2341d1c4d4367a6c3ecda1b3ee4d75400a59d67f20e41117a1189acb4e03ed",
+    "bytes": 354
+  },
+  {
+    "path": "/etc/nginx/conf.d/99-client-max-body-size.conf",
+    "sha256": "134729ab8453ad551fe56a94c695ba6dbf7fbd4653a09faec9e13a88b2a75c3e",
+    "bytes": 27
+  },
+  {
+    "path": "/etc/nginx/held-sites/the-money-club.org.enabled-entry",
+    "sha256": "3b4fcbfeaf886b109f09aa7bd2996d4ce0c34dcf58798c1b8147199a8a6825d0",
+    "bytes": 4483
+  },
+  {
+    "path": "/etc/nginx/sites-available/default",
+    "sha256": "ce0901350a021608139b5639cf4ccd7717bef8c3a9e4f79031eb46386b67b03f",
+    "bytes": 2412
+  },
+  {
+    "path": "/etc/nginx/sites-available/duchamped.com",
+    "sha256": "fae2969c338ae5457e9081d2520ba30f946bf1cc8ff8e9f8591238d7ab5262bf",
+    "bytes": 4117
+  },
+  {
+    "path": "/etc/nginx/sites-available/duchamped.com.bak.2025-08-19-2044",
+    "sha256": "4bddee0edb068b49e571a5ec79401e4122468f14150be3ca697c84b7488f3601",
+    "bytes": 2064
+  },
+  {
+    "path": "/etc/nginx/sites-available/duchamped.com.bak.2025-08-19-2046",
+    "sha256": "30fb51487f5db2321d589496f3933c601d88379acbeefd09162e326f32f414f7",
+    "bytes": 2043
+  },
+  {
+    "path": "/etc/nginx/sites-available/duchamped.com.bak.2025-08-20-160516",
+    "sha256": "21347625f17a3c146f7bb0e121a68e37725bd57273f4c1c000c0cfda4e2e5148",
+    "bytes": 2270
+  },
+  {
+    "path": "/etc/nginx/sites-available/duchamped.com.bak.2025-08-20-160845",
+    "sha256": "21347625f17a3c146f7bb0e121a68e37725bd57273f4c1c000c0cfda4e2e5148",
+    "bytes": 2270
+  },
+  {
+    "path": "/etc/nginx/sites-available/duchamped.com.broken.2025-08-19-2051",
+    "sha256": "22950bddc0987f2b8706ecc0aad2aaedf6fdccf4d8752b9b9542c5ab9e5d55db",
+    "bytes": 2332
+  },
+  {
+    "path": "/etc/nginx/sites-available/giftshop-media-validation.duchamped.com",
+    "sha256": "07827d0906446a12ed937c51f0819cf84af3cc46aa97fffddc9eb1b3f3ec9b75",
+    "bytes": 3003
+  },
+  {
+    "path": "/etc/nginx/sites-available/insertcatchytitlehere.com",
+    "sha256": "0467cba7db43122df0817376c80aa8de3ae8953e7de2feacdd0edf6a3d651182",
+    "bytes": 3046
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredgoldberg.ca",
+    "sha256": "176ba05a105b75aeadaa82011c982b7e0d43d946bf08ab1ea62dc6166cdad65b",
+    "bytes": 4676
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredgoldberg.ca.bak.20260512220755",
+    "sha256": "ac7064960a537b07ab629c364598041d0d0ac2f533e6d0b577cbcf0abd36ed34",
+    "bytes": 4232
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredgoldberg.org",
+    "sha256": "bfee59627ac23e2de1a882fd844b93eecb9a44ba06aa1778b6b60911620ff1f9",
+    "bytes": 3691
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredthejew.com",
+    "sha256": "6c2ec3ba699dc018f492eaae4f29ef6bd9d1af3810f1fb30b13aa9f0d55f1299",
+    "bytes": 460
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredthejew.com.bak.2025-11-06-0404",
+    "sha256": "69c12910fc3205f8f3de5c2d38aaf0ff0735febb8d489c4e14fc54d209c72c84",
+    "bytes": 938
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredthejew.com.bak.2025-11-09-2220",
+    "sha256": "c2d4c860bc164021e8f820e3d6b748ee6dcda52ff7b9ee9765a424a505ab832d",
+    "bytes": 3067
+  },
+  {
+    "path": "/etc/nginx/sites-available/jaredthejew.com.pre-containment-20260912T145829Z",
+    "sha256": "c4ef66ef35117fb25443b66834c0bd53c8b933ebb8963c4c1c38b790048a3168",
+    "bytes": 3461
+  },
+  {
+    "path": "/etc/nginx/sites-available/picarty.com",
+    "sha256": "b50fc3ffcfaec3e0d0679fdf59950e5831f3bf9cb8065463f3a6899fe5a742e7",
+    "bytes": 772
+  },
+  {
+    "path": "/etc/nginx/sites-available/picarty.com.ui02-pre",
+    "sha256": "680be55a1d3c4568f6296978df1d80041454b82f833fd812accd5bd375faaddc",
+    "bytes": 600
+  },
+  {
+    "path": "/etc/nginx/sites-available/pixilation.app",
+    "sha256": "8b66713525e968e507328caf606120d96604a77c3f20bd51e8036a044f54b344",
+    "bytes": 113
+  },
+  {
+    "path": "/etc/nginx/sites-available/pixilation.org",
+    "sha256": "3fa97e3a5b54e57b6a48c6b0cf0d6ac7188b86858d6f110a91a0b57cdfd6bc41",
+    "bytes": 4203
+  },
+  {
+    "path": "/etc/nginx/sites-available/qa.duchamped.com",
+    "sha256": "80ca1ae6d5dbd690170ae47e632e0fde8288011470e2ed51165c698c540c8a05",
+    "bytes": 2000
+  },
+  {
+    "path": "/etc/nginx/sites-available/qa.insertcatchytitlehere.com",
+    "sha256": "2814f122b1d64fe72506b4ab6dad4f17127f80f3c69c2ae9d608a9375c70b019",
+    "bytes": 3657
+  },
+  {
+    "path": "/etc/nginx/sites-available/qa.insertcatchytitlehere.com.bak.20261031T160000Z",
+    "sha256": "80367b540976046fe73994c357d45e2da19b2aaf525b7a6d1ca1620982883daf",
+    "bytes": 2968
+  },
+  {
+    "path": "/etc/nginx/sites-available/qa.jaredgoldberg.org",
+    "sha256": "afd4c1c2165b3a55ea06e1f00c388be69c32f3242d0371bf08f99f7a5ec4464b",
+    "bytes": 3501
+  },
+  {
+    "path": "/etc/nginx/sites-available/qa.jaredgoldberg.org.20260920T014117Z.bak",
+    "sha256": "27087fe9a071efa6af8cf287f11980a8676b5a4020fea26515b71ab0481926ba",
+    "bytes": 2388
+  },
+  {
+    "path": "/etc/nginx/sites-available/qa.picarty.com",
+    "sha256": "63fb139143f80b683fe233f79fbcd2ba37eab5fd22ed9eda7f09360d607dc02c",
+    "bytes": 1359
+  },
+  {
+    "path": "/etc/nginx/sites-available/staging.duchamped.com",
+    "sha256": "c86c0ecbc5087b6f40986f089586801f097dd3932cb9377e2be79aedd659d0a3",
+    "bytes": 1384
+  },
+  {
+    "path": "/etc/nginx/sites-available/stratum-validation.duchamped.com",
+    "sha256": "fbaafdd14ee20661156f5135e9029f147c0174fbf62067dd65943b809d48334f",
+    "bytes": 2954
+  },
+  {
+    "path": "/etc/nginx/sites-available/the-money-club.org",
+    "sha256": "ab603d7d4d1ad6eb4b3f50bb522086347684bdf230d895224939565d16d11b1f",
+    "bytes": 1228
+  },
+  {
+    "path": "/etc/nginx/sites-available/thesubversiveartist.com",
+    "sha256": "b8856615672e862f224b59fa15a64f2e0eb078108fe6326bc28633252ab8a9e8",
+    "bytes": 2486
+  },
+  {
+    "path": "/etc/nginx/sites-available/tmc-restoration-test",
+    "sha256": "909532c1ab28e96ec5d00d05ac9441e5f1231298520a0816d7c5ce8b47e91fcd",
+    "bytes": 862
+  },
+  {
+    "path": "/etc/nginx/sites-available/tsa-qa-loopback",
+    "sha256": "f46789c7acb67bc429943a60fd8912088ea920f3783f75f395c9e9b56968bd74",
+    "bytes": 2113
+  },
+  {
+    "path": "/etc/nginx/sites-available/wp-clone-thesubversiveartist-preview",
+    "sha256": "077056751f92b417ad257d4770152feeb15869b50c6343d99d4ae5e93bb9b33b",
+    "bytes": 1846
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/duchamped.com",
+    "link": "/etc/nginx/sites-available/duchamped.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/giftshop-media-validation.duchamped.com",
+    "link": "/etc/nginx/sites-available/giftshop-media-validation.duchamped.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/insertcatchytitlehere.com",
+    "link": "/etc/nginx/sites-available/insertcatchytitlehere.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/jaredgoldberg.ca",
+    "link": "/etc/nginx/sites-available/jaredgoldberg.ca"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/jaredgoldberg.org",
+    "link": "/etc/nginx/sites-available/jaredgoldberg.org"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/jaredthejew.com",
+    "link": "/etc/nginx/sites-available/jaredthejew.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/picarty.com",
+    "link": "/etc/nginx/sites-available/picarty.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/pixilation.app",
+    "link": "/etc/nginx/sites-available/pixilation.app"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/pixilation.org",
+    "link": "../sites-available/pixilation.org"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/qa.duchamped.com",
+    "link": "/etc/nginx/sites-available/qa.duchamped.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/qa.insertcatchytitlehere.com",
+    "link": "/etc/nginx/sites-available/qa.insertcatchytitlehere.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/qa.jaredgoldberg.org",
+    "link": "/etc/nginx/sites-available/qa.jaredgoldberg.org"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/qa.picarty.com",
+    "link": "/etc/nginx/sites-available/qa.picarty.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/staging.duchamped.com",
+    "link": "/etc/nginx/sites-available/staging.duchamped.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/stratum-validation.duchamped.com",
+    "link": "/etc/nginx/sites-available/stratum-validation.duchamped.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/the-money-club.org",
+    "link": "/etc/nginx/sites-available/the-money-club.org"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/thesubversiveartist.com",
+    "link": "/etc/nginx/sites-available/thesubversiveartist.com"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/tsa-qa-loopback",
+    "link": "/etc/nginx/sites-available/tsa-qa-loopback"
+  },
+  {
+    "path": "/etc/nginx/sites-enabled/wp-clone-thesubversiveartist-preview",
+    "link": "/etc/nginx/sites-available/wp-clone-thesubversiveartist-preview"
+  },
+  {
+    "path": "/etc/nginx/snippets/fastcgi-php.conf",
+    "sha256": "a9dd98bf9631d727f0a846a9c7f4fe6193468a714c782df26d5cc9a7756411f2",
+    "bytes": 423
+  },
+  {
+    "path": "/etc/nginx/snippets/snakeoil.conf",
+    "sha256": "69de463039725a6636b5a3ca87a0968dde646279bc8bb4419d200f547448a55a",
+    "bytes": 217
+  },
+  {
+    "path": "/etc/nginx/snippets/static-assets-duchamped.conf",
+    "sha256": "64a28612117b69fce7f695239b488e9967c0fc5f25f6aed9252957e6b3cc4d96",
+    "bytes": 800
+  }
+]

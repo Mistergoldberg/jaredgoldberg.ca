@@ -15,14 +15,14 @@ Protected QA activation is authorized. Production activation, routing, analytics
 - [x] QA-only activation authorized; origin host identity and production/config hash inventory recorded.
 - [x] QA bootstrap denies website access pending certificate/authentication; full Nginx configuration passes.
 - [x] Unique credentials outside Git; QA-only origin password file prepared.
-- [ ] QA DNS-only A record verified.
-- [ ] QA certificate, SAN, expiry and renewal configuration verified.
-- [ ] Full HTTPS authentication vhost tested and active.
-- [ ] Exact committed/exported artifact independently reproduced and uploaded/hash-verified.
-- [ ] All 41 pages/425 files authenticated; anonymous/wrong credentials/direct origin denied; noindex/no-store and non-GET restrictions verified.
-- [ ] Candidate → protected maintenance → candidate rollback rehearsal completed.
-- [ ] Production document-root and unrelated Nginx hashes unchanged after QA activation.
-- [ ] All existing browser suites and protected-host cross-browser checks completed.
+- [x] QA DNS-only A record verified.
+- [x] QA certificate, SAN, expiry and renewal configuration verified.
+- [x] Full HTTPS authentication vhost tested and active.
+- [x] Exact committed/exported artifact independently reproduced and uploaded/hash-verified.
+- [x] All 41 pages/425 files authenticated; anonymous/wrong credentials/direct origin denied; noindex/no-store and non-GET restrictions verified.
+- [x] Candidate → protected maintenance → candidate rollback rehearsal completed.
+- [x] Production document-root and unrelated Nginx hashes unchanged after QA activation.
+- [x] Existing local browser suites and protected-host Chromium checks completed. Firefox/WebKit remain outstanding: pinned tooling does not support this mac12-arm64 workstation.
 
 ## Remaining production gates
 

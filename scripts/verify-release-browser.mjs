@@ -1,7 +1,7 @@
 import {chromium} from 'playwright';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import assert from 'node:assert/strict';
-const results=[];await mkdir('docs/screenshots/phase-3a',{recursive:true});
+const results=[],screenshots=process.env.REVIEW_PHASE?`docs/screenshots/phase-${process.env.REVIEW_PHASE.replace(/^0/,'')}`:'docs/screenshots/phase-3a';await mkdir(screenshots,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 try{
  for(const [environment,port] of [['staging',4174],['production',4175]]){
@@ -19,7 +19,7 @@ try{
    assert.equal(await page.locator('form').count(),0);const booking=page.getByRole('link',{name:'Book a call',exact:true});assert.equal(await booking.getAttribute('href'),'https://calendly.com/me-mistergoldberg/30min');
    await booking.focus();await page.keyboard.press('Tab');await page.keyboard.press('Shift+Tab');assert.ok(await booking.evaluate(e=>e.matches(':focus-visible')));
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-   await page.screenshot({path:`docs/screenshots/phase-3a/${environment}-contact-${width}.png`,fullPage:true});
+   await page.screenshot({path:`${screenshots}/${environment}-contact-${width}.png`,fullPage:true});
   }
   await page.goto(origin+'/writing/#section-2');assert.ok(await page.locator('#arc-1').evaluate(e=>e.open));
   await page.goto(origin+'/writing/#section-7');await page.waitForURL(origin+'/writing/foreword/#section-7');assert.ok(await page.locator('#section-7').isVisible());
@@ -31,5 +31,5 @@ try{
   assert.equal((await page.request.post(origin+'/contact/',{data:'synthetic'})).status(),405);
   results.push({environment,htmlPages:41,contactWidths:[390,834,1440],canonicalAndNoAnalytics:true,legacyFragments:true,galleryRuntime:true,privatePathsBlocked:true,nonGetRejected:true,errors,missing,blockedExternalOrigins:[...new Set(external.map(u=>new URL(u).origin))],performance,performanceScope:'Unthrottled localhost smoke measurement, not field/Core Web Vitals evidence.'});await context.close();
  }
- await writeFile('docs/release/evidence/release-browser.json',JSON.stringify(results,null,2)+'\n');console.log('Release browser checks passed in staging and production.');
+ await writeFile(process.env.REVIEW_PHASE?`docs/release/evidence/${process.env.REVIEW_PHASE}-release-browser.json`:'docs/release/evidence/release-browser.json',JSON.stringify(results,null,2)+'\n');console.log('Release browser checks passed in staging and production.');
 }finally{await browser.close();}

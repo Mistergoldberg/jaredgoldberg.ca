@@ -1,0 +1,7 @@
+{
+  "platform": "mac12-arm64",
+  "playwright": "1.63.0",
+  "firefox": "Installation rejected: Playwright does not support firefox on mac12-arm64",
+  "webkit": "Installation rejected: Playwright does not support webkit on mac12-arm64",
+  "status": "Outstanding: run on supported workstation; physical iOS/Android and manual assistive technology also outstanding."
+}

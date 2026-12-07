@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "productionOriginRoutes": {
+    "/": 200,
+    "/money/": 200,
+    "/photography/": 410
+  },
+  "unchangedProtectedEntries": 141,
+  "productionAnalytics": "Existing analytics-placeholders.js?v=20260427-ga4 reference and all production script bytes unchanged; no script executed by verification.",
+  "publicEdgeLimitation": "Python urllib probe receives Cloudflare 403/challenge, as in 03A. No Cloudflare proxy configuration changed.",
+  "productionDeployment": false,
+  "productionRoutingChanges": false,
+  "newBackup": false,
+  "merge": false
+}

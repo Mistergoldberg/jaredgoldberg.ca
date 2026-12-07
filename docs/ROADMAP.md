@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-03B, 2026-12-07. Protected QA activation authorized and in progress; production and merge remain unauthorized. See release/JG-REDESIGN-03B-HANDOFF.md.
+Status: JG-REDESIGN-03B, 2026-12-07. Protected QA active with verified TLS, origin authentication and rehearsed rollback; production and merge remain unauthorized. See release/JG-REDESIGN-03B-HANDOFF.md.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -101,6 +101,7 @@ Completed in 03A: tracked publication path/checksum inventory replaces historica
 
 - Owner discontinued mandatory future Backblaze backups, Object Lock verification and Cloudflare disaster-recovery exports. No new backup or schedule. JG-BACKUP-01 completed successfully; implementation, snapshot and evidence remain historical and untouched.
 - Current release gate uses exact Git/artifact identity, checksum verification, locking, immutable releases, atomic activation and verified in-place predecessor retention. It has no backup receipt dependency.
-- Added isolated gate/filesystem tests and a QA-only host adapter. QA bootstrap serves no website content pending DNS, TLS and origin authentication.
+- Added isolated gate/filesystem tests and a QA-only host adapter. QA origin authentication, TLS, DNS-only hostname and exact artifact are active; candidate/maintenance/candidate rollback passed.
 - Production root, routing, analytics and student access remain protected. Pending editorial decisions remain pending; production authorization is separate.
+- All 141 protected production/configuration inventory entries remain unchanged. Automated gallery zoom restriction and missing heading, unsupported local Firefox/WebKit, physical-device/manual screen-reader checks and editorial acceptance remain explicit production gates.
 - Execution evidence, host rollback and browser/device status are recorded in release/JG-REDESIGN-03B-HANDOFF.md.

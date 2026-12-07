@@ -1,0 +1,31 @@
+{
+  "engine": "chromium",
+  "sourceCommit": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382",
+  "files": 425,
+  "pages": 41,
+  "errors": [],
+  "screenshots": [
+    "docs/screenshots/phase-3b/chromium-home-390.png",
+    "docs/screenshots/phase-3b/chromium-field-guide-390.png",
+    "docs/screenshots/phase-3b/chromium-essay-390.png",
+    "docs/screenshots/phase-3b/chromium-about-390.png",
+    "docs/screenshots/phase-3b/chromium-contact-390.png",
+    "docs/screenshots/phase-3b/chromium-photography-390.png",
+    "docs/screenshots/phase-3b/chromium-home-1440.png",
+    "docs/screenshots/phase-3b/chromium-field-guide-1440.png",
+    "docs/screenshots/phase-3b/chromium-essay-1440.png",
+    "docs/screenshots/phase-3b/chromium-about-1440.png",
+    "docs/screenshots/phase-3b/chromium-contact-1440.png",
+    "docs/screenshots/phase-3b/chromium-photography-1440.png"
+  ],
+  "blockedExternalOrigins": [
+    "https://fonts.googleapis.com"
+  ],
+  "accessibilityScope": "Automated semantic/keyboard/layout checks; manual VoiceOver/NVDA and physical devices outstanding.",
+  "fullHttpIntegrity": true,
+  "everyFileAnonymousAndWrongCredentialsDenied": true,
+  "privateFilesExcluded": true,
+  "postDenied": true,
+  "galleryHeadingLimitation": "Preserved legacy gallery has no h1; record for accessibility review.",
+  "status": "PASS"
+}
