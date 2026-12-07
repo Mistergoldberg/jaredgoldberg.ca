@@ -1,5 +1,10 @@
 # Changelog
 
+## JGCA-03 — December 7, 2026 · v1.0.3
+
+- Changed shared site and photography accent colours to `#ff0033`.
+- Deployed through the existing release process; build and production integrity checks passed.
+
 ## JGCA-02 — December 7, 2026 · v1.0.2
 
 - Changed shared contact headings to “Need a hand?” while preserving the paragraph.
