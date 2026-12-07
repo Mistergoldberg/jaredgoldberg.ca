@@ -8,13 +8,13 @@ Production remains v1.0.0, deployed source `14b44d16969484cf803a1b9377b638d6f2bb
 
 | Item | Result / remaining action |
 |---|---|
-| Disable Cloudflare-injected analytics | **Waiting for authenticated dashboard access.** The connected dashboard stops at a human-verification challenge. No setting changed; no CAPTCHA bypass attempted. |
-| Targeted legacy-script purge | **Not performed; dashboard access required.** The exact URL now returns the expected analytics-disabled bytes from the observed edge. This is not evidence that a purge was performed or that every edge cache was cleared. |
-| Verify no unwanted analytics attempts | **Not yet satisfied.** All 42 observed attempts are Cloudflare beacon loads, blocked by CSP before delivery. No GA4 or Mailtrap attempt was observed in this sample. Recheck after disabling injection. |
-| Search Console indexing/sitemap/error review | **Waiting for account sign-in.** Connected Search Console leads to Google sign-in. Actual indexing, submitted-sitemap status and unexpected URL-error reports were not accessible. Public sitemap checks below are not a substitute for Google's reports. |
+| Disable Cloudflare-injected analytics | **Complete.** Jared selected Disable for .ca RUM and confirmed saving it in his authenticated dashboard. Fresh public HTML contains no injected beacon on all 42 checked pages. |
+| Targeted legacy-script purge | **Complete, owner-confirmed.** Jared confirmed the exact-URL custom purge. The script matches the analytics-disabled release hash; no global purge was requested. |
+| Verify no unwanted analytics attempts | **Passed.** Fresh Chrome loads of all 41 sitemap pages plus /money/ recorded zero Cloudflare/GA4/Mailtrap attempts. CSP is unchanged on all 42 pages. |
+| Search Console indexing/sitemap/error review | **Pending owner-assisted review.** Continue in Jared's browser with the .ca Sitemaps and Page indexing reports. Public sitemap checks below are not a substitute for Google's reports. |
 | Demonstrated consequential defects | None found in the scoped public URL/resource check beyond the known beacon cleanup. No runtime correction or deployment made. |
 
-The user was asked to complete dashboard verification and Search Console sign-in in the connected browser. Do not request passwords in chat or commit account material.
+The initial connected browser was headless and inaccessible to Jared. A visible browser was opened, then Jared chose a guided walkthrough in his own authenticated browser and completed the Cloudflare actions there. Dashboard completion is owner-reported; the public effects below were independently checked. Do not request passwords in chat or commit account material.
 
 Exact purge target:
 
@@ -22,11 +22,11 @@ Exact purge target:
 https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass
 ```
 
-Latest response: HTTP 200, `CF-Cache-Status: MISS`, SHA-256 `f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305`, matching the disabled release asset. Earlier release evidence recorded a different cached hash; retain that evidence as historical. A scoped dashboard purge remains requested when access is available. Do not purge the whole site.
+Post-purge command-line response: HTTP 200, `CF-Cache-Status: MISS`; the subsequent fresh browser check returned `HIT` with the same current bytes. SHA-256: `f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305`, matching the disabled release asset. Earlier release evidence recorded a different cached hash; retain that evidence as historical. Jared confirmed the scoped purge; the subsequent HIT contains the correct release asset.
 
-Once authenticated, disable beacon injection only for jaredgoldberg.ca, purge that exact URL, verify the setting and fresh browser requests, and record the result here. Keep the CSP unchanged. In the verified .ca Search Console property, review indexing/exclusion reasons, last sitemap read/status and unexpected URL failures; investigate demonstrated issues before making any changes. No mass indexing or removal requests are part of closeout.
+Cloudflare cleanup is complete and the CSP was retained. Next, in the verified .ca Search Console property, review indexing/exclusion reasons, last sitemap read/status and unexpected URL failures; investigate demonstrated issues before making any changes. No mass indexing or removal requests are part of closeout.
 
-## Public verification completed
+## Public verification before cleanup
 
 A one-time read-only check using the already-installed Chrome/Playwright tooling produced [sanitized evidence](release/evidence/closeout-01/public-check.json). No test suite, dependency, schedule or infrastructure was added.
 
@@ -38,7 +38,11 @@ A one-time read-only check using the already-installed Chrome/Playwright tooling
 - Protected QA: anonymous request still returns 401. This check does not claim a new authenticated full-QA audit.
 - CSP consistently remains `script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'`.
 
-No Cloudflare configuration, Nginx configuration, production files, QA files, release pointers, analytics integration or mail integration changed. No disruptive production rollback was run.
+This initial check made no configuration change. Jared subsequently disabled only .ca RUM injection and purged the single script through his dashboard. Nginx configuration, production/QA files, release pointers and mail integration remain unchanged. No disruptive production rollback was run.
+
+## Verification after owner-completed Cloudflare cleanup
+
+[Fresh verification evidence](release/evidence/closeout-01/after-cloudflare-cleanup.json) records all 41 sitemap pages plus the retained resource hub: HTTP 200, no beacon in HTML, zero observed Cloudflare/GA4/Mailtrap request attempts, no same-origin resource errors and unchanged CSP on every checked page. The exact legacy script has the expected disabled-release SHA-256. This was a one-time check using existing tooling, with no new test infrastructure or site deployment.
 
 ## Ordinary maintenance, not project blockers
 

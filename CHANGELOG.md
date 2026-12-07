@@ -5,7 +5,7 @@
 - Recorded acceptance of the completed redesign/production launch and transition to ordinary maintenance.
 - Updated roadmap, maintenance instructions and current README status; retained historical release evidence.
 - Verified 41 public sitemap pages, canonical/indexability directives, preserved CSP and anonymous QA protection without deployment.
-- Recorded the now-current legacy script bytes and remaining CSP-blocked Cloudflare beacon attempts. Dashboard cleanup and Google Search Console review still require authenticated access.
+- Initially recorded the current legacy script bytes and CSP-blocked beacon attempts. Jared subsequently disabled RUM injection and confirmed the exact-URL purge; fresh checks of 42 pages found no beacon injection or analytics attempts, with CSP unchanged. Search Console review remains pending.
 - Reclassified unsupported browser automation and outstanding manual accessibility checks as maintenance items; no infrastructure or runtime changes.
 
 ## JG-REDESIGN-01C · Professional practice · 2026-12-05

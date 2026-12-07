@@ -4,8 +4,8 @@ Status: **CLOSED — ordinary website maintenance**, JG-CLOSEOUT-01, 2026-12-07.
 
 ## Current maintenance scope
 
-1. Disable Cloudflare-injected analytics using authenticated dashboard access.
-2. Purge only `https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass`, then verify the unwanted analytics attempts are absent. Retain the existing CSP.
+1. **Complete:** Jared disabled Cloudflare-injected analytics through his authenticated dashboard.
+2. **Complete:** Jared confirmed purging only `https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass`. Fresh checks of all 41 sitemap pages plus /money/ show zero analytics attempts; the script hash is correct and CSP is unchanged.
 3. Review the verified .ca Google Search Console property for indexing, sitemap status and unexpected URL errors; distinguish Google's reports from public HTTP/sitemap checks.
 4. Correct demonstrated consequential defects. Future development needs a specific content, functionality or business requirement.
 
