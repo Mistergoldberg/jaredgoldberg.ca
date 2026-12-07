@@ -6,6 +6,8 @@ Status: **CLOSED — ordinary website maintenance**, JG-CLOSEOUT-01, 2026-12-07.
 
 **Deployed: v1.0.1**, JGCA-01 (2026-12-07): owner-requested homepage portrait replacement with `Jared-Profile-4-3.jpg` and site-wide accent `#871721`. Direct production rollout is authorized; browser QA and test suites are waived for this increment. Retain the established build/package and deployment integrity checks. See [JGCA-01 release record](JGCA-01.md).
 
+JGCA-02: update the shared contact heading to “Need a hand?” and link “Start a conversation” directly to Calendly. Continuing the authorized direct rollout workflow without browser QA.
+
 ## Current maintenance scope
 
 1. **Complete:** Jared disabled Cloudflare-injected analytics through his authenticated dashboard.

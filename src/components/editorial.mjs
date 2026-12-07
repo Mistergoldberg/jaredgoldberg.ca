@@ -32,8 +32,8 @@ export function essayCard(w,{illustrated=true,imageContext='card'}={}) {
 export function essayGrid(items=writing,{illustrated=true}={}) {
   return `<section class="writing" aria-labelledby="writing-title"><div class="wrap">${sectionHeading('From the field guide',{id:'writing-title',action:{href:'/writing/',label:'All essays'}})}<div class="essay-grid layout-grid${items.length===1&&illustrated?' essay-grid--single':items.length===2?' essay-grid--pair':''}">${items.map(w=>essayCard(w,{illustrated,imageContext:items.length===1?'hero':'card'})).join('')}</div></div></section>`;
 }
-export function contact(heading='Have a problem to solve?') {
-  return `<section class="contact layout-contact wrap" id="contact" aria-labelledby="contact-title"><div class="stack"><p class="eyebrow">Get in touch</p><h2 id="contact-title">${e(heading)}</h2><p>${e(contactCopy)}</p></div><a class="button" href="/contact/">Start a conversation</a></section>`;
+export function contact(heading='Need a hand?') {
+  return `<section class="contact layout-contact wrap" id="contact" aria-labelledby="contact-title"><div class="stack"><p class="eyebrow">Get in touch</p><h2 id="contact-title">${e(heading)}</h2><p>${e(contactCopy)}</p></div><a class="button" href="https://calendly.com/me-mistergoldberg/30min">Start a conversation</a></section>`;
 }
 
 export function editorialFigure(media,{caption,credit,eager=false}={}) {

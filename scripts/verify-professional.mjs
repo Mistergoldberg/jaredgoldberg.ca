@@ -18,7 +18,7 @@ try{
    assert.deepEqual(await page.locator('.case-section').evaluateAll(xs=>xs.map(x=>x.id)),source.sections.map(s=>s.id));
    assert.deepEqual(await page.locator('.case-index a').evaluateAll(xs=>xs.map(x=>x.hash.slice(1))),source.sections.map(s=>s.id));
    assert.equal(await page.locator('.case-navigation [aria-current="page"]').getAttribute('href'),record.path);
-   assert.equal(await page.locator('#contact-title').innerText(),'Have a problem to solve?');
+   assert.equal(await page.locator('#contact-title').innerText(),'Need a hand?');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    await page.evaluate(()=>document.documentElement.style.fontSize='200%');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,record.id+' enlarged '+width);await page.evaluate(()=>document.documentElement.style.fontSize='');
    await page.evaluate(()=>{for(const p of document.querySelectorAll('.case-prose p')){const a=p.getBoundingClientRect(),b=p.parentElement.getBoundingClientRect();if(Math.abs(a.left-b.left)>1||Math.abs(a.right-b.right)>1)throw new Error('Reading edges differ');}});
