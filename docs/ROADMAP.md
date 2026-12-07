@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-03A, 2026-12-06. Release architecture and local staging/production candidates prepared. Protected staging activation remains HOLD pending authorization and infrastructure gates; no merge or deployment.
+Status: JG-REDESIGN-03B, 2026-12-07. Protected QA activation authorized and in progress; production and merge remain unauthorized. See release/JG-REDESIGN-03B-HANDOFF.md.
 
 ## Phase 1 — Foundation and first editorial page
 
@@ -96,3 +96,11 @@ Completed in 03A: tracked publication path/checksum inventory replaces historica
 - Added release integrity/link/security/browser checks, a deterministic local package and Git-free build verification. Patched the existing Sharp development dependency without regenerating images.
 - Prepared nine release documents and unapplied QA/production-route proposals. Pending creative decisions are explicit. No infrastructure activation, merge or production deployment is authorized.
 - Next: approve protected QA infrastructure, verify authentication/TLS and full rollback, then complete cross-browser/device/editorial gates. See release/RELEASE-CHECKLIST.md.
+
+## Phase 3B — Simplified release architecture and protected staging
+
+- Owner discontinued mandatory future Backblaze backups, Object Lock verification and Cloudflare disaster-recovery exports. No new backup or schedule. JG-BACKUP-01 completed successfully; implementation, snapshot and evidence remain historical and untouched.
+- Current release gate uses exact Git/artifact identity, checksum verification, locking, immutable releases, atomic activation and verified in-place predecessor retention. It has no backup receipt dependency.
+- Added isolated gate/filesystem tests and a QA-only host adapter. QA bootstrap serves no website content pending DNS, TLS and origin authentication.
+- Production root, routing, analytics and student access remain protected. Pending editorial decisions remain pending; production authorization is separate.
+- Execution evidence, host rollback and browser/device status are recorded in release/JG-REDESIGN-03B-HANDOFF.md.

@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "portraitComposition": true,
+      "legacyFragments": true,
+      "keyboardContextLinks": true,
+      "pilotLink": true
+    },
+    {
+      "width": 390,
+      "portraitComposition": true,
+      "legacyFragments": true,
+      "keyboardContextLinks": true,
+      "pilotLink": true
+    }
+  ],
+  "noJavaScript": true
+}

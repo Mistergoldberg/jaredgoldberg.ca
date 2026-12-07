@@ -1,4 +1,4 @@
-import {chromium} from 'playwright';
+import {launchReviewBrowser} from './review-browser.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {extractEssay} from '../src/components/essay.mjs';
@@ -11,7 +11,7 @@ const slugs=batch==='all'?migration.activeSlugs:migration.batches.find(b=>b.id==
 assert.ok(slugs?.length,'Unknown migration batch');
 const phase=process.env.REVIEW_PHASE||'02a';
 const screenshots=phase==='02a'?'docs/screenshots/phase-2a':`docs/screenshots/phase-${phase.replace(/^0/,'')}`;await mkdir(screenshots,{recursive:true});
-const browser=await chromium.launch({channel:'chrome',headless:true});const results=[],errors=[],externals=new Set();
+const browser=await launchReviewBrowser();const results=[],errors=[],externals=new Set();
 try{
  const page=await browser.newPage();page.on('pageerror',e=>errors.push(e.message));
  for(const slug of slugs){

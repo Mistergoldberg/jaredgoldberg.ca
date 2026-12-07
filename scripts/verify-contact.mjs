@@ -1,18 +1,18 @@
-import {chromium} from 'playwright';
+import {launchReviewBrowser} from './review-browser.mjs';
 import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {guide} from '../src/components/field-guide.mjs';
 import {professional} from '../src/components/professional.mjs';
 const origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
-const screenshots='docs/screenshots/phase-2d';await mkdir(screenshots,{recursive:true});
-const browser=await chromium.launch({channel:'chrome',headless:true});const results=[];
+const screenshots=process.env.REVIEW_PHASE?`docs/screenshots/phase-${process.env.REVIEW_PHASE.replace(/^0/,'')}`:'docs/screenshots/phase-2d';await mkdir(screenshots,{recursive:true});
+const browser=await launchReviewBrowser();const results=[];
 try{
  for(const [device,width] of [['desktop',1440],['tablet',834],['mobile',390]]){
   const page=await browser.newPage({viewport:{width,height:1000}});await page.goto(origin+'/contact/');await page.evaluate(()=>document.fonts.ready);
   assert.equal(await page.locator('.site-nav [aria-current]').textContent(),'Contact');
   assert.equal(await page.getByRole('textbox').count(),5);
   const snapshot=await page.locator('main').ariaSnapshot();assert.match(snapshot,/textbox "Name"/);assert.match(snapshot,/textbox "Email"/);
-  await writeFile(`docs/audit/contact-accessibility-${device}-02d.txt`,snapshot);
+  await writeFile(`docs/audit/contact-accessibility-${device}-${process.env.REVIEW_PHASE||'02d'}.txt`,snapshot);
   await page.screenshot({path:`${screenshots}/contact-${device}.png`,fullPage:true});await page.screenshot({path:`${screenshots}/contact-${device}-top.png`});
   const requests=[];page.on('request',r=>requests.push(r.url()));
   await page.getByLabel('Name',{exact:true}).focus();
@@ -40,5 +40,5 @@ try{
  const original=await readFile('contact/index.html','utf8'),generated=await readFile('dist/contact/index.html','utf8');
  const metadata=s=>s.match(/<meta (?:name="(?:description|twitter:[^"]+)"|property="[^"]+")[^>]*>|<link rel="canonical"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g);
  assert.deepEqual(metadata(generated),metadata(original));assert.ok(generated.includes("form-action 'none'; connect-src 'none'"));
- await writeFile('docs/audit/contact-browser-02d.json',JSON.stringify({results,allSharedCTAs:routes,noJavaScript:true,scriptFailure:true,metadataPreserved:true,screenReaderScope:'Automated accessibility tree, labels, required/invalid states and live regions; no manual assistive-technology session.'},null,2)+'\n');console.log(`Contact checks passed; ${routes.length} shared CTAs navigate correctly.`);
+ await writeFile(`docs/audit/contact-browser-${process.env.REVIEW_PHASE||'02d'}.json`,JSON.stringify({results,allSharedCTAs:routes,noJavaScript:true,scriptFailure:true,metadataPreserved:true,screenReaderScope:'Automated accessibility tree, labels, required/invalid states and live regions; no manual assistive-technology session.'},null,2)+'\n');console.log(`Contact checks passed; ${routes.length} shared CTAs navigate correctly.`);
 }finally{await browser.close();}

@@ -1,9 +1,9 @@
-import {chromium} from 'playwright';
+import {launchReviewBrowser} from './review-browser.mjs';
 import {mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 const origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
-const screenshots='docs/screenshots/phase-2b';await mkdir(screenshots,{recursive:true});
-const browser=await chromium.launch({channel:'chrome',headless:true});const results=[];
+const screenshots=process.env.REVIEW_PHASE?`docs/screenshots/phase-${process.env.REVIEW_PHASE.replace(/^0/,'')}`:'docs/screenshots/phase-2b';await mkdir(screenshots,{recursive:true});
+const browser=await launchReviewBrowser();const results=[];
 try{
  for(const [device,width,height] of [['desktop',1440,1000],['mobile',390,844]]){
   const page=await browser.newPage({viewport:{width,height}});await page.goto(origin+'/about/');
@@ -22,5 +22,5 @@ try{
   results.push({width,portraitComposition:true,legacyFragments:true,keyboardContextLinks:true,pilotLink:true});await page.close();
  }
  const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();await page.goto(origin+'/about/');assert.equal(await page.locator('h1').count(),1);assert.equal(await page.locator('.about-method li').count(),3);assert.equal(await page.locator('a.essay-image').count(),3);await context.close();
- await writeFile('docs/audit/about-browser-02b.json',JSON.stringify({results,noJavaScript:true},null,2)+'\n');console.log('About focused checks passed.');
+ await writeFile(`docs/audit/about-browser-${process.env.REVIEW_PHASE||'02b'}.json`,JSON.stringify({results,noJavaScript:true},null,2)+'\n');console.log('About focused checks passed.');
 }finally{await browser.close();}

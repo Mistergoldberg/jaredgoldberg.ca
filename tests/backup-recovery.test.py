@@ -16,7 +16,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts/backup'))
 import backup as b
 import snapshot as s
-import release_gate as gate
+import historical_release_gate as gate  # Completed JG-BACKUP-01 contract, retained as historical regression.
 
 AGE = Path(os.environ.get('JG_TEST_AGE', shutil.which('age') or str(Path.home() / '.config/jg-backup/tools/age')))
 

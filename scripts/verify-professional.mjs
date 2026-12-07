@@ -1,10 +1,10 @@
-import {chromium} from 'playwright';
+import {launchReviewBrowser} from './review-browser.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {professional,extractProfessional} from '../src/components/professional.mjs';
 const origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
-const screenshots='docs/screenshots/phase-2c';await mkdir(screenshots,{recursive:true});
-const browser=await chromium.launch({channel:'chrome',headless:true});const results=[],errors=[];
+const screenshots=process.env.REVIEW_PHASE?`docs/screenshots/phase-${process.env.REVIEW_PHASE.replace(/^0/,'')}`:'docs/screenshots/phase-2c';await mkdir(screenshots,{recursive:true});
+const browser=await launchReviewBrowser();const results=[],errors=[];
 try{
  for(const record of [professional.featured,...professional.accounts]){
   const source=extractProfessional(await readFile(record.source,'utf8'));
@@ -55,5 +55,5 @@ try{
  const context=await browser.newContext({javaScriptEnabled:false});
  for(const record of professional.accounts){const page=await context.newPage();await page.goto(origin+record.path);assert.equal(await page.locator('.case-section').count(),record.sections.length);assert.equal(await page.locator('.essay-image').count(),1);await page.close();}
  await context.close();assert.deepEqual(errors,[]);
- await writeFile('docs/audit/professional-browser-02c.json',JSON.stringify({project:'JG-REDESIGN-02C',results,noJavaScript:true,browserErrors:errors},null,2)+'\n');console.log(`Passed ${results.length} professional viewport checks.`);
+ await writeFile(`docs/audit/professional-browser-${process.env.REVIEW_PHASE||'02c'}.json`,JSON.stringify({project:'JG-REDESIGN-02C',results,noJavaScript:true,browserErrors:errors},null,2)+'\n');console.log(`Passed ${results.length} professional viewport checks.`);
 }finally{await browser.close();}

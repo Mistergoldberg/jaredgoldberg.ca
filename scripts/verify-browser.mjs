@@ -1,13 +1,13 @@
 import {verifyEditorialImages} from './verify-editorial-images.mjs';
-import {chromium} from 'playwright';
+import {launchReviewBrowser} from './review-browser.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 const guide=JSON.parse(await readFile('src/content/field-guide.json','utf8'));
 const arcCount=id=>guide.arcs.find(a=>a.id===id).slugs.length;
 const workTitles=guide.essays.filter(e=>guide.themes.find(t=>t.id==='work').slugs.includes(e.slug)).map(e=>e.title);
 const origin=process.env.PREVIEW_URL||'http://127.0.0.1:4173';
-const screenshots='docs/screenshots/phase-2d';await mkdir(screenshots,{recursive:true});
-const browser=await chromium.launch({channel:'chrome',headless:true});
+const screenshots=process.env.REVIEW_PHASE?`docs/screenshots/phase-${process.env.REVIEW_PHASE.replace(/^0/,'')}`:'docs/screenshots/phase-2d';await mkdir(screenshots,{recursive:true});
+const browser=await launchReviewBrowser();
 const results=[];
 try{
  const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -120,5 +120,5 @@ try{
  results.push({professionalIndex:true,professionalCase:true,professionalKeyboardLinks:true,quietEssayHeadings:true,themeFilter:true,seriesKeyboard:true,seriesDeepLinks:true,currentNavigation:true,noJavaScriptArchive:true});
  results.push(await verifyEditorialImages(browser,origin));
  assert.deepEqual(errors,[]);results.push({galleryNavigation:true,slideAdvance:true,browserErrors:errors});
- await writeFile('docs/audit/browser-results-02d.json',JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));
+ await writeFile(`docs/audit/browser-results-${process.env.REVIEW_PHASE||'02d'}.json`,JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));
 }finally{await browser.close();}
