@@ -1,10 +1,11 @@
 # Changelog
 
-## Favicon — December 7, 2026 · unreleased
+## Favicon — December 7, 2026 · v1.0.4
 
 - Recreated the supplied `.org` circular favicon as editable SVG, with a black center, retained cream middle ring and site-red (`#ff0033`) outer ring.
 - Added all five existing PNG sizes and the Apple touch icon under `src/assets/favicon/`; generated pages use fresh `/assets/favicon/` URLs to bypass the observed 30-day cache while preserving protected baseline files.
-- Preview build, all 25 preservation checks, visual inspection and derivative dimension/color checks passed. No deployment performed.
+- Preview build, 25 preservation checks, four release checks, link/asset audit, visual inspection and derivative dimension/color checks passed.
+- Deployed source `72006873ab2a8eb8087d70950f5b10f0aa2a8fc1` from two identical clean builds. All 502 files passed origin/public integrity checks; all six live icons match the artifact. Protected QA remains unchanged. [Release receipt](docs/release/evidence/favicon/release.json).
 - Canonical `/Volumes/Development-QA/DEVELOPMENT-OPERATING-FRAMEWORK.md` was unavailable during implementation, then available and read before deployment; project-specific maintenance boundaries apply.
 
 ## JGCA-03 — December 7, 2026 · v1.0.3

@@ -1,0 +1,57 @@
+{
+  "sourceCommit": "72006873ab2a8eb8087d70950f5b10f0aa2a8fc1",
+  "tag": "v1.0.4",
+  "packageSHA256": "58fd0813e01077b83f022be8b921c895e4952e7a3ddff0fa716d5120b0a017d9",
+  "manifestSHA256": "5ff88f3870242a9d99d76216181a048fa61fa0c5e816af96bf2da3136d299aa2",
+  "files": 502,
+  "reproducible": true,
+  "activation": {
+    "transaction_id": "a8a53d8b-1bc9-47c9-8113-06f073f0fe40",
+    "candidate": "72006873ab2a8eb8087d70950f5b10f0aa2a8fc1:5ff88f3870242a9d99d76216181a048fa61fa0c5e816af96bf2da3136d299aa2",
+    "previous": "4edc30b3c980fe7f53c113faa5d97a8cb1e3c39e:5fc78e9f032bd83a93a47f87cb5647d91f2b0e94334bf0d54131936823cc0e7b",
+    "status": "PASS",
+    "backup_required": false,
+    "deployedAt": "2026-12-07T22:49:48.295592+00:00"
+  },
+  "verification": {
+    "originAndPublicFileChecks": "PASS (502 files, existing deployment gate)",
+    "preservationChecks": 25,
+    "releaseChecks": 4,
+    "artifactAudit": "PASS (41 pages, no failures)",
+    "qaReleaseUnchanged": "/var/www/jaredgoldberg.ca/qa-releases/4a441e32afff-89fcde901e6d/site",
+    "icons": [
+      {
+        "path": "assets/favicon/favicon-16.png",
+        "sha256": "222de7db6485eb38d20f73d4bf956d7ed754e1e6970fe72d7bf46b566557bdc3",
+        "matchesArtifact": true
+      },
+      {
+        "path": "assets/favicon/favicon-32.png",
+        "sha256": "2258c39a45c0092b2dc95d44ca4f0f23569266e2a5f4adcaf822084cf154df83",
+        "matchesArtifact": true
+      },
+      {
+        "path": "assets/favicon/favicon-48.png",
+        "sha256": "65ca0152aeef7bc6ed8cdcb187a41104a79e53f43b29f8224c8de1d0ced03e8d",
+        "matchesArtifact": true
+      },
+      {
+        "path": "assets/favicon/favicon-192.png",
+        "sha256": "d8d2baf593a6ab9bff3639c946ddd14773994757a0ad969b6c9b2fe069bfb7e9",
+        "matchesArtifact": true
+      },
+      {
+        "path": "assets/favicon/favicon-512.png",
+        "sha256": "fe39ebfcf2c4f8e6c35afc703266a3898ac4d92a45856a1bb003e0f875a8fe46",
+        "matchesArtifact": true
+      },
+      {
+        "path": "assets/favicon/apple-touch-icon.png",
+        "sha256": "98a2befab8f4dfee88a2497ded0f447a71deb29edcf87ddc0956c223b58a3a55",
+        "matchesArtifact": true
+      }
+    ],
+    "homepageAndPhotographyUseFreshIcons": true,
+    "qaAnonymousStatus": 401
+  }
+}
