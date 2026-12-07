@@ -113,3 +113,7 @@ Completed in 03A: tracked publication path/checksum inventory replaces historica
 - Audited all 34 originals and 17 slide pairs across eight viewport/density combinations. Added native-resolution derivatives without changing originals; unified responsive preview selection and decode-before-transition behavior.
 - Current owner instruction: complete these updates first, then return to the form and Mailtrap. No contact handler, credentials, provider calls, email delivery, CSP/POST exception or mail DNS change belongs to this increment. QA remains Calendly-only.
 - Protected QA release and verification are recorded in release/JG-REDESIGN-03C-HANDOFF.md. Production, original narratives, confirmed editorial imagery and pending copy/placement proposals remain unchanged. Physical-device/manual screen-reader and supported-platform Firefox/WebKit checks remain outstanding.
+
+### 03C owner refinement
+
+Remove gallery Previous/Pause buttons and move the slide-out menu to the left. Desktop/mobile focus, keyboard, orientation, decoded transitions and automated accessibility checks pass; original sources and image associations remain unchanged. Protected QA deployment evidence is recorded in `release/evidence/03c-refinement/`. Contact/Mailtrap remain deferred.

@@ -8,7 +8,7 @@ assert.equal(origin,'https://qa.jaredgoldberg.ca');
 const engine=process.env.REVIEW_BROWSER||'chromium';
 const manifest=JSON.parse(await readFile('out/staging/artifact-manifest.json','utf8'));
 const phase=process.env.REVIEW_PHASE||'03b';
-assert.match(phase,/^\d{2}[a-z]$/);
+assert.match(phase,/^\d{2}[a-z](?:-[a-z]+)?$/);
 const folder=`docs/screenshots/phase-${phase.replace(/^0/,'')}`;await mkdir(folder,{recursive:true});
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const route=f=>'/'+f.path.replace(/index\.html$/,'');

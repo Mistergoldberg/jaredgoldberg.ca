@@ -7,7 +7,7 @@ export function photographyPage(source,assets,additions){
  html=html.replace(', maximum-scale=1, user-scalable=no','').replace(' data-zoom-lock="true"','');
  html=html.replace(/(<main[^>]*>)/,'$1<h1 class="u-sr-only">Behind the Camera</h1>');
  html=html.replace('data-stage-progress aria-live="polite"','data-stage-progress aria-live="off"');
- html=html.replace('<div class="project-stage__pagination','<div class="photography-controls"><button type="button" data-photo-previous aria-label="Previous photograph">Previous</button><button type="button" data-photo-pause aria-pressed="false">Pause slideshow</button></div><p class="u-sr-only" data-photo-status role="status" aria-live="polite"></p><div class="project-stage__pagination');
+ html=html.replace('<div class="project-stage__pagination','<p class="u-sr-only" data-photo-status role="status" aria-live="polite"></p><div class="project-stage__pagination');
  html=html.replace('../assets/js/navigation.js','../assets/js/photography-navigation.js').replace('../assets/js/main.js?v=20260410a','../assets/js/photography-stage.js');
  html=html.replace('</head>','<link rel="stylesheet" href="/assets/css/photography-navigation.css"></head>');
  // Extend every source set, including the initial picture and all lazy slide plans.

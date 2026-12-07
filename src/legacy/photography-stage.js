@@ -64,7 +64,6 @@
     let flashResetTimer = null;
     let hasCompletedRapidSequence = false;
     let transitioning=false,paused=false;
-    const pauseButton=stage.querySelector("[data-photo-pause]");
     const status=stage.querySelector("[data-photo-status]");
 
     const getSlideLabel = (slide) => {
@@ -234,7 +233,6 @@
     };
 
     const handleReducedMotionChange = () => {
-      pauseButton.hidden=prefersReducedMotion();
       if (prefersReducedMotion()) {
         clearAutoAdvanceTimer();
         if (flashResetTimer) {
@@ -419,10 +417,7 @@
       wheelCooldownUntil = now + 420;
     };
 
-    stage.querySelector('[data-photo-previous]')?.addEventListener('click',()=>{paused=true;clearAutoAdvanceTimer();pauseButton.textContent='Resume slideshow';pauseButton.setAttribute('aria-pressed','true');goToPreviousSlide({announce:true});});
-    pauseButton.hidden=prefersReducedMotion();
-    pauseButton.addEventListener('click',()=>{paused=!paused;pauseButton.textContent=paused?'Resume slideshow':'Pause slideshow';pauseButton.setAttribute('aria-pressed',String(paused));if(paused)clearAutoAdvanceTimer();else scheduleAutoAdvance();});
-    stage.addEventListener('keydown',event=>{if(event.target.closest('input,textarea'))return;if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();paused=true;clearAutoAdvanceTimer();pauseButton.textContent='Resume slideshow';pauseButton.setAttribute('aria-pressed','true');(event.key==='ArrowRight'?goToNextSlide:goToPreviousSlide)({announce:true});}});
+    stage.addEventListener('keydown',event=>{if(event.target.closest('input,textarea'))return;if(event.key==='ArrowRight'||event.key==='ArrowLeft'){event.preventDefault();paused=true;clearAutoAdvanceTimer();(event.key==='ArrowRight'?goToNextSlide:goToPreviousSlide)({announce:true});}});
     previewButton.addEventListener("click", () => {
       goToNextSlide({announce:true});
     });

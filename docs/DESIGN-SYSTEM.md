@@ -88,3 +88,7 @@ The contact introduction uses the approved “Have a problem to solve?” and sh
 The gallery retains its full-screen stage. Its sole menu trigger is a semantic `jaredgoldberg.ca` wordmark button, using local Raleway and the editorial wordmark weight, with a dark surface for photographic contrast. The slide-out menu uses shared destinations with an explicit Home link; it is not the standard editorial header. Title-case labels, visible focus, background inertness, focus containment and restoration support keyboard navigation. Previous and pause controls complement the existing next preview; reduced motion disables automatic advance and transitions. The accessible “Behind the Camera” h1 is visually hidden. Browser zoom is unrestricted.
 
 Preview source sizing must account for the image's cover-crop proportions. A narrow but full-height strip may need a desktop-sized source. Preserve the original stage proportions and decode the next full-stage source before transition. Do not reintroduce first-srcset-candidate selection in either initialization or subsequent updates.
+
+### Owner refinement after 03C
+
+The owner requested removal of the visible Previous and Pause buttons and a left-side gallery menu. The menu now anchors to the left and enters from that side. The wordmark remains its trigger. Existing next-preview, swipe/wheel and arrow-key navigation remain; reduced-motion handling remains. This supersedes the earlier 03C visible-control presentation.
