@@ -78,3 +78,11 @@ Hosted visual captures: [gallery desktop](../screenshots/phase-3c/chromium-photo
 ## Subsequent owner refinement — left menu and simplified controls
 
 The owner requested removal of Previous/Pause buttons and a left-side menu. This supersedes the button presentation shown in the initial 03C captures. The wordmark opens the menu from the left; next-preview, swipe/wheel and arrow-key navigation remain. Reduced-motion behavior, responsive sources, keyboard focus containment/restoration and zoom remain intact. Local preservation (25), release (4), focused gallery and axe checks pass. Current screenshots and exact-release receipts are recorded in `evidence/03c-refinement/` and `../screenshots/phase-3c-refinement/`. Production and the deferred contact work remain unchanged.
+
+### Refinement deployment identity
+
+Current QA source: `4a441e32afffc66d4b37d99d356237291fa66536`. Package SHA-256: `89fcde901e6d1af9be2b7be48cc36f54f07dd14da4fb188fbdc1091584a4bac4` (48,883,731 bytes). Manifest SHA-256: `dffaa657e7a4ff511e78c3c908e18b9734f3504e020a69bcdf157c57c9aade81`. Exact Git-free rebuild/package reproduction passed. Atomic activation verified all 495 files and retained `2dde8d232101-90cecbd73946` as predecessor. All 141 protected production/configuration entries remain unchanged. No hosting policy or form change.
+
+[Activation](evidence/03c-refinement/activation.json) · [Artifact](evidence/03c-refinement/artifact.json) · [Left menu desktop](../screenshots/phase-3c-refinement/gallery-menu-desktop.png) · [Left menu mobile](../screenshots/phase-3c-refinement/gallery-menu-mobile.png). The previous 03C identities and screenshots above are retained as historical evidence.
+
+Hosted refinement validation passes: all 41 canonical pages and 495 public files, exact bytes and per-file anonymous/incorrect-credential denial, noindex/no-store, no analytics/live submissions, left-menu desktop/mobile interactions and axe checks with menu open/closed. The orientation test now waits for asynchronous source selection before checking the decoded portrait. [Hosted receipt](evidence/03c-refinement/qa-chromium.json) · [Functional checks](evidence/03c-refinement/photography-functional.json) · [Accessibility](evidence/03c-refinement/photography-accessibility.json).

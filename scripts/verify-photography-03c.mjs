@@ -25,7 +25,7 @@ try{
   if(mobile){
    await trigger.tap();assert.equal(await trigger.getAttribute('aria-expanded'),'true');await close.tap();
    await page.setViewportSize({width:844,height:390});await page.locator('[data-hero-next]').tap();await page.waitForFunction(old=>document.querySelector('.project-slide.is-active').dataset.slideId!==old,before);await page.locator('.project-slide.is-active img').evaluate(i=>i.decode());assert.ok((await page.locator('.project-slide.is-active img').evaluate(i=>i.currentSrc)).includes('/landscape/'));
-   await page.setViewportSize({width:390,height:844});await page.locator('.project-slide.is-active img').evaluate(i=>i.decode());assert.ok((await page.locator('.project-slide.is-active img').evaluate(i=>i.currentSrc)).includes('/portrait/'));
+   await page.setViewportSize({width:390,height:844});await page.waitForFunction(()=>document.querySelector('.project-slide.is-active img').currentSrc.includes('/portrait/'));await page.locator('.project-slide.is-active img').evaluate(i=>i.decode());assert.ok((await page.locator('.project-slide.is-active img').evaluate(i=>i.currentSrc)).includes('/portrait/'));
   }
   assert.deepEqual(errors,[]);results.push({name,wordmarkMenu:true,focusContainmentAndRestoration:true,semanticHeading:true,zoomRestrictionsRemoved:true,decodedBeforeSwitch:true,reducedMotion:true,resizingAndOrientation:true,errors});await context.close();
  }
