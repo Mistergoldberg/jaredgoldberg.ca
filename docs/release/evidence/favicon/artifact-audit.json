@@ -1,0 +1,44 @@
+[
+  {
+    "environment": "staging",
+    "pages": 41,
+    "files": 502,
+    "bytes": 49916792,
+    "localLinks": 1190,
+    "assetReferences": 426,
+    "externalOrigins": [
+      "https://calendly.com",
+      "https://donellameadows.org",
+      "https://duchamped.com",
+      "https://fonts.googleapis.com",
+      "https://jaredgoldberg.org",
+      "https://picarty.com",
+      "https://the-money-club.org",
+      "https://www.ontario.ca",
+      "https://www.un.org"
+    ],
+    "failures": [],
+    "sitemapEntries": 41
+  },
+  {
+    "environment": "production",
+    "pages": 41,
+    "files": 502,
+    "bytes": 49919315,
+    "localLinks": 1190,
+    "assetReferences": 426,
+    "externalOrigins": [
+      "https://calendly.com",
+      "https://donellameadows.org",
+      "https://duchamped.com",
+      "https://fonts.googleapis.com",
+      "https://jaredgoldberg.org",
+      "https://picarty.com",
+      "https://the-money-club.org",
+      "https://www.ontario.ca",
+      "https://www.un.org"
+    ],
+    "failures": [],
+    "sitemapEntries": 41
+  }
+]

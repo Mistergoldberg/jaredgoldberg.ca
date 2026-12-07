@@ -16,7 +16,13 @@ const root=resolve(new URL('..',import.meta.url).pathname);
 const config=buildConfig();
 export const output=resolve(root,config.output);
 const read=p=>readFile(resolve(root,p),'utf8');
-async function put(path,text){const target=resolve(output,path);await mkdir(dirname(target),{recursive:true});await writeFile(target,text);}
+async function put(path,text){
+  const target=resolve(output,path);
+  if(path.endsWith('.html')&&!['landing-prototype.html','design-system.html'].includes(path)){
+    text=text.replace(/<link\b[^>]*>/g,tag=>/rel="(?:icon|apple-touch-icon)"/.test(tag)?tag.replace(/assets\/((?:favicon-\d+|apple-touch-icon)\.png)/g,'assets/favicon/$1'):tag);
+  }
+  await mkdir(dirname(target),{recursive:true});await writeFile(target,text);
+}
 function restrictIndexing(html){return html.replace(/<meta\s+name=["']robots["'][^>]*>/gi,'').replace(/<head>/i,'<head><meta name="robots" content="noindex, nofollow">');}
 export async function build(){
   const lockPath=resolve(root,'.build.lock');
@@ -30,9 +36,9 @@ export async function build(){
   for(const file of [...baseline.files,...baseline.referenceAssets])if(createHash('sha256').update(await readFile(resolve(root,file.path))).digest('hex')!==file.sha256)throw new Error('Publication baseline changed: '+file.path);
   const published=baseline.files.map(file=>file.path);
   for(const file of published){await mkdir(dirname(resolve(output,file)),{recursive:true});await cp(resolve(root,file),resolve(output,file));if(file.endsWith('.html'))await put(file,restrictIndexing(await read(file)));}
-  // Updated favicon derivatives retain the established URLs and original publication baseline.
+  // Fresh favicon URLs avoid stale browser/CDN caches; keep the original baseline assets intact.
   for(const name of ['favicon-16.png','favicon-32.png','favicon-48.png','favicon-192.png','favicon-512.png','apple-touch-icon.png']){
-    await put(`assets/${name}`,await readFile(resolve(root,'src/assets/favicon',name)));
+    await put(`assets/favicon/${name}`,await readFile(resolve(root,'src/assets/favicon',name)));
   }
   await cp(resolve(root,'assets/landing-prototype'),resolve(output,'assets/landing-prototype'),{recursive:true});
   // Frozen reference remains directly previewable, with its original stylesheet/assets.

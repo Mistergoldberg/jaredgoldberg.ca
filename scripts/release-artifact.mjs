@@ -13,6 +13,7 @@ export async function finalizeRelease({root,output,config}){
  const about=JSON.parse(await readFile(resolve(root,'src/content/about-assets.json'),'utf8'));
  const allowedAssets=new Set([
   ...baseline.files.filter(f=>f.path.startsWith('assets/')).map(f=>f.path),
+  ...['favicon-16.png','favicon-32.png','favicon-48.png','favicon-192.png','favicon-512.png','apple-touch-icon.png'].map(name=>`assets/favicon/${name}`),
   ...baseline.referenceAssets.map(f=>f.path),...about.files.map(f=>f.asset),
   ...imageManifest.selections.flatMap(s=>s.derivatives.map(d=>d.asset)),
   'assets/Jared-Profile-4-3.jpg','assets/css/redesign.css','assets/css/editorial-images.css','assets/css/photography-navigation.css',
