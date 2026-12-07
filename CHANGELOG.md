@@ -1,5 +1,11 @@
 # Changelog
 
+## JGCA-02 — December 7, 2026 · v1.0.2
+
+- Changed shared contact headings to “Need a hand?” while preserving the paragraph.
+- All shared “Start a conversation” links now open Calendly directly.
+- Updated existing heading assertions; continued the owner-authorized rollout without QA suites. Build and existing production integrity checks passed.
+
 ## JGCA-01 — December 7, 2026 · v1.0.1
 
 - Replaced the homepage hero with the supplied `Jared-Profile-4-3.jpg`.

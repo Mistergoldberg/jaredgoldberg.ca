@@ -1,6 +1,6 @@
 # jaredgoldberg.ca · Website maintenance
 
-The redesign and production launch are accepted and complete (JG-CLOSEOUT-01). Production is now v1.0.1 ([JGCA-01 portrait/accent update](docs/JGCA-01.md)); protected QA is preserved and future work follows specific content, functionality or business requirements. See [current maintenance scope and closeout](docs/JG-CLOSEOUT-01.md). The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. The original `landing-prototype(1).html` attachment is confirmed byte-identical to that reference; see [resolved provenance](docs/PROTOTYPE-PROVENANCE.md).
+The redesign and production launch are accepted and complete (JG-CLOSEOUT-01). Production is now v1.0.2 ([JGCA-02 contact update](docs/JGCA-02.md)); protected QA is preserved and future work follows specific content, functionality or business requirements. See [current maintenance scope and closeout](docs/JG-CLOSEOUT-01.md). The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. The original `landing-prototype(1).html` attachment is confirmed byte-identical to that reference; see [resolved provenance](docs/PROTOTYPE-PROVENANCE.md).
 
 ## Local development
 
