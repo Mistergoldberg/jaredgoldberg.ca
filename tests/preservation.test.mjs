@@ -108,7 +108,7 @@ test('professional case retains all source sections, prose and metadata; index e
  assert.ok(!withoutMedia.includes('case-hero-image'));
  assert.ok(!withoutMedia.includes('id="projects"'));
  assert.ok(!withoutMedia.includes('id="writing-title"'));
- assert.ok(withoutMedia.includes('Have a problem to solve?'));
+ assert.ok(withoutMedia.includes('Need a hand?'));
 });
 
 test('resolved prototype provenance matches the independently supplied Git blob hash',async()=>{
@@ -176,7 +176,7 @@ test('all active essay migrations preserve source content, IDs, metadata and con
   assert.equal(restoreEssayBody(essay.adaptedBody),essay.body,slug);
   assert.ok(built.includes(essay.adaptedBody),slug);assert.ok(built.includes(essay.continuation),slug);assert.ok(built.includes(essay.metadata),slug);
   assert.equal(built.match(/<title>(.*?)<\/title>/)[1],source.match(/<title>(.*?)<\/title>/)[1],slug+' title metadata');
-  assert.ok(!built.includes('legacy-essay-hero'));assert.ok(built.includes('Have a problem to solve?'));
+  assert.ok(!built.includes('legacy-essay-hero'));assert.ok(built.includes('Need a hand?'));
   assert.equal(hash(Buffer.from(source)),entry.sourceSHA256);
   for(const id of [...essay.body.matchAll(/id="([^"]+)"/g)].map(m=>m[1]))assert.ok(built.includes(`id="${id}"`),slug+' '+id);
   for(const heading of essay.headings){assert.ok(built.includes(`href="#${heading.id}"`));assert.ok(built.includes(`id="${heading.id}"`));}
@@ -224,7 +224,7 @@ test('About retains all biographical source passages, metadata, fragments and sh
  for(const slug of about.essaySelections)assert.ok(built.includes(`data-essay-image="${slug}"`));
  assert.ok(built.includes(projectGrid({compact:true,introduction:'Art, software, photography and education.'})));
  for(const href of ['/work/china.html','/work/loblaw.html','/work/walmart.html','/work/canadian-tire.html','/projects/capital-works/','/projects/the-money-club/','https://jaredgoldberg.org/'])assert.ok(built.includes(`href="${href}"`));
- assert.ok(!built.includes('toc-sublist'));assert.ok(built.includes('Have a problem to solve?'));
+ assert.ok(!built.includes('toc-sublist'));assert.ok(built.includes('Need a hand?'));
  const assets=JSON.parse(await read('src/content/about-assets.json'));
  assert.equal(hash(await readFile(assets.source)),assets.sourceSHA256);
  for(const file of assets.files){assert.equal(hash(await readFile(file.asset)),file.sha256);assert.equal(hash(await readFile('dist/'+file.asset)),file.sha256);}
@@ -258,7 +258,7 @@ test('all four professional accounts preserve prose, metadata, order, fragments 
   assert.deepEqual([...built.matchAll(/class="case-section(?: case-section--emphasis)?" id="([^"]+)"/g)].map(m=>m[1]),original.sections.map(s=>s.id));
   for(const section of original.sections)assert.ok(built.includes(section.body),record.id+' '+section.id);
   assert.ok(built.includes(original.metadata));assert.equal(built.match(/<title>(.*?)<\/title>/)[1],source.match(/<title>(.*?)<\/title>/)[1]);
-  assert.ok(built.includes('Have a problem to solve?'));
+  assert.ok(built.includes('Need a hand?'));
   if(original.continuation){assert.ok(built.includes(`href="${original.continuation.href}"`));assert.ok(built.includes(original.continuation.title));}
   for(const other of records)assert.ok(built.includes(`href="${other.path}"`));
   assert.ok(built.includes('href="/about/"'));assert.ok(built.includes('href="/work/"'));
