@@ -1,0 +1,269 @@
+{
+  "checkedAt": "2026-12-07T19:15:28.702Z",
+  "dashboardActions": "Owner confirmed saving Disable for .ca RUM and completing the exact-URL purge in their authenticated browser.",
+  "pages": [
+    {
+      "url": "https://jaredgoldberg.ca/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/about/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/loblaw.html",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/walmart.html",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/canadian-tire.html",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/china.html",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/what-do-the-wealthy/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/baseball-bats/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/medium-is-the-message/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/we-behave-like-ants/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/what-does-it-all-mean/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/civic-design-failure/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/compounding-bad-luck/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/real-systems-incentives/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/building-infrastructure/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-misaligned-compass/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/debt-slavery-treasury/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/ai-is-not-about-us/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/run-the-loop-early/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/from-friction-to-first-test/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/shopify-for-youth-programs/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/the-money-club/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/capital-works/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/contact/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/photography/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/foreword/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/money/",
+      "status": 200,
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "beaconInHTML": false
+    }
+  ],
+  "analyticsAttempts": [],
+  "unexpectedResourceErrors": [],
+  "legacyScript": {
+    "url": "https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass",
+    "status": 200,
+    "cacheStatus": "HIT",
+    "sha256": "f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305",
+    "expectedSHA256": "f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305"
+  },
+  "cspUnchanged": true,
+  "status": "PASS"
+}

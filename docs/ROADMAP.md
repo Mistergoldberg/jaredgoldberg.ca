@@ -1,6 +1,25 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-04, 2026-12-07. Accepted initial production release active; protected QA retained. See release/JG-REDESIGN-04-HANDOFF.md for exact source, validation and remaining non-critical limitations.
+Status: **CLOSED — ordinary website maintenance**, JG-CLOSEOUT-01, 2026-12-07. Jared accepted the redesign and production launch as complete. Production v1.0.0 and protected QA remain in place. See [closeout record](JG-CLOSEOUT-01.md) for the narrow remaining account-dependent cleanup.
+
+## JGCA — current development cycle
+
+JGCA-01 (2026-12-07): owner-requested homepage portrait replacement with `Jared-Profile-4-3.jpg` and site-wide accent `#871721`. Direct production rollout is authorized; browser QA and test suites are waived for this increment. Retain the established build/package and deployment integrity checks. See [JGCA-01 release record](JGCA-01.md).
+
+## Current maintenance scope
+
+1. **Complete:** Jared disabled Cloudflare-injected analytics through his authenticated dashboard.
+2. **Complete:** Jared confirmed purging only `https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass`. Fresh checks of all 41 sitemap pages plus /money/ show zero analytics attempts; the script hash is correct and CSP is unchanged.
+3. Review the verified .ca Google Search Console property for indexing, sitemap status and unexpected URL errors; distinguish Google's reports from public HTTP/sitemap checks.
+4. Correct demonstrated consequential defects. Future development needs a specific content, functionality or business requirement.
+
+Unsupported Firefox/WebKit automation and outstanding physical-device/manual accessibility checks are maintenance items, not project-closure blockers or a reason to develop more infrastructure. No new testing infrastructure, performance program, backup development, scheduled jobs or disruptive production rollback rehearsal. Money Club resource migration, Mailtrap and GA4 integration are out of scope.
+
+Preserve the existing production website, protected QA, retained original root, recovery materials and release history. Continue the established branch-from-main workflow. Documentation-only closure does not deploy a new website or change the release tag.
+
+## Historical project record
+
+The phases below retain their original sequence and decisions for provenance. Earlier “next increment,” “pending,” “HOLD,” and release-gate language describes those phases at the time; it does not reopen the accepted redesign or supersede this closure instruction.
 
 ## Phase 1 — Foundation and first editorial page
 

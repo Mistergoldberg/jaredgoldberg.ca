@@ -41,6 +41,7 @@ export async function build(){
     if(createHash('sha256').update(await readFile(resolve(root,d.asset))).digest('hex')!==d.sha256)throw new Error('Editorial asset checksum changed: '+d.asset);
   }
   await put('assets/css/editorial-images.css',await read('src/styles/editorial-images.css'));
+  await put('assets/Jared-Profile-4-3.jpg',await readFile(resolve(root,'Jared-Profile-4-3.jpg')));
   const home=(await read('src/content/home-intro.html'))+projectGrid()+(await read('src/content/practice.html'))+essayGrid()+contact('Need a hand?');
   await put('index.html',page({title:'Jared Goldberg — Selected work & ideas',description:'Jared Goldberg is a designer, writer, and builder working across education, art, software, and photography.',body:home}));
   const migration=JSON.parse(await read('src/content/essay-migration.json'));

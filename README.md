@@ -1,12 +1,12 @@
-# jaredgoldberg.ca · JG-REDESIGN-01
+# jaredgoldberg.ca · Website maintenance
 
-An evolutionary redesign of Jared Goldberg’s editorial and creative hub. The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. The original `landing-prototype(1).html` attachment is confirmed byte-identical to that reference; see [resolved provenance](docs/PROTOTYPE-PROVENANCE.md).
+The redesign and production launch are accepted and complete (JG-CLOSEOUT-01). Production v1.0.0 and protected QA are preserved; future work follows specific content, functionality or business requirements. See [current maintenance scope and closeout](docs/JG-CLOSEOUT-01.md). The master reference is `landing-prototype.html`; it and its original CSS/assets are frozen. The original `landing-prototype(1).html` attachment is confirmed byte-identical to that reference; see [resolved provenance](docs/PROTOTYPE-PROVENANCE.md).
 
 ## Local development
 
 Requires Node 22+ (verified with 24.12.0). Git is needed to obtain/review the repository, but not to build or run preservation tests. All runtime assets are tracked; the original photography and LinkedIn working folders are not needed to build. The build uses Node built-ins; no install is needed to preview.
 
-Clone the review branch (shallow clones and Git-free exports now build reproducibly):
+Clone main (shallow clones and Git-free exports now build reproducibly):
 
 ```sh
 git clone --depth 1 --branch main https://github.com/Mistergoldberg/jaredgoldberg.ca.git
@@ -69,7 +69,7 @@ For current independent review, start with [release checklist](docs/release/RELE
 - `src/styles/`: a copy of the prototype stylesheet plus additive long-form styles. Edit this copy, never the frozen reference CSS.
 - `scripts/build.mjs`: copies the known static baseline to ignored `dist/`, then overlays the homepage, Field Guide, retained foreword, all 27 registered essays, About, professional index and all four professional accounts at their preview URLs. Other content remains available in its existing presentation. Generated legacy menus use the shared navigation data.
 - `src/legacy/photography-gallery.js`: original gallery behavior recovered from Git `669dbfb`, missing from the current static checkout. The preview adds this file and updates the gallery menu without changing source images or transitions.
-- No framework, database, CMS, client-side content rendering or production deployment command was introduced.
+- The website remains static, without a framework, database, CMS or client-side content rendering. Existing release tooling is retained for authorized maintenance releases.
 
 All 27 essays are read directly from their existing HTML. The adapter retains body prose, section IDs, dates, citations and previous/next links. Generated heading wrappers hide decorative emoji while small section numbers provide a quieter reading hierarchy; removing those wrappers recovers the exact source body markup. Heroes use the user-confirmed image manifest; reading time derives from each source body at 220 words per minute. Maiden Voyage retains its original project URL and metadata, with proposed Arc IV placement.
 
@@ -81,10 +81,10 @@ Professional pages read existing About/Work excerpts directly. `src/content/prof
 
 ## Preview and release boundary
 
-Default preview remains noindex, analytics-disabled and non-delivering. Staging and production are separate explicit builds with isolated output roots; only production enables indexing, and both default to Calendly-only contact. Production analytics remains disabled pending acceptance/verification. Release artifacts exclude review pages, original prototype HTML, source and documentation. The production .ca hosting configuration remains unchanged; protected QA has a separate authenticated vhost. Never upload repository root or `dist/`. Locally inspect candidates with `node scripts/serve-release.mjs staging` (4174) or `node scripts/serve-release.mjs production` (4175); both bind only to loopback and add local noindex headers.
+Default preview remains noindex, analytics-disabled and non-delivering. Staging and production are separate explicit builds with isolated output roots; only production enables indexing, and both default to Calendly-only contact. Production analytics remains disabled; residual Cloudflare injection/cache cleanup is tracked in the closeout record. Retain the production CSP. Release artifacts exclude review pages, original prototype HTML, source and documentation. Production uses the accepted v1.0.0 release configuration; protected QA retains its separate authenticated vhost. Never upload repository root or `dist/`. Locally inspect candidates with `node scripts/serve-release.mjs staging` (4174) or `node scripts/serve-release.mjs production` (4175); both bind only to loopback and add local noindex headers.
 
-All nine release deliverables and activation/rollback requirements are in `docs/release/`. Protected staging is active at https://qa.jaredgoldberg.ca; private access instructions and evidence are in docs/release/JG-REDESIGN-03B-HANDOFF.md. Production remains HOLD. Deployment integrity relies on exact Git/artifact identity, locking, atomic activation and an in-place predecessor; mandatory future backup requirements are superseded. A locally generated production candidate does not establish editorial acceptance.
-Production release requires Jared’s explicit authorization. No remote push or deployment occurs in these scripts. See `docs/ROADMAP.md`, `docs/DECISIONS.md`, `docs/SITE-MAP.md`, and `docs/audit/ARCHITECTURE.md`.
+All nine release deliverables and activation/rollback requirements are in `docs/release/`. Protected staging is active at https://qa.jaredgoldberg.ca; private access instructions and evidence are in docs/release/JG-REDESIGN-03B-HANDOFF.md. Production v1.0.0 is live and accepted; the redesign project is closed. Deployment integrity relies on exact Git/artifact identity, locking, atomic activation and an in-place predecessor; mandatory future backup requirements are superseded. A locally generated production candidate does not establish editorial acceptance.
+Future production changes require the established maintenance authorization and release workflow. Local build commands do not deploy; keep host activation explicit. See `docs/ROADMAP.md`, `docs/DECISIONS.md`, `docs/SITE-MAP.md`, and `docs/audit/ARCHITECTURE.md`.
 
 ## Secrets
 
@@ -92,4 +92,6 @@ Keep real credentials in `.env.local` or the hosting provider, never in Git. `.e
 
 ## Production release workflow
 
-JG-REDESIGN-04 freezes the accepted QA composition for initial launch. Future development branches from main, passes local tests and protected QA, receives owner acceptance, merges to main, builds the exact release revision, deploys atomically, verifies public behavior and tags the successful revision. QA remains protected. Mailtrap and analytics integration are separate future increments. No mandatory new backups or scheduled backup jobs; existing verified recovery materials remain preserved. See [deployment](docs/release/DEPLOYMENT.md), [rollback](docs/release/ROLLBACK.md) and [04 handoff](docs/release/JG-REDESIGN-04-HANDOFF.md).
+JG-REDESIGN-04 launched the accepted website; JG-CLOSEOUT-01 closes the redesign project. Future development branches from main, passes local tests and protected QA, receives owner acceptance, merges to main, builds the exact release revision, deploys atomically, verifies public behavior and tags the successful revision. QA remains protected. Mailtrap, GA4 and Money Club resource migration are out of scope unless separately requested. No mandatory new backups or scheduled backup jobs; existing verified recovery materials remain preserved. See [deployment](docs/release/DEPLOYMENT.md), [rollback](docs/release/ROLLBACK.md) and [04 handoff](docs/release/JG-REDESIGN-04-HANDOFF.md).
+
+Unsupported browser automation and outstanding manual accessibility checks are maintenance items, not closure blockers or infrastructure-development mandates. Historical review documents retain their original decisions; the closeout record and current roadmap supersede obsolete HOLD/next-phase language.

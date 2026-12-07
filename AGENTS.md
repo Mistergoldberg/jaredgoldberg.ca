@@ -1,5 +1,6 @@
-# JG-REDESIGN-01 development rules
+# jaredgoldberg.ca maintenance rules
 
+- JG-CLOSEOUT-01: the redesign and production launch are accepted as complete. Preserve production, protected QA, the Git workflow and release history. Work only from specific maintenance/content/functionality/business requirements. Unsupported browser automation and outstanding manual accessibility checks are maintenance items, not blockers demanding more infrastructure. No new backup development, scheduled jobs, disruptive rollback rehearsals, testing infrastructure or speculative optimization; Money Club migration, Mailtrap and GA4 are out of the closeout scope. See `docs/JG-CLOSEOUT-01.md`.
 - Creative direction: an editorial publication inhabited by someone who builds things. Jared Goldberg is a designer, writer, and builder. Avoid résumé/consulting templates and generic personal branding.
 - `landing-prototype.html`, `design-system.html`, `assets/css/editorial-system.css` and `assets/landing-prototype/` are the frozen master reference. Do not modify them. Hashes and screenshots are in `docs/audit/baseline.json` and `docs/screenshots/baseline/`.
 - Evolve `src/` using the existing Raleway, white/ink/red palette, aligned grids, spacing and image treatments. Preserve established copy. Do not invent professional claims or image attribution.

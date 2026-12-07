@@ -1,0 +1,574 @@
+{
+  "checkedAt": "2026-12-07T18:57:15.356Z",
+  "scope": "Read-only closeout check; not Google Search Console indexing data",
+  "pages": [
+    {
+      "url": "https://jaredgoldberg.ca/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/about/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/about/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/work/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/loblaw.html",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/work/loblaw.html",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/walmart.html",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/work/walmart.html",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/canadian-tire.html",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/work/canadian-tire.html",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/work/china.html",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/work/china.html",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/what-do-the-wealthy/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/what-do-the-wealthy/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/baseball-bats/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/baseball-bats/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/medium-is-the-message/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/medium-is-the-message/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/we-behave-like-ants/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/we-behave-like-ants/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/what-does-it-all-mean/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/what-does-it-all-mean/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/civic-design-failure/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/civic-design-failure/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/compounding-bad-luck/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/compounding-bad-luck/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/real-systems-incentives/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/real-systems-incentives/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/building-infrastructure/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/building-infrastructure/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-misaligned-compass/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/the-misaligned-compass/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/debt-slavery-treasury/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/debt-slavery-treasury/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/ai-is-not-about-us/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/ai-is-not-about-us/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/run-the-loop-early/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/run-the-loop-early/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/from-friction-to-first-test/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/from-friction-to-first-test/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/shopify-for-youth-programs/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/shopify-for-youth-programs/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/projects/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/the-money-club/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/projects/the-money-club/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/projects/capital-works/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/projects/capital-works/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/contact/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/contact/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/photography/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/photography/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/foreword/",
+      "status": 200,
+      "canonical": "https://jaredgoldberg.ca/writing/foreword/",
+      "robots": "index, follow",
+      "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'",
+      "xRobots": null
+    }
+  ],
+  "analyticsAttempts": [
+    {
+      "pagePath": "/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/about/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/work/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/work/loblaw.html",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/work/walmart.html",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/work/canadian-tire.html",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/work/china.html",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/what-do-the-wealthy/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/baseball-bats/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/medium-is-the-message/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/we-behave-like-ants/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/what-does-it-all-mean/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/if-luck-is-structural/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/civic-design-failure/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/compounding-bad-luck/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/real-systems-incentives/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/building-infrastructure/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/the-misaligned-compass/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/debt-slavery-treasury/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/why-roman-law-still-runs-the-world/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/ai-is-not-about-us/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/schools-built-for-a-different-economy/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/learning-labs-what-education-becomes-after-ai/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/what-systems-literacy-looks-like-at-10/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/why-ai-belongs-inside-financial-literacy/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/run-the-loop-early/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/the-maker-market-is-not-a-presentation/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/the-money-club-as-a-deployable-education-system/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/from-friction-to-first-test/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/shopify-for-youth-programs/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/closed-loops-why-communities-leak-value/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/the-future-of-work-is-a-design-problem/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/dignity-is-a-systems-output/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/projects/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/projects/the-money-club/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/projects/the-money-club/maiden-voyage/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/projects/capital-works/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/contact/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/photography/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/writing/foreword/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    },
+    {
+      "pagePath": "/money/",
+      "origin": "https://static.cloudflareinsights.com",
+      "failure": "csp"
+    }
+  ],
+  "unexpectedResourceErrors": [],
+  "sitemap": {
+    "status": 200,
+    "url": "https://jaredgoldberg.ca/sitemap.xml",
+    "count": 41,
+    "uniqueCount": 41,
+    "unexpectedOrigins": []
+  },
+  "robots": {
+    "status": 200,
+    "text": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a content-signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a content-signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a content signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via content signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\nUser-agent: *\nAllow: /\n\nSitemap: https://jaredgoldberg.ca/sitemap.xml\n"
+  },
+  "legacyScript": {
+    "url": "https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass",
+    "status": 200,
+    "cacheStatus": "MISS",
+    "sha256": "f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305",
+    "expectedDisabledScriptSHA256": "f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305"
+  },
+  "retainedHub": {
+    "status": 200,
+    "resourceDestinations": 26,
+    "csp": "script-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'"
+  },
+  "qaAnonymousStatus": 401,
+  "analyticsDeliveryObserved": false,
+  "allObservedAttemptsCSPBlocked": true,
+  "unexpectedPageResults": []
+}

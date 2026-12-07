@@ -1,5 +1,7 @@
 # Release checklist · 04
 
+**JG-CLOSEOUT-01:** Production launch is accepted and the redesign project is closed. This checklist is retained as release history. Outstanding browser/manual accessibility checks are ordinary maintenance, not closure blockers. Current narrow follow-up scope: [closeout record](../JG-CLOSEOUT-01.md).
+
 The owner authorized and accepted the initial production launch in 04. Current execution evidence: [04 handoff](JG-REDESIGN-04-HANDOFF.md). Earlier 03B/03C checkboxes below retain historical decisions; the final 04 gate register is controlling. Analytics delivery is disabled and Mailtrap remains deferred.
 
 ## Owner policy and completed history
