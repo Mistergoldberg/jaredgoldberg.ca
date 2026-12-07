@@ -1,0 +1,10 @@
+{
+  "acceptedQASource": "4a441e32afffc66d4b37d99d356237291fa66536",
+  "stagingPublicFilesByteIdentical": true,
+  "files": 495,
+  "productionDifferences": [
+    "index/follow and original robots policy",
+    "content-hashed CSS/JS query parameters"
+  ],
+  "productionSourcePagesPreserved": true
+}

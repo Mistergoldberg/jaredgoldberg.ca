@@ -57,6 +57,16 @@ export async function finalizeRelease({root,output,config}){
   html=html.replace(/<meta\s+name=["']robots["'][^>]*>/gi,'').replace(/<head>/i,`<head><meta name="robots" content="${config.indexable?'index, follow':'noindex, nofollow'}">`);
   // Editorial review records stay in source; do not expose review annotations in public markup.
   html=html.replace(/ data-editorial-proposal="[^"]+"/g,'').replace(' <span class="eyebrow">Proposed placement</span>','');
+  // Production cache identity prevents previously cached legacy analytics code from reappearing.
+  if(config.environment==='production')for(const tag of [...html.matchAll(/<(?:script|link)\b[^>]*>/g)].map(m=>m[0])){
+   if(tag.startsWith('<link')&&!/rel="stylesheet"/.test(tag))continue;
+   const attr=tag.match(/(?:src|href)="([^"]+)"/);if(!attr)continue;
+   const assetURL=new URL(attr[1].replaceAll('&amp;','&'),url);
+   if(assetURL.origin!==config.canonicalOrigin)continue;
+   const bytes=await readFile(resolve(output,'.'+assetURL.pathname));
+   const version=createHash('sha256').update(bytes).digest('hex').slice(0,16);
+   html=html.replace(tag,tag.replace(attr[1],attr[1]+(attr[1].includes('?')?'&amp;':'?')+'release='+version));
+  }
   await writeFile(resolve(output,path),html);
   seo.push({path,url,preservedOriginalMetadata:originals.has(path),historicalFragmentAliases:aliases});
  }

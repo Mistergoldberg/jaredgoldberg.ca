@@ -1,0 +1,41 @@
+- main:
+  - article:
+    - paragraph: Contact
+    - heading "Have a problem to solve?" [level=1]
+    - paragraph: Tell me the system, the stakes, and what success looks like. If you’ve got constraints, include them. Constraints are the fun part.
+    - region "Tell me what you’re working on.":
+      - heading "Tell me what you’re working on." [level=2]
+      - paragraph:
+        - strong: Form prototype · Nothing is sent.
+        - text: This form isn’t connected to email. Your entries aren’t sent or stored by this page. To get in touch,
+        - link "book a call":
+          - /url: "#booking-title"
+        - text: .
+      - paragraph: All fields are required except constraints.
+      - group "Describe the problem":
+        - text: Describe the problem Name
+        - textbox "Name"
+        - text: Email
+        - textbox "Email"
+        - text: What’s the problem?
+        - textbox "What’s the problem?"
+        - text: What would success look like?
+        - textbox "What would success look like?"
+        - text: Constraints, if any — optional
+        - textbox "Constraints, if any — optional"
+        - button "Start a conversation"
+        - button "Clear form"
+    - complementary "Prefer to talk?":
+      - heading "Prefer to talk?" [level=2]
+      - paragraph: Schedule a 30-minute introductory conversation.
+      - link "Book a call":
+        - /url: https://calendly.com/me-mistergoldberg/30min
+      - paragraph: Opens Calendly. Booking details are handled by Calendly.
+      - paragraph: A few places to begin
+      - list:
+        - listitem: Systems design
+        - listitem: Product strategy
+        - listitem: Retail and media
+        - listitem: Education and technology
+        - listitem: Creative collaborations
+        - listitem: Speaking and writing

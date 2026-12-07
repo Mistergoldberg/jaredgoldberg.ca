@@ -117,3 +117,9 @@ Completed in 03A: tracked publication path/checksum inventory replaces historica
 ### 03C owner refinement
 
 Remove gallery Previous/Pause buttons and move the slide-out menu to the left. Desktop/mobile focus, keyboard, orientation, decoded transitions and automated accessibility checks pass; original sources and image associations remain unchanged. Protected QA deployment evidence is recorded in `release/evidence/03c-refinement/`. Contact/Mailtrap remain deferred.
+
+## Phase 4 — Authorized initial production release
+
+The owner accepted the current QA composition, froze scope and authorized production launch, PR #1 merge, main default branch and v1.0.0 after public validation. Production uses a separate integrity-gated immutable-release adapter; QA remains protected and independent. Contact stays Calendly-only, Mailtrap deferred and analytics off. Photography is restored; /money/ retains its original student hub because replacement equivalence was not established. Original physical root and successful backup/recovery materials remain untouched. See release/JG-REDESIGN-04-HANDOFF.md for execution gates and outstanding manual checks.
+
+Future work branches from main, passes local checks and protected QA acceptance, merges to main, builds/deploys an exact revision atomically, verifies public behavior and tags the successful release. No scheduled or mandatory new Backblaze backup.

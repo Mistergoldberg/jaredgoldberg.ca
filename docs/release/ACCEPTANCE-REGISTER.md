@@ -29,3 +29,9 @@ Outstanding technical/operational gates: QA authentication/TLS/rollback passed; 
 The exact China caption and wordmark/menu/resolution/accessibility changes were explicitly requested. The public caption now omits the attribution caveat; internal client identity remains unknown. Gallery implementation and visual evidence are a review candidate, not blanket creative acceptance.
 
 The owner subsequently instructed: “complete the other updates, then we'll do the form and set up mailtrap.” Contact redesign and Mailtrap integration are deferred. Existing Calendly-only QA and local non-delivering prototype remain unchanged. No Sandbox success, live email activation or production publication is claimed. Earlier About, Arc IV, professional relationship and release decisions remain pending. See JG-REDESIGN-03C-HANDOFF.md.
+
+## 04 owner launch acceptance — current controlling decision
+
+The owner accepts the current protected QA website as the initial production design and freezes scope. This accepts the displayed About connective copy, Maiden Voyage placement, professional presentation/relationships, contextual China image, gallery refinements and Calendly-only/analytics-disabled launch composition. Historical proposal records in source retain their provenance; acceptance does not invent missing original metadata or client attribution.
+
+Production deployment, PR #1 merge, main default branch, public photography restoration and the narrow resource-preservation fallback are now authorized. Mailtrap/form work remains deferred. Previous “pending production authorization” statuses above are historical and superseded by this decision. Manual accessibility/physical-device and unsupported-browser checks remain genuinely unperformed, not implicitly completed by owner acceptance.

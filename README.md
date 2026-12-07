@@ -89,3 +89,7 @@ Production release requires Jared’s explicit authorization. No remote push or 
 ## Secrets
 
 Keep real credentials in `.env.local` or the hosting provider, never in Git. `.env.example` is the placeholder template. The existing `.githooks/pre-commit` prevents common secret commits; enable with `git config core.hooksPath .githooks` (already enabled in this checkout).
+
+## Production release workflow
+
+JG-REDESIGN-04 freezes the accepted QA composition for initial launch. Future development branches from main, passes local tests and protected QA, receives owner acceptance, merges to main, builds the exact release revision, deploys atomically, verifies public behavior and tags the successful revision. QA remains protected. Mailtrap and analytics integration are separate future increments. No mandatory new backups or scheduled backup jobs; existing verified recovery materials remain preserved. See [deployment](docs/release/DEPLOYMENT.md), [rollback](docs/release/ROLLBACK.md) and [04 handoff](docs/release/JG-REDESIGN-04-HANDOFF.md).

@@ -55,3 +55,9 @@ Use `REVIEW_PHASE=03b` to preserve earlier screenshots/receipts. QA browser cred
 - [x] 03C exact Git export reproduced twice; 41 pages/495 files verified on protected HTTPS, including anonymous/wrong-credential denial for every file.
 - [x] Candidate → prior full 03B website → candidate rollback passed; all 141 protected production/configuration entries unchanged.
 - [x] Hosted gallery functional and axe checks pass; existing QA security configuration and deployment tools unchanged.
+
+## 04 launch decision and gates
+
+Owner GO supersedes previous no-production/no-merge statements. The accepted QA composition is frozen for initial launch; contact is Calendly-only and analytics disabled. Main merge/default change, photography restoration and production activation are authorized. No new backup or deletion.
+
+Current execution status, exact identities and PASS/FAIL/HOLD/outstanding gates: [04 handoff](JG-REDESIGN-04-HANDOFF.md). Firefox/WebKit are unsupported on this workstation; manual accessibility, physical devices and Search Console indexed-URL reconciliation remain outstanding limitations. Automated checks do not certify complete accessibility or cross-browser compatibility.

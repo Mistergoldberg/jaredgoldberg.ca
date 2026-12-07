@@ -1,44 +1,33 @@
-# Deployment architecture · JG-REDESIGN-03B
+# Deployment architecture · JG-REDESIGN-04
 
-Owner decision, 2026-12-07: the legacy installation may eventually be sunset. Git, tracked assets and reproducible static artifacts become authoritative. Protected QA activation is authorized; production deployment, routing, analytics activation and merge are not.
+The owner authorized the accepted QA composition for initial production, merge of PR #1, main as default, photography restoration, analytics-disabled/Calendly-only launch, and retained-root fallback for student resources. Mailtrap is deferred. No new backup, schedule, legacy-root deletion or unrelated hosting change.
 
-## Current integrity gate
+## Permanent workflow
 
-`scripts/backup/release_gate.py::deploy` now requires an exact candidate identity, verified existing predecessor, exclusive deployment lock, repeat verification under that lock, atomic activation, post-activation HTTP verification and retained predecessor verification. A durable success record is written before releasing the lock. Failed activation/verification triggers rollback and verifies the restored identity under the same lock. Lock contention, unexpected current identity, changed candidates and invalid predecessors fail closed.
+Branch from main → implement/test locally → protected QA → owner acceptance → merge into main → export/build exact main revision → verify deterministic artifact → install/activate under production lock → verify public website → tag successful revision. Preserve development branches and release history. Deployment/evidence-only commits are distinguished from the deployed source.
 
-No backup receipt is accepted or required. There is no B2 call, availability/credential dependency, Object Lock prerequisite or mandatory Cloudflare disaster-recovery export. No new backup or scheduled backup is part of staging or production deployment. [JG-BACKUP-01 remains completed successfully](../backup/STATUS.md); its original gate is preserved separately as historical_release_gate.py, with its original fixture tests. Existing snapshot, bucket, credentials and recovery materials are untouched.
+## Integrity and artifacts
 
-## Exact source and package
+`scripts/backup/release_gate.py` enforces exact candidate identity, expected current identity, retained predecessor verification, exclusive lock, repeat verification under lock, atomic activation, origin/public checks and durable private receipts. Failure restores and verifies the predecessor under the same lock. No backup receipts/credentials/B2 calls are involved. Successful JG-BACKUP-01 evidence and existing recovery materials remain unchanged.
 
-Commit and push the reviewed branch. Record the full SHA and verify the remote ref. Export that exact tree into a new directory with `git archive <sha>`, then run the following there with `SOURCE_COMMIT` set to that same full SHA:
+Export the exact merged main SHA using `git archive` into a fresh directory. Set `SOURCE_COMMIT` to the full SHA. Run build, preservation tests, staging/production builds, release tests, artifact/link/SEO audit, secret scan and browser suites. Package production with `python3 scripts/package-release.py production`. A second clean build/package must reproduce its SHA-256. Runtime builds require no original image folders, node_modules or Git history.
 
-```sh
-npm run build
-npm test
-npm run build:staging
-npm run build:production
-npm run test:release
-npm run audit:release
-python3 scripts/scan-release-secrets.py
-python3 scripts/package-release.py staging
-```
+Production differs deliberately from accepted QA only in indexing/robots configuration and content-hashed CSS/JS query versions to avoid cached legacy analytics initializers. Contact is Calendly-only and analytics disabled in both. No source narratives or confirmed image assignments change. Version queries are excluded when comparing accepted QA and production markup.
 
-Node builds need neither Git history nor installed dependencies. Browser checks require the pinned development tools. Package timestamps/ownership are deterministic. Compare a second clean build and verify package SHA-256 independently. `site/` is the only served tree; its sibling artifact manifest, source, tests and internal documentation must remain private. A manifest's SHA claim alone is not authorization: the operator must establish its exact Git-export provenance.
+## Separate production adapter
 
-## QA-only host adapter
+`scripts/release/production_host.py` uses only `production-releases`, `production-current`, `shared/production-deploy.lock`, `shared/production-tools` and `shared/production-evidence`. The QA adapter remains unchanged and QA-only. Private tooling includes reviewed `baseline.conf` from the original tracked config and `production.conf` from `deploy/production/jaredgoldberg.ca.conf`.
 
-`scripts/release/qa_host.py` confines operations to `/var/www/jaredgoldberg.ca/qa-releases`, `qa-current` and `shared/qa-*`. There is no production activation command. Install verifies package digest, full source SHA, complete file set and per-file hashes; rejects archive traversal, symlinks, duplicate/extra files and existing release IDs; seals files 444/directories 555. Release IDs combine source SHA and package digest. Root ownership prevents the serving user from changing sealed files.
+`initialize` records hashes of the existing physical `public_html` and verifies the original vhost. This is a private identity inventory, not a copied backup. `install` verifies package SHA, exact source revision, complete file manifest, safe archive members, production settings and sealed files; existing release IDs cannot be overwritten. Each immutable release contains a private manifest and served `site/` subdirectory.
 
-Activation holds `shared/qa-deploy.lock`, verifies current and retained predecessor, atomically replaces `qa-current` with a same-filesystem symlink to the new `site/`, then checks every served file through trusted TLS at the direct origin with the QA hostname. It verifies noindex/no-store and anonymous/wrong-credential denial. Credentials arrive through encrypted SSH stdin, never password arguments or public logs. Success records live in private `shared/qa-evidence`. The prior release remains in place; no copy or backup is created.
+`activate --release ID --expected IDENTITY` runs the integrity gate. First activation atomically points `production-current` at the new site, installs the narrow production vhost, tests the **complete** Nginx configuration and reloads only on success. Later switches need no config reload when unchanged. Original public_html remains in place. All public artifact bytes are checked at direct origin and Cloudflare edge; versioned CSS/JS requests avoid stale caches. Internal paths, auth/indexing headers, gallery route and student hub are verified. Failure restores both pointer and baseline config, tests/reloads and verifies rollback. Private receipts record transaction, candidate/predecessor, timestamp and outcome.
 
-For the first activation, bootstrap creates a small protected maintenance release from scratch as the explicit predecessor. It is not a copy of production or a claim that an earlier staging site existed. Rehearse candidate → maintenance → candidate using the same gate; preserve both artifacts and all evidence.
+A prospective whole-Nginx syntax test is also performed before activation, using a temporary root config in /etc/nginx so existing relative includes resolve. The temporary file is removed and is not an operational backup.
 
-## Infrastructure sequence
+## Narrow routing and security
 
-Follow STAGING-PLAN.md. Install the QA-only HTTP bootstrap (ACME challenges only, other paths 503; QA TLS handshake rejected), then QA DNS-only A, QA certificate, origin Basic Authentication and the reviewed HTTPS vhost. Test the full Nginx configuration before reload. No unauthenticated website may be exposed. Compare production document-root and unrelated Nginx hashes before/after; this inventory contains hashes, not backup contents.
+Apex/www DNS, TLS/canonical redirects, ACME physical-root access, old essay redirects and unrelated 410 rules remain. Photography's two retirement rules become slash normalization and static serving. Resource equivalence at the-money-club.org/money/ was not established; it forwards to /learn/ without the original 26 direct resource destinations. Exact /money, /money/ and /money/index.html routes preserve the original hub in retained public_html. No indiscriminate external redirect.
 
-## Future production transition — separate authorization
+Production CSP permits local scripts and existing inline code while denying connection/form delivery and external script loading. This prevents analytics/mail network activity even if a returning client has an older cached legacy script. No authentication/noindex restrictions are applied to production. Existing QA authentication/noindex/no-store remains independent.
 
-The existing physical `public_html` is retained in place. A later approved migration must verify its identity, preserve it as the initial local fallback, and separately review the root directive transition to immutable release storage. Do not run a new backup first. A production adapter must implement the same gate and durable lock/ledger contract; the QA adapter is not that adapter.
-
-Preserve all existing essay URLs, metadata and SEO signals. Verify replacement student resources before activating the separately approved `/money/` redirect plan. Photography restoration requires its own production routing authorization. Preserve current production analytics until a separate accepted integration/change. No root deletion, global cache purge, unrelated vhost edit or automatic cleanup is authorized.
+No global cache purge. If edge content is stale, stop/rollback and purge only affected URLs with authorized Cloudflare access before retrying. Never declare launch successful without public verification.

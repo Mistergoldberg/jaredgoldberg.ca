@@ -18,3 +18,7 @@ All three builds explicitly disable analytics. Legacy ensureAnalytics functions 
 6. After a separately authorized staging simulation and production validation window, verify the approved stream in DebugView/Realtime and network inspector, first/return navigation, consent choices and one event per intended interaction. No test in 03A sends GA events. Ensure QA and loopback traffic never reaches the real property.
 
 Release gates: explicit analytics-off acceptance OR a separately reviewed integration with verified property/consent behavior. Current absence of live analytics is recorded in the acceptance register.
+
+## 04 accepted launch decision
+
+The owner approved analytics-disabled production. Previous GA4 collection with measurement ID G-ZRH4L4ENS0 ceases with this release. No replacement tracker or property change. Production CSS/JS references carry content-based versions to bypass cached legacy initializers; a narrowly scoped production CSP additionally denies external scripts and connection/form delivery, including from older cached scripts in the retained student hub. The ID and existing integration findings above are preserved for a separately scoped future increment. Mailtrap remains deferred.

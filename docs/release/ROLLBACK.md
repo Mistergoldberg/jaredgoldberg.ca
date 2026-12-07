@@ -19,3 +19,9 @@ Photography and `/money/` routing changes remain independent units. Do not remov
 ## Evidence
 
 Record the exact candidate/predecessor source and manifest identities, transaction IDs, protected-host checks and actual outcome in JG-REDESIGN-03B-HANDOFF.md. Local simulations are not a substitute for a real staging rollback rehearsal. Manual production recovery and physical-device tests must remain explicitly outstanding until performed.
+
+## 04 authorized production workflow — supersedes the earlier future-only section
+
+The production adapter implements the same gate, independently of QA. Initial fallback is the original physical `/var/www/jaredgoldberg.ca/public_html`, with its full hash inventory in private `shared/production-evidence/legacy-identity.json`; it is not moved, overwritten or copied. The baseline Nginx config is the already tracked original, validated against the running file before activation. Subsequent fallbacks are retained immutable production releases.
+
+Run `production_host.py rollback --release legacy --expected <current-source:manifest>` for the initial root, or use a retained production release ID. Rollback uses the same exclusive lock, candidate/predecessor checks, atomic pointer/config transition, full nginx -t before reload, origin/public verification and durable private receipt. An activation that fails any critical verification automatically follows this path. Nothing deletes a release, original root or backup. Physical live rollback is not claimed unless a receipt records it; filesystem failure simulations are identified separately.

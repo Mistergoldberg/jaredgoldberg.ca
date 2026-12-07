@@ -1,0 +1,13 @@
+{
+  "originalResourceCount": 26,
+  "replacementResourceCount": 0,
+  "allOriginalResourceDestinationsPreserved": false,
+  "missingCount": 26,
+  "destination": "https://the-money-club.org/money/",
+  "originalSHA256": "8343bea3f1bda7234b5fbb470f3244c89a67be7b329abb45c49f65d939f1b7d8",
+  "replacementSHA256": "26bfb813dffa3b10f1179a1123ff60f72f54ffbbcec26957b3ef9ee1ec68c65f",
+  "resourceURLsOmitted": true,
+  "replacementMetaRedirect": "https://the-money-club.org/learn/",
+  "learningHubDirectResourceLinks": 0,
+  "decision": "Preserve original /money/ hub through exact Nginx locations to retained public_html; resource equivalence not established. No external redirect."
+}

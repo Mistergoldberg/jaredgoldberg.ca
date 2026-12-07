@@ -23,3 +23,9 @@ No obsolete public narrative is silently removed. Internal README/Search Console
 ## Indexed-resource uncertainty
 
 Origin and sitemap inventories are complete for the observed static root; public fetch results are recorded separately, including edge/client restrictions. Neither establishes Google's indexed URL set, backlinks or historical crawl coverage. Before production: inspect the verified .ca Search Console property (not a sibling), export indexed/excluded URLs and sitemap status, reconcile any URLs absent from the origin inventory, and check representative restored/redirected paths. No Search Console account access or URL-removal request occurred in 03A.
+
+## 04 authorized routing decision
+
+Photography restoration is authorized. The current Money Club /money/ destination is a meta-refresh to /learn/ and does not establish equivalence with the existing 26 direct meeting/folder destinations. Preserve the original hub through exact Nginx locations to retained public_html; normalize only /money and /money/index.html to /money/. No external student-resource redirect is activated. No additional retired route is restored.
+
+Available Search Console material is setup guidance only; no indexed-URL export or authenticated Search Console connector/session is available in this workspace. Original publication/origin/sitemap routes are reconciled automatically. Actual Google indexing, exclusion reports and Search Console sitemap status remain outstanding; no mass indexing or removal requests are made.
