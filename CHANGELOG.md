@@ -1,5 +1,12 @@
 # Changelog
 
+## Favicon — December 7, 2026 · unreleased
+
+- Recreated the supplied `.org` circular favicon as editable SVG, with a black center, retained cream middle ring and site-red (`#ff0033`) outer ring.
+- Added all five existing PNG sizes and the Apple touch icon under `src/assets/favicon/`; build overlays preserve established asset URLs and protected baseline files.
+- Preview build, all 25 preservation checks, visual inspection and derivative dimension/color checks passed. No deployment performed.
+- Canonical `/Volumes/Development-QA/DEVELOPMENT-OPERATING-FRAMEWORK.md` was unavailable; local project maintenance rules were followed.
+
 ## JGCA-03 — December 7, 2026 · v1.0.3
 
 - Changed shared site and photography accent colours to `#ff0033`.

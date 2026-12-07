@@ -30,6 +30,10 @@ export async function build(){
   for(const file of [...baseline.files,...baseline.referenceAssets])if(createHash('sha256').update(await readFile(resolve(root,file.path))).digest('hex')!==file.sha256)throw new Error('Publication baseline changed: '+file.path);
   const published=baseline.files.map(file=>file.path);
   for(const file of published){await mkdir(dirname(resolve(output,file)),{recursive:true});await cp(resolve(root,file),resolve(output,file));if(file.endsWith('.html'))await put(file,restrictIndexing(await read(file)));}
+  // Updated favicon derivatives retain the established URLs and original publication baseline.
+  for(const name of ['favicon-16.png','favicon-32.png','favicon-48.png','favicon-192.png','favicon-512.png','apple-touch-icon.png']){
+    await put(`assets/${name}`,await readFile(resolve(root,'src/assets/favicon',name)));
+  }
   await cp(resolve(root,'assets/landing-prototype'),resolve(output,'assets/landing-prototype'),{recursive:true});
   // Frozen reference remains directly previewable, with its original stylesheet/assets.
   await put('landing-prototype.html',await read('landing-prototype.html'));
