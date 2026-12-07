@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "14b44d16969484cf803a1b9377b638d6f2bba326",
+  "packageSHA256": "5024ab32891fe5a1255a70aa4eee993070308eac6348c5c1d30d990b18a6bfbd",
+  "manifestSHA256": "3caa1d5880d4746986eee8dc766f5ebb9feec0f5709a82dfa58073d5e3748f49",
+  "packageBytes": 48884576,
+  "files": 495,
+  "pages": 41,
+  "reproduced": true,
+  "gitFreeBuild": true,
+  "acceptedQAStagingBytesIdentical": true
+}

@@ -1,0 +1,77 @@
+{
+  "engine": "Chrome",
+  "axe": "4.14.1",
+  "scope": "Automated WCAG A/AA sample; not manual certification.",
+  "results": [
+    {
+      "width": 390,
+      "path": "/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "path": "/writing/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "path": "/writing/if-luck-is-structural/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "path": "/about/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "path": "/contact/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "path": "/work/china.html",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "path": "/photography/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/writing/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/writing/if-luck-is-structural/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/about/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/contact/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/work/china.html",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "path": "/photography/",
+      "violations": []
+    }
+  ]
+}

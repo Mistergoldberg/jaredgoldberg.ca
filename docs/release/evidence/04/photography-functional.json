@@ -1,0 +1,29 @@
+{
+  "origin": "https://jaredgoldberg.ca",
+  "results": [
+    {
+      "name": "desktop",
+      "wordmarkMenu": true,
+      "focusContainmentAndRestoration": true,
+      "semanticHeading": true,
+      "zoomRestrictionsRemoved": true,
+      "decodedBeforeSwitch": true,
+      "reducedMotion": true,
+      "resizingAndOrientation": true,
+      "errors": []
+    },
+    {
+      "name": "mobile",
+      "wordmarkMenu": true,
+      "focusContainmentAndRestoration": true,
+      "semanticHeading": true,
+      "zoomRestrictionsRemoved": true,
+      "decodedBeforeSwitch": true,
+      "reducedMotion": true,
+      "resizingAndOrientation": true,
+      "errors": []
+    }
+  ],
+  "normalMotionTransitionDecoded": true,
+  "physicalDeviceScope": "Browser mobile emulation and zoom-event checks; physical pinch/swipe and manual VoiceOver/NVDA remain outstanding."
+}

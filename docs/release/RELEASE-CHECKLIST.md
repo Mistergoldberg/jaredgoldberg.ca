@@ -1,6 +1,6 @@
-# Release checklist · 03C
+# Release checklist · 04
 
-Protected QA activation is authorized. Production activation, routing, analytics changes and merge remain unauthorized. Current execution evidence: [03B handoff](JG-REDESIGN-03B-HANDOFF.md).
+The owner authorized and accepted the initial production launch in 04. Current execution evidence: [04 handoff](JG-REDESIGN-04-HANDOFF.md). Earlier 03B/03C checkboxes below retain historical decisions; the final 04 gate register is controlling. Analytics delivery is disabled and Mailtrap remains deferred.
 
 ## Owner policy and completed history
 
@@ -24,7 +24,7 @@ Protected QA activation is authorized. Production activation, routing, analytics
 - [x] Production document-root and unrelated Nginx hashes unchanged after QA activation.
 - [x] Existing local browser suites and protected-host Chromium checks completed. Firefox/WebKit remain outstanding: pinned tooling does not support this mac12-arm64 workstation.
 
-## Remaining production gates
+## Historical pre-launch gates (superseded where explicitly resolved in 04)
 
 - [ ] Resolve every pending decision in ACCEPTANCE-REGISTER.md; QA does not imply editorial acceptance.
 - [ ] Accept Calendly-only and analytics-off launch, or separately authorize alternatives. Existing production analytics stays unchanged during QA.
@@ -61,3 +61,22 @@ Use `REVIEW_PHASE=03b` to preserve earlier screenshots/receipts. QA browser cred
 Owner GO supersedes previous no-production/no-merge statements. The accepted QA composition is frozen for initial launch; contact is Calendly-only and analytics disabled. Main merge/default change, photography restoration and production activation are authorized. No new backup or deletion.
 
 Current execution status, exact identities and PASS/FAIL/HOLD/outstanding gates: [04 handoff](JG-REDESIGN-04-HANDOFF.md). Firefox/WebKit are unsupported on this workstation; manual accessibility, physical devices and Search Console indexed-URL reconciliation remain outstanding limitations. Automated checks do not certify complete accessibility or cross-browser compatibility.
+
+## Final 04 gate register
+
+| Gate | Status | Evidence/limit |
+|---|---|---|
+| Source/QA reconciliation | PASS | Accepted QA bytes unchanged; exact merged main export |
+| Preservation/release/security/local browsers | PASS | Original sources, 27 heroes, all accounts and 41 pages |
+| Production adapter/locking/rollback readiness | PASS | 18 failure/filesystem tests; retained physical root identity; no live production rollback claimed |
+| Production artifact/activation/origin/public edge | PASS | 495 file hashes; package reproduced; complete nginx -t before reload |
+| Public pages/assets/gallery/resources | PASS | Live Chrome, responsive imagery, 26 resource destinations retained |
+| Analytics/mail isolation | PASS with documented limitation | All observed provider attempts CSP-blocked before transmission; residual edge/legacy attempts remain |
+| Technical SEO/indexability | PASS | Metadata/canonicals/robots/sitemap/legacy routes verified |
+| QA independence/unrelated-site preservation | PASS | QA unchanged/authenticated; only authorized production vhost hash changed |
+| Merge/main default/tag/Release | PASS | PR #1 merged; v1.0.0 points to exact deployed SHA |
+| Firefox/WebKit, physical devices, manual AT | OUTSTANDING | Unsupported workstation/manual reviews not performed |
+| Search Console indexing status/field performance | OUTSTANDING | No authenticated report/field sample; no mass requests |
+| Edge beacon/legacy blocked-attempt cleanup | OUTSTANDING, non-critical | Current CSP prevents delivery; retain it |
+
+No unresolved critical deployment gate. No new backup, legacy deletion or unrelated-site modification.

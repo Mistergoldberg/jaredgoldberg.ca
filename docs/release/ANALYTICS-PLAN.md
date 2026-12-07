@@ -22,3 +22,5 @@ Release gates: explicit analytics-off acceptance OR a separately reviewed integr
 ## 04 accepted launch decision
 
 The owner approved analytics-disabled production. Previous GA4 collection with measurement ID G-ZRH4L4ENS0 ceases with this release. No replacement tracker or property change. Production CSS/JS references carry content-based versions to bypass cached legacy initializers; a narrowly scoped production CSP additionally denies external scripts and connection/form delivery, including from older cached scripts in the retained student hub. The ID and existing integration findings above are preserved for a separately scoped future increment. Mailtrap remains deferred.
+
+Live 04 verification distinguishes provider transmission from browser request events blocked by CSP. Cloudflare's injected beacon and the retained hub's older cached analytics initializer produced CSP-blocked attempts only; no provider response or delivery was observed. Removing those residual attempts is a future cleanup, not a claim that edge injection is already disabled. Keep the production CSP intact. Detailed evidence is in evidence/04/public-browser.json.

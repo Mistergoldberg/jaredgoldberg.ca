@@ -1,4 +1,4 @@
-# Rollback · JG-REDESIGN-03B
+# Rollback · JG-REDESIGN-04
 
 Immediate rollback retains the previous deployed release in place. No backup service, fresh backup, remote receipt, Object Lock observation or Cloudflare export is required. Completed JG-BACKUP-01 recovery evidence and its existing snapshot remain available and untouched; see ../backup/STATUS.md.
 
@@ -10,7 +10,7 @@ The gate automatically attempts this restoration after activation or validation 
 
 First QA deployment uses an explicitly identified protected maintenance artifact as predecessor. The host rehearsal must exercise candidate → maintenance → candidate; it does not claim a prior full website deployment. For infrastructure failure, use the tracked QA bootstrap configuration, run nginx -t and reload only on success. It serves no website content. Preserve production and other vhosts; DNS deletion, certificate deletion and unrelated changes are not part of rollback.
 
-## Production — not authorized here
+## Historical 03B production planning — superseded by the 04 implementation below
 
 A future production adapter must retain the prior immutable release, verify identities under its production lock and use the same atomic/HTTP-verified restoration contract. For the initial physical-root transition, retain original `public_html` in place and the original root directive as fallback; do not delete or overwrite it. A rollback to that root must be explicitly reviewed with its configuration transition and nginx -t.
 

@@ -13,7 +13,7 @@ try{
  const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const audit=await readFile('scripts/audit-landing-layout.js','utf8');
  for(const route of ['/','/writing/if-luck-is-structural/','/writing/','/writing/foreword/','/work/','/work/china.html','/work/loblaw.html','/work/walmart.html','/work/canadian-tire.html','/about/','/contact/']){
-  const response=await page.goto(origin+route);assert.equal(response.status(),200);assert.match(response.headers()['x-robots-tag'],/noindex/);
+  const response=await page.goto(origin+route);assert.equal(response.status(),200);if(origin==='https://jaredgoldberg.ca'){assert.ok(!/noindex/.test(response.headers()['x-robots-tag']||''));assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'index, follow');}else assert.match(response.headers()['x-robots-tag'],/noindex/);
   await page.locator('img').evaluateAll(imgs=>imgs.forEach(i=>i.loading='eager'));
   await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));});
   for(const width of [320,390,768,834,1024,1440,1920]){

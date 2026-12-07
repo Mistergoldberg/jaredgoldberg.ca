@@ -1,0 +1,22 @@
+{
+  "checkedAtUTC": "2026-12-07T18:48:44.619104+00:00",
+  "identities": {
+    "production": {
+      "identity": "14b44d16969484cf803a1b9377b638d6f2bba326:3caa1d5880d4746986eee8dc766f5ebb9feec0f5709a82dfa58073d5e3748f49",
+      "release": "14b44d169694-5024ab32891f",
+      "files": 495
+    },
+    "qa": {
+      "identity": "4a441e32afffc66d4b37d99d356237291fa66536:dffaa657e7a4ff511e78c3c908e18b9734f3504e020a69bcdf157c57c9aade81",
+      "release": "4a441e32afff-89fcde901e6d",
+      "files": 495
+    }
+  },
+  "publicStatus": {
+    "production": 200,
+    "photography": 200,
+    "studentHub": 200,
+    "qaAnonymous": 401
+  },
+  "scope": "Current identity/file integrity and route smoke recheck; full earlier browser evidence retained, not claimed rerun."
+}

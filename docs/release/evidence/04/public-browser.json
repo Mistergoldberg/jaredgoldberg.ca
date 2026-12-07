@@ -1,0 +1,315 @@
+{
+  "sourceCommit": "14b44d16969484cf803a1b9377b638d6f2bba326",
+  "pages": 41,
+  "errors": [],
+  "failedResources": [],
+  "externalOrigins": [
+    "https://static.cloudflareinsights.com",
+    "https://fonts.googleapis.com",
+    "https://fonts.gstatic.com"
+  ],
+  "screenshots": [
+    "docs/screenshots/phase-4/public-home-390.png",
+    "docs/screenshots/phase-4/public-field-guide-390.png",
+    "docs/screenshots/phase-4/public-essay-390.png",
+    "docs/screenshots/phase-4/public-about-390.png",
+    "docs/screenshots/phase-4/public-contact-390.png",
+    "docs/screenshots/phase-4/public-photography-390.png",
+    "docs/screenshots/phase-4/public-home-1440.png",
+    "docs/screenshots/phase-4/public-field-guide-1440.png",
+    "docs/screenshots/phase-4/public-essay-1440.png",
+    "docs/screenshots/phase-4/public-about-1440.png",
+    "docs/screenshots/phase-4/public-contact-1440.png",
+    "docs/screenshots/phase-4/public-photography-1440.png"
+  ],
+  "studentResourceDestinations": 26,
+  "analyticsAttempts": [
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/about/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/contact/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/photography/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/projects/capital-works/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/projects/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/projects/the-money-club/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/projects/the-money-club/maiden-voyage/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/work/canadian-tire.html",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/work/china.html",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/work/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/work/loblaw.html",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/work/walmart.html",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/ai-is-not-about-us/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/baseball-bats/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/building-infrastructure/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/civic-design-failure/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/closed-loops-why-communities-leak-value/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/compounding-bad-luck/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/debt-slavery-treasury/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/dignity-is-a-systems-output/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/foreword/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/from-friction-to-first-test/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/if-luck-is-structural/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/learning-labs-what-education-becomes-after-ai/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/medium-is-the-message/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/real-systems-incentives/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/run-the-loop-early/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/schools-built-for-a-different-economy/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/shopify-for-youth-programs/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/the-future-of-work-is-a-design-problem/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/the-maker-market-is-not-a-presentation/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/the-misaligned-compass/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/the-money-club-as-a-deployable-education-system/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/we-behave-like-ants/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/what-do-the-wealthy/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/what-does-it-all-mean/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/what-systems-literacy-looks-like-at-10/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/why-ai-belongs-inside-financial-literacy/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/why-roman-law-still-runs-the-world/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/if-luck-is-structural/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/about/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/contact/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/photography/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/if-luck-is-structural/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/about/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/contact/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/photography/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/contact/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/writing/foreword/",
+      "failure": "csp"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "pagePath": "/money/",
+      "failure": "csp"
+    }
+  ],
+  "analyticsNetworkDelivery": "None: all observed attempts fail with browser CSP before network delivery",
+  "status": "PASS"
+}

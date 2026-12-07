@@ -1,0 +1,15 @@
+{
+  "responses": [
+    {
+      "url": "https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass",
+      "status": 200,
+      "cacheStatus": "HIT",
+      "age": "19151",
+      "sha256": "6ccd7161233850b44144c0efe44411851dd9dffd1e06ffbc396f55fba7ce436a"
+    }
+  ],
+  "expectedDisabledScriptSHA256": "f1a72c65b2ab8620b393d68190839c64f725418ef80b4e67d9e3098005e1d305",
+  "networkProtection": "Provider loads are CSP-blocked before transmission; no provider response observed.",
+  "cloudflareAccess": "Connected browser remains at Cloudflare verification screen; no authenticated dashboard access. No global or targeted purge performed.",
+  "cleanup": "Remove edge beacon injection and purge only this legacy script URL when authenticated Cloudflare access is available."
+}

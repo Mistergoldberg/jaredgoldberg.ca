@@ -1,8 +1,8 @@
 # Editorial and release acceptance register
 
-Technical test success does not grant creative or release approval. Prior approved homepage, essay template, Field Guide composition, professional/China direction and numbered headings remain approved. This register supplements CREATIVE-ACCEPTANCE.md without changing earlier statuses.
+Technical test success does not grant creative or release approval. The owner’s explicit 04 acceptance below now governs the initial production launch; earlier pending statuses are retained as historical records. Prior approved homepage, essay template, Field Guide composition, professional/China direction and numbered headings remain approved. This register supplements CREATIVE-ACCEPTANCE.md without changing earlier statuses.
 
-| Decision | Current status | Required before public release |
+| Decision | Historical pre-launch status | Original requirement |
 |---|---|---|
 | About connective copy and narrative labels | Proposed, unchanged from 02B | Jared accepts or supplies revisions; see src/content/about.json and review/02B.md |
 | Maiden Voyage in Arc IV | Proposed, original project URL/hero confirmed | Explicit placement decision; no source/category rewrite |

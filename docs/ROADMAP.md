@@ -1,6 +1,6 @@
 # JG-REDESIGN-01 roadmap
 
-Status: JG-REDESIGN-03B, 2026-12-07. Protected QA active with verified TLS, origin authentication and rehearsed rollback; production and merge remain unauthorized. See release/JG-REDESIGN-03B-HANDOFF.md.
+Status: JG-REDESIGN-04, 2026-12-07. Accepted initial production release active; protected QA retained. See release/JG-REDESIGN-04-HANDOFF.md for exact source, validation and remaining non-critical limitations.
 
 ## Phase 1 — Foundation and first editorial page
 

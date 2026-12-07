@@ -396,7 +396,7 @@
     "noJavaScriptArchive": true
   },
   {
-    "illustratedCardPointerAndKeyboardNavigations": 40,
+    "illustratedCardPointerAndKeyboardNavigations": 13,
     "heroViewportChecks": 54,
     "allCardHeroAssociations": true,
     "mobile480pxDelivery": true,

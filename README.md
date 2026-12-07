@@ -9,7 +9,7 @@ Requires Node 22+ (verified with 24.12.0). Git is needed to obtain/review the re
 Clone the review branch (shallow clones and Git-free exports now build reproducibly):
 
 ```sh
-git clone --depth 1 --branch redesign/JG-REDESIGN-01 https://github.com/Mistergoldberg/jaredgoldberg.ca.git
+git clone --depth 1 --branch main https://github.com/Mistergoldberg/jaredgoldberg.ca.git
 cd jaredgoldberg.ca
 npm run build
 npm test

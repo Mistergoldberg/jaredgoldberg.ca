@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/photography",
+      "status": 301,
+      "location": "https://jaredgoldberg.ca/photography/",
+      "cacheControl": null
+    },
+    {
+      "path": "/photography/",
+      "status": 200,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/money",
+      "status": 301,
+      "location": "https://jaredgoldberg.ca/money/",
+      "cacheControl": null
+    },
+    {
+      "path": "/money/",
+      "status": 200,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/money/index.html",
+      "status": 301,
+      "location": "https://jaredgoldberg.ca/money/",
+      "cacheControl": null
+    },
+    {
+      "path": "/media/",
+      "status": 410,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/food/",
+      "status": 410,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/art.html",
+      "status": 410,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/essays/writing/if-luck-is-structural.html",
+      "status": 301,
+      "location": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "cacheControl": null
+    },
+    {
+      "path": "/projects/the-money-club/index.html",
+      "status": 301,
+      "location": "https://jaredgoldberg.ca/projects/the-money-club/",
+      "cacheControl": null
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "location": null,
+      "cacheControl": "max-age=14400"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/docs/release/DEPLOYMENT.md",
+      "status": 404,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/README.md",
+      "status": 404,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/.env",
+      "status": 403,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "path": "/api/contact",
+      "status": 404,
+      "location": null,
+      "cacheControl": null
+    },
+    {
+      "url": "http://jaredgoldberg.ca/photography/?probe=04",
+      "result": "301 https://jaredgoldberg.ca/photography/?probe=04"
+    },
+    {
+      "url": "https://www.jaredgoldberg.ca/photography/?probe=04",
+      "result": "301 https://jaredgoldberg.ca/photography/?probe=04"
+    }
+  ],
+  "trustedPublicTLS": {
+    "subject": [
+      [
+        [
+          "commonName",
+          "jaredgoldberg.ca"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YE2"
+        ]
+      ]
+    ],
+    "version": 3,
+    "serialNumber": "067040C6EEE6222F4595EB60282B0DF8D4A1",
+    "notBefore": "Oct 20 18:04:12 2026 GMT",
+    "notAfter": "Jan 18 18:04:11 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "*.jaredgoldberg.ca"
+      ],
+      [
+        "DNS",
+        "jaredgoldberg.ca"
+      ]
+    ],
+    "caIssuers": [
+      "http://ye2.i.lencr.org/"
+    ],
+    "crlDistributionPoints": [
+      "http://ye2.c.lencr.org/34.crl"
+    ]
+  },
+  "globalCachePurge": false
+}
