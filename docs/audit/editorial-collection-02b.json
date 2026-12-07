@@ -1,0 +1,161 @@
+{
+  "project": "JG-REDESIGN-02B",
+  "date": "2026-12-06",
+  "library": "/Users/jaredgoldberg/SynologyDrive/Linkedin Graphics/Hero-Image-Collection",
+  "verified": [
+    {
+      "essay": "what-do-the-wealthy",
+      "source": "What Do the Wealthy, the Sun, and Popular Kids Have in Common.png",
+      "sha256": "1d9ab46363d6397cb88bf42623b047e4a253daabab6109d027feec8209ec9cae"
+    },
+    {
+      "essay": "baseball-bats",
+      "source": "Baseball Bats and Dominance Hierarchies.png",
+      "sha256": "6538967b9bbcbd69fa1e2fb465af74e9265655edd6e8deb3ac9b025de4980237"
+    },
+    {
+      "essay": "medium-is-the-message",
+      "source": "Why is the Medium the Message.png",
+      "sha256": "1f70d2801b580f6095443eeb9a2167f07de5d8bbdf47ead6f737e7afe1bfed10"
+    },
+    {
+      "essay": "we-behave-like-ants",
+      "source": "We Behave Like Ants - Feedback Loops and Collective Failure.png",
+      "sha256": "553bc502dd2d82ad61d675dd01bc3858cc5a9e4762526b79943fb33cd625297d"
+    },
+    {
+      "essay": "what-does-it-all-mean",
+      "source": "What Does It All Mean.png",
+      "sha256": "b8e4823c5dfa2edb3b2b30a973e45001edd233eac266b1734b912847c246189f"
+    },
+    {
+      "essay": "if-luck-is-structural",
+      "source": "If Luck Is Structural, What Do We Teach Our Kids.png",
+      "sha256": "953d620033d00e976c41836b6bad33d208d0f13a0976286c482d0f8eb0940b5c"
+    },
+    {
+      "essay": "civic-design-failure",
+      "source": "Civic Design Failure - Why We Teach Money Too Late.png",
+      "sha256": "dd5d3cef21214294a37cf1f58b6a64cd4c27079174c282d3bc008bef5f6ec0fe"
+    },
+    {
+      "essay": "compounding-bad-luck",
+      "source": "Compounding Bad Luck Is Expensive for You Too.png",
+      "sha256": "7fca421240bb386bea198b4927d5db96a586b88876837ba2ca27c68dd3ef2987"
+    },
+    {
+      "essay": "real-systems-incentives",
+      "source": "What Real Systems Taught Me About Incentives.png",
+      "sha256": "4591382aec4049a7c39c5d495a9770d6deed65e25d4d5b12b71e52211bbe7a33"
+    },
+    {
+      "essay": "building-infrastructure",
+      "source": "This Summer, We're Building Infrastructure.png",
+      "sha256": "6e234961ae5941d1076604237497788e42e83c25b4a2abc465680dceece397bd"
+    },
+    {
+      "essay": "the-misaligned-compass",
+      "source": "The Misaligned Compass.png",
+      "sha256": "97751a3aa61d1010bd8eda3ca99f62864cd7598a31177f662613147224710e6a"
+    },
+    {
+      "essay": "debt-slavery-treasury",
+      "source": "Debt, Slavery, and the Treasury.png",
+      "sha256": "742dda39bda7404490e9adc57a09077e7e7f986d578f97ceb83636cbd54ea181"
+    },
+    {
+      "essay": "why-roman-law-still-runs-the-world",
+      "source": "The Contract You Already Signed - Roman Law, Debt, and Power.png",
+      "sha256": "9fc7d8ed3f2f217f43e6b9df9797a05cf8f18ac36f36f1c044f1bb93224ff615"
+    },
+    {
+      "essay": "ai-is-not-about-us",
+      "source": "AI - This Isn’t About Us.png",
+      "sha256": "c1dea5fbbf97a88aa04edfeabc29c76089c0d67b466d81680ec17693b3c75c88"
+    },
+    {
+      "essay": "schools-built-for-a-different-economy",
+      "source": "Schools Were Built for a Different Economy.png",
+      "sha256": "036b6022ce3114df24e187f9b1e78331fcd2b6ec5db7b3e4ea3cb8d5e5166771"
+    },
+    {
+      "essay": "learning-labs-what-education-becomes-after-ai",
+      "source": "What Education Becomes After AI - Learning Labs.png",
+      "sha256": "d08b4265a5fb3da0725a669a54cd82a7d13a6c6a7081091999b3474585c42449"
+    },
+    {
+      "essay": "what-systems-literacy-looks-like-at-10",
+      "source": "What Systems Literacy Looks Like at 10.png",
+      "sha256": "ecebe6749362e7571abd1cc43cc88c2c979e1e62ed351a67d3de4397756fb189"
+    },
+    {
+      "essay": "why-ai-belongs-inside-financial-literacy",
+      "source": "Why AI Belongs Inside Financial Literacy.png",
+      "sha256": "afef7e658ab36bf529f76a6d4d3a851498ceeed14da4743a4e056d7f1344b419"
+    },
+    {
+      "essay": "run-the-loop-early",
+      "source": "Run the Loop Early.png",
+      "sha256": "814ba3952a1118753972fe2ae8582109cff0c008862b9028f1e7a5e1d67afeea"
+    },
+    {
+      "essay": "the-maker-market-is-not-a-presentation",
+      "source": "The Maker Market Is Not a Presentation.png",
+      "sha256": "efc10157302b078e00a09db190dcccaa1c73d9c3e95526cdccb40f7aef3eacd4"
+    },
+    {
+      "essay": "maiden-voyage",
+      "source": "Maiden-Voyage-The-Money-Club-Org.png",
+      "sha256": "5bdd9d5fcc513952d7b28e8fca2aa6560e7a5e4cb59d84e3550e50a111353c22"
+    },
+    {
+      "essay": "the-money-club-as-a-deployable-education-system",
+      "source": "The-Money-Club.Org as a Deployable Education System.png",
+      "sha256": "3cfcd52e2e4468ed22aa704c6d6cc5a194e8f7d9dc58170be64b4e9bb72481f4"
+    },
+    {
+      "essay": "from-friction-to-first-test",
+      "source": "From Friction to First Test, The-Money-Club.Org.png",
+      "sha256": "f1666d1a8c3d4fd8a205e3f3d052ecf568eceb64dfd7405b84c8d43c1e0096da"
+    },
+    {
+      "essay": "shopify-for-youth-programs",
+      "source": "Shopify for Youth Programs, The-Money-Club.Org.png",
+      "sha256": "466f369d307a8c3d9e8859897275ff8fb793e307568d28cff39d67ed4fcfd52f"
+    },
+    {
+      "essay": "closed-loops-why-communities-leak-value",
+      "source": "Closed Loops - Why Communities Leak Value.png",
+      "sha256": "490368524c704a3bfdfb69d2585141d70fb2acf3b09176593292ea6684eb11d8"
+    },
+    {
+      "essay": "the-future-of-work-is-a-design-problem",
+      "source": "The Future of Work Is a Design Problem.png",
+      "sha256": "bab1032b6c90b91a53e8cb30278748d3f0593b9948232717d69fd52e13cf36c6"
+    },
+    {
+      "essay": "dignity-is-a-systems-output",
+      "source": "The Conditions of Dignity Are a Systems Output.png",
+      "sha256": "e5be1ea0386097b68b0d99dc54c6b4c204341b9dc9a71a2810ad7616b0cc1634"
+    }
+  ],
+  "missing": [],
+  "duplicates": [],
+  "resolvedDuplicates": [
+    {
+      "essay": "maiden-voyage",
+      "files": [
+        "Maiden Voyage, The-Money-Club.Org.png",
+        "Maiden-Voyage-The-Money-Club-Org.png"
+      ],
+      "selected": "Maiden-Voyage-The-Money-Club-Org.png",
+      "evidence": "User explicitly designated this exact filename in JG-REDESIGN-02B. Older comma-separated file remains in the collection with a different hash; it is superseded, not an alternate match to choose heuristically."
+    }
+  ],
+  "unmatched": [
+    "Maiden Voyage, The-Money-Club.Org.png"
+  ],
+  "supportingFiles": [
+    "Image-Sources.csv"
+  ]
+}

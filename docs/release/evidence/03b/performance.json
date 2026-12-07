@@ -1,0 +1,40 @@
+{
+  "conditions": "Chrome, 390x844, fresh context/cache disabled, CPU 4x slowdown, 150ms latency, 1.6Mbps down/750Kbps up; external resources blocked, Basic Auth; one lab run per page, not field or physical-device evidence. INP unmeasured.",
+  "results": [
+    {
+      "path": "/",
+      "lcp": 1220,
+      "cls": 0.00005862078051325822,
+      "domContentLoadedMs": 445.90000000596046,
+      "transferredBytes": 245385
+    },
+    {
+      "path": "/writing/",
+      "lcp": 1284,
+      "cls": 0.00016141007211232497,
+      "domContentLoadedMs": 1250.0999999940395,
+      "transferredBytes": 210055
+    },
+    {
+      "path": "/writing/if-luck-is-structural/",
+      "lcp": 1384,
+      "cls": 0.00009914652779817534,
+      "domContentLoadedMs": 575.4000000059605,
+      "transferredBytes": 134651
+    },
+    {
+      "path": "/contact/",
+      "lcp": 1240,
+      "cls": 0.00005862078051325822,
+      "domContentLoadedMs": 562.3000000119209,
+      "transferredBytes": 89909
+    },
+    {
+      "path": "/photography/",
+      "lcp": 1852,
+      "cls": 0,
+      "domContentLoadedMs": 1180.9000000059605,
+      "transferredBytes": 179572
+    }
+  ]
+}

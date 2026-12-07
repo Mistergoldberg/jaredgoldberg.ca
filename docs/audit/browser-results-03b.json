@@ -1,0 +1,410 @@
+[
+  {
+    "route": "/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/writing/if-luck-is-structural/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/writing/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/writing/foreword/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/work/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/work/china.html",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/work/loblaw.html",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/work/walmart.html",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/work/canadian-tire.html",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/about/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 768,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 834,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 1024,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/contact/",
+    "width": 1920,
+    "passed": true
+  },
+  {
+    "professionalIndex": true,
+    "professionalCase": true,
+    "professionalKeyboardLinks": true,
+    "quietEssayHeadings": true,
+    "themeFilter": true,
+    "seriesKeyboard": true,
+    "seriesDeepLinks": true,
+    "currentNavigation": true,
+    "noJavaScriptArchive": true
+  },
+  {
+    "illustratedCardPointerAndKeyboardNavigations": 13,
+    "heroViewportChecks": 54,
+    "allCardHeroAssociations": true,
+    "mobile480pxDelivery": true,
+    "reducedMotion": true
+  },
+  {
+    "galleryNavigation": true,
+    "slideAdvance": true,
+    "browserErrors": []
+  }
+]

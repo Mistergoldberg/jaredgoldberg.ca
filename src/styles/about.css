@@ -1,0 +1,47 @@
+@layer jg-components {
+ .editorial .about-hero {display:grid;grid-template-columns:7fr 5fr;gap:var(--jg-grid-gap);align-items:center;padding-block:var(--jg-space-16) var(--jg-section-space);}
+ .editorial .about-hero h1 {font-size:clamp(2.375rem,4.1vw,3.75rem);line-height:1.12;margin-block:var(--jg-space-6);}
+ .editorial .about-hero .eyebrow,.editorial .about-question>.eyebrow {color:var(--jg-accent);}
+ .editorial .about-subhead {font-size:var(--jg-type-lead);color:var(--jg-muted);}
+ .editorial .about-portrait {margin:0;padding-inline:var(--jg-space-4);}
+ .editorial .about-portrait img {width:100%;height:auto;}
+ .editorial .about-profile figcaption {font-size:var(--jg-type-caption);color:var(--jg-muted);margin-block-start:var(--jg-space-4);}
+ .editorial .about-portrait figcaption {text-align:center;}
+ .editorial .about-question {display:grid;grid-template-columns:3fr 9fr;gap:var(--jg-grid-gap);padding-block:var(--jg-space-12);border-block:1px solid var(--jg-ink);}
+ .editorial .about-question h2 {font-size:clamp(2rem,3.4vw,3rem);}
+ .editorial .about-experiences {padding-block:var(--jg-section-space) 0;}
+ .editorial .about-section-label {display:grid;grid-template-columns:3fr 9fr;gap:var(--jg-grid-gap);padding-block-end:var(--jg-space-12);}
+ .editorial .about-section-label h2 {font-size:var(--jg-type-section);}
+ .editorial .about-story,.editorial .about-education,.editorial .about-inquiry-grid,.editorial .about-index {display:grid;grid-template-columns:5fr 7fr;gap:var(--jg-grid-gap);padding-block:var(--jg-space-12);}
+ .editorial .about-story {border-block-start:1px solid var(--jg-line);}
+ .editorial :where(.about-story,.about-china,.about-inquiry,.about-education) .eyebrow {color:var(--jg-muted);margin-block-end:var(--jg-space-4);}
+ .editorial .about-story h3,.editorial .about-china h3 {font-size:var(--jg-type-section);}
+ .editorial .about-prose {font-size:var(--jg-type-lead);}
+ .editorial .about-prose>*+* {margin-block-start:var(--jg-space-6);}
+ .editorial .about-china {display:grid;grid-template-columns:7fr 5fr;gap:var(--jg-grid-gap);align-items:center;padding-block:var(--jg-space-8) var(--jg-space-12);}
+ .editorial .about-china figure {margin:0;}
+ .editorial .about-china img {width:100%;height:auto;}
+ .editorial .about-context-links {display:flex;flex-wrap:wrap;gap:var(--jg-space-3) var(--jg-space-6);font-size:var(--jg-type-label);}
+ .editorial .about-context-links a {display:inline-flex;align-items:center;min-height:var(--jg-touch-min);}
+ .editorial .about-inquiry {background:var(--jg-surface);margin-block-start:var(--jg-space-8);}
+ .editorial .about-inquiry-grid {padding-block:var(--jg-section-space);}
+ .editorial .about-education {padding-block:var(--jg-section-space) var(--jg-space-8);}
+ .editorial .about-method {display:grid;grid-template-columns:5fr 7fr;gap:var(--jg-grid-gap);padding-block:var(--jg-section-space);border-block-start:1px solid var(--jg-ink);}
+ .editorial .about-method-heading h2 {margin-block-start:var(--jg-space-6);}
+ .editorial .about-method ol {list-style:none;padding:0;margin:0;}
+ .editorial .about-method li {display:grid;grid-template-columns:2rem 1fr;gap:var(--jg-space-6);padding-block:var(--jg-space-6);border-block-start:1px solid var(--jg-line);}
+ .editorial .about-method li:first-child {padding-block-start:0;border:0;}
+ .editorial .about-method li>span {color:var(--jg-accent);font-size:var(--jg-type-label);}
+ .editorial .about-method li>p {font-size:clamp(1.75rem,2.5vw,2.5rem);line-height:1.25;letter-spacing:var(--jg-tracking-heading);}
+ .editorial .about-index {border-block-end:1px solid var(--jg-line);}
+ .editorial :where(.about-profile,.about-method,.about-index) :where(h1,h2,h3,p,a) {overflow-wrap:anywhere;}
+}
+@layer jg-responsive {
+ @media(max-width:48rem){
+  .editorial :where(.about-hero,.about-question,.about-section-label,.about-story,.about-china,.about-inquiry-grid,.about-education,.about-method,.about-index){grid-template-columns:minmax(0,1fr);gap:var(--jg-space-6);}
+  .editorial .about-hero {padding-block-start:var(--jg-space-8);}
+  .editorial .about-portrait {padding:var(--jg-space-4) 0 0;max-width:28rem;justify-self:center;}
+  .editorial .about-china .about-prose {grid-row:1;}
+  .editorial .about-method li {gap:var(--jg-space-3);}
+ }
+}

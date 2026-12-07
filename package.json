@@ -1,0 +1,38 @@
+{
+  "name": "jg-redesign-01",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --watch",
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test tests/preservation.test.mjs",
+    "test:browser": "node scripts/verify-browser.mjs",
+    "audit:content": "python3 scripts/inventory.py",
+    "audit:editorial": "python3 scripts/editorial-inventory.py",
+    "audit:images": "node scripts/verify-image-collection.mjs",
+    "assets:editorial": "node scripts/import-editorial-images.mjs",
+    "images:review": "node scripts/prepare-editorial-images.mjs",
+    "assets:photography": "node scripts/import-photography.mjs",
+    "test:essays": "node scripts/verify-essay-batch.mjs",
+    "audit:migration": "node scripts/migration-inventory.mjs",
+    "test:about": "node scripts/verify-about.mjs",
+    "assets:about": "node scripts/import-about-portrait.mjs",
+    "test:professional": "node scripts/verify-professional.mjs",
+    "test:contact": "node scripts/verify-contact.mjs",
+    "build:staging": "BUILD_ENV=staging node scripts/build.mjs",
+    "build:production": "BUILD_ENV=production node scripts/build.mjs",
+    "test:release": "node --test tests/release.test.mjs",
+    "audit:release": "python3 scripts/audit-release.py",
+    "test:release:browser": "node scripts/verify-release-browser.mjs",
+    "package:production": "python3 scripts/package-release.py production",
+    "package:staging": "python3 scripts/package-release.py staging"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "sharp": "0.35.6"
+  }
+}

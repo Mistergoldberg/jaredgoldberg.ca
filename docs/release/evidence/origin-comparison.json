@@ -1,0 +1,254 @@
+[
+  {
+    "path": "README.md",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "SEARCH_CONSOLE_SETUP.md",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "robots.txt",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "sitemap.xml",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "about/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/apple-touch-icon.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/community-service.jpg",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/favicon-16.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/favicon-192.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/favicon-32.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/favicon-48.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/favicon-512.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/jared-profile.png",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/site-preview-icon.jpg",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/css/components.css",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/css/global.css",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/css/responsive.css",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/css/tokens.css",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/css/wiki.css",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/js/analytics-placeholders.js",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/js/main.js",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/js/navigation.js",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "assets/js/wiki.js",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "contact/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "deploy/nginx/jaredgoldberg.ca.conf",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "money/index.html",
+    "matchesMainBaseline": null
+  },
+  {
+    "path": "projects/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "projects/capital-works/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "projects/the-money-club/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "projects/the-money-club/maiden-voyage/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "work/canadian-tire.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "work/china.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "work/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "work/loblaw.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "work/walmart.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/ai-is-not-about-us/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/baseball-bats/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/building-infrastructure/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/civic-design-failure/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/closed-loops-why-communities-leak-value/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/compounding-bad-luck/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/debt-slavery-treasury/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/dignity-is-a-systems-output/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/from-friction-to-first-test/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/if-luck-is-structural/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/medium-is-the-message/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/real-systems-incentives/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/run-the-loop-early/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/schools-built-for-a-different-economy/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/shopify-for-youth-programs/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/the-future-of-work-is-a-design-problem/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/the-maker-market-is-not-a-presentation/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/the-misaligned-compass/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/the-money-club-as-a-deployable-education-system/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/we-behave-like-ants/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/what-do-the-wealthy/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/what-does-it-all-mean/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/what-systems-literacy-looks-like-at-10/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+    "matchesMainBaseline": true
+  },
+  {
+    "path": "writing/why-roman-law-still-runs-the-world/index.html",
+    "matchesMainBaseline": true
+  }
+]

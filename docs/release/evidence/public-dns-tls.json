@@ -1,0 +1,22 @@
+{
+  "checked": "2026-12-06",
+  "nameservers": [
+    "braelyn.ns.cloudflare.com",
+    "peyton.ns.cloudflare.com"
+  ],
+  "apexA": [
+    "172.64.80.1"
+  ],
+  "apexAAAA": [
+    "2606:4700:130:436c:6f75:6466:6c61:7265"
+  ],
+  "qaDNS": "NXDOMAIN",
+  "photographyHTTPS": 410,
+  "httpsWWWAboutQuery": {
+    "status": 301,
+    "location": "https://jaredgoldberg.ca/about/?audit=03a"
+  },
+  "moneyDestination": "https://the-money-club.org/money/",
+  "moneyDestinationStatus": 200,
+  "cloudflareAccountSettings": "not accessed"
+}

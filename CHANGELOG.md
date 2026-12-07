@@ -1,0 +1,38 @@
+# Changelog
+
+## JG-REDESIGN-01C · Professional practice · 2026-12-05
+
+- Added a five-experience professional index and reusable case-study renderer, with China as the source-backed first case. Retained the original index introduction and all eight China prose sections.
+- Added Work to shared navigation and reused the photography project without assigning an unknown client. Image and related-reading proposals remain pending.
+- Introduced a quieter numbered treatment for first-essay headings and contents without changing preserved source text or IDs.
+- Resolved prototype provenance using the independently supplied matching Git blob hash; recorded historical-object dependency maintenance.
+- Added viewport-sized mobile review images, professional preservation checks, expanded Chrome coverage and a dedicated 01C review guide.
+
+## JG-REDESIGN-01 · Public review preparation · 2026-12-05
+
+- Verified a clean-checkout build, nine preservation tests, and Chrome checks across seven viewport widths; recorded results and refreshed review captures.
+- Fixed a browser-test race by waiting for series disclosures to open after navigation.
+- Reviewed tracked files and branch history for credentials, private materials, and sensitive configuration; documented the checksum-only scanner false positive.
+- Added full-history clone instructions and direct links to source, design documentation, screenshots, and validation evidence. Draft review targets `main`, the redesign baseline; production release remains HOLD.
+
+## JG-REDESIGN-01B · Field Guide review candidate · 2026-12-05
+
+- Added illustrated Field Guide, complete theme-filterable archive and preserved five-arc reading paths.
+- Added structured editorial inventory, explicit candidate project relationships and a retained foreword page.
+- Created image-association manifest and six contact sheets for 68 source images; optimized one new selected illustration.
+- Refined first essay with original arc identification, contextual Money Club section and related writing from the same arc.
+- Versioned only the curated photography runtime bundle and added a persistent home route; external original folders remain untouched.
+- Documented prototype discrepancy, asset lifecycle and future photography restoration plan.
+- Extended preservation, responsive, keyboard, no-JavaScript and gallery checks. Production release remains HOLD.
+
+## JG-REDESIGN-01 · Phase 1 review candidate · 2026-12-05
+
+- Preserved the landing prototype, assets and desktop/tablet/mobile baseline screenshots.
+- Audited Git/deployment history, 39 pages / 26 essays, metadata, sitemap, navigation, photography and related `.org` patterns.
+- Added a local static build/preview workflow with shared header, footer, project cards, essay cards, section headings and contact CTA.
+- Recreated the landing from shared components and added the first essay at `/writing/if-luck-is-structural/`, preserving its body and metadata.
+- Added intrinsic-ratio essay hero, contents links, calculated reading estimate, long-form typography, compact project grid and related writing.
+- Reused the existing contact destination. Updated generated legacy/gallery menus from shared navigation data.
+- Recovered the original gallery script from Git for the preview; left its source application and images untouched.
+- Added byte-level preservation tests and responsive browser checks, with review screenshots.
+- Production source files and hosting remain unchanged. No push, release or deployment.

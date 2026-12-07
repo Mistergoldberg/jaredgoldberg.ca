@@ -1,0 +1,23 @@
+{
+  "batch": "06-maiden-voyage",
+  "results": [
+    {
+      "slug": "maiden-voyage",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 9,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    }
+  ],
+  "browserErrors": [],
+  "externalLinks": [
+    "https://the-money-club.org/learn/"
+  ]
+}

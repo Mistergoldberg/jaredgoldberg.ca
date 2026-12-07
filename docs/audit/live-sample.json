@@ -1,0 +1,37 @@
+{
+  "checked": "2026-12-05",
+  "results": [
+    {
+      "url": "https://jaredgoldberg.ca/",
+      "status": 200,
+      "finalUrl": "https://jaredgoldberg.ca/",
+      "sha256": "fc8e918e8babc379164778b641d08b8e0bfd5ccb8bcb756a28fa6e70f8008fa9",
+      "wordpressMarkers": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "status": 200,
+      "finalUrl": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "sha256": "f82537d09e6944794be3fc63205b7c3b2f6ee5bfa96a44aeb4374cde0f187494",
+      "wordpressMarkers": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/sitemap.xml",
+      "status": 200,
+      "finalUrl": "https://jaredgoldberg.ca/sitemap.xml",
+      "sha256": "b67f44d45f6b3c8f8d92d5adb21d96fb716d9bfb12da620fd671b2fce923c823",
+      "wordpressMarkers": false
+    },
+    {
+      "url": "https://jaredgoldberg.ca/photography/",
+      "status": 410
+    },
+    {
+      "url": "https://jaredgoldberg.org/",
+      "status": 200,
+      "finalUrl": "https://jaredgoldberg.org/",
+      "sha256": "0632eba18d7c6dd09bacc16c79a9ca9fcc34355efff8b647e5f60ee66d628984",
+      "wordpressMarkers": false
+    }
+  ]
+}

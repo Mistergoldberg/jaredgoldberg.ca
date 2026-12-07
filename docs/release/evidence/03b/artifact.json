@@ -1,0 +1,9 @@
+{
+  "sourceCommit": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382",
+  "export": "/private/tmp/jg-03b-exact-3ebe4ce7fc08",
+  "packageSha256": "13b3f61b83e92a412aa0d54706b097187b1e426253c947861723591bd8e1e694",
+  "bytes": 29557992,
+  "reproduced": true,
+  "gitFree": true,
+  "nodeModulesAbsent": true
+}

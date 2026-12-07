@@ -1,0 +1,19 @@
+{
+  "reviewed": "2026-12-06",
+  "pages": [
+    {
+      "url": "https://jaredgoldberg.org/",
+      "sha256": "0632eba18d7c6dd09bacc16c79a9ca9fcc34355efff8b647e5f60ee66d628984"
+    },
+    {
+      "url": "https://jaredgoldberg.org/media-archives-and-memory/",
+      "sha256": "161a8b8b5629e30c5fd6d823402fe9e225dd5197b6a45dd60b936c891fc1d7ac"
+    }
+  ],
+  "observations": [
+    "Practice index organizes varied forms around a recurring question rather than job chronology.",
+    "Archive page uses a large opening image, contextual captions, a contents rail and varied image scales.",
+    "Keep .ca Raleway, white/ink/red palette and established grid; do not import the .org background or highlight styling."
+  ],
+  "application": "Narrative question, scaled China photograph, original portrait and contextual links. No .org image imported and no new biography inferred."
+}

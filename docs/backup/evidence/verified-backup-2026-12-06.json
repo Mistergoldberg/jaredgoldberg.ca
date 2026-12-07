@@ -1,0 +1,78 @@
+{
+  "activation_performed": false,
+  "additional_key_escrow_claimed": false,
+  "bucket_name": "jaredgoldberg-ca-backups",
+  "bucket_policy_or_key_permissions_changed": false,
+  "ciphertext_bytes": 863675,
+  "ciphertext_sha256": "6102b9e1363862f012febd2fb3c248d8e78ee94640186e0be8b47e3e41b2a5d7",
+  "cloudflare": {
+    "dns_records": 3,
+    "page_rules": 0,
+    "read_only": true,
+    "rulesets_with_details": 5,
+    "settings": 56,
+    "tls_mode": "strict",
+    "worker_routes": 0
+  },
+  "completed_at_utc": "2026-12-06T19:33:37.034881+00:00",
+  "exact_version_downloaded": true,
+  "gate": "PASS",
+  "handoff": "docs/release/JG-REDESIGN-03B-HANDOFF.md",
+  "implementation_commit": "9595019e8fb3366b4ec35fabfaf01ea61c7cff8d",
+  "independent_restore": {
+    "entries": 125,
+    "gate": "PASS",
+    "manifest_sha256": "423022cbf0d9ed2cc91bd57c71c9c538789e3aeefbd14bfbfefca81d84476a90",
+    "source_host_accessed": false
+  },
+  "independent_workstation_recovery_key_verified": true,
+  "lifecycle_rules": [
+    {
+      "daysFromHidingToDeleting": 1,
+      "daysFromStartingToCancelingUnfinishedLargeFiles": null,
+      "daysFromUploadingToHiding": null,
+      "fileNamePrefix": ""
+    }
+  ],
+  "live_activation_adapter_installed": false,
+  "local_and_remote_decryption_verified": true,
+  "manifest_sha256": "423022cbf0d9ed2cc91bd57c71c9c538789e3aeefbd14bfbfefca81d84476a90",
+  "nginx_dns_cloudflare_changes": false,
+  "object_lock": {
+    "defaultRetention": {
+      "mode": null,
+      "period": null
+    },
+    "isFileLockEnabled": false
+  },
+  "object_lock_source": "owner-confirmed-dashboard",
+  "object_name": "jaredgoldberg-ca-production-latest.tar.gz.age",
+  "private_verified_predecessors_retained": 2,
+  "production_identity": "78f0fb7abc108c6c544d10ef56bf1ddc3d0e908cdeafcb487ccebf9c0934b985",
+  "production_unchanged": true,
+  "remote_upload_size_sha1_and_file_info_verified": true,
+  "restoration": {
+    "entries": 125,
+    "files": 82,
+    "manifest_sha256": "423022cbf0d9ed2cc91bd57c71c9c538789e3aeefbd14bfbfefca81d84476a90",
+    "numeric_ownership_applied": false,
+    "numeric_ownership_metadata_verified": true,
+    "permissions_timestamps_links_verified": true,
+    "production_identity": "78f0fb7abc108c6c544d10ef56bf1ddc3d0e908cdeafcb487ccebf9c0934b985",
+    "restoration_extracted": true
+  },
+  "s3_endpoint": "https://s3.us-east-005.backblazeb2.com",
+  "schedules_created": false,
+  "source_inventory_counts": {
+    "directories": 42,
+    "files": 69,
+    "symlinks": 0
+  },
+  "task": "JG-BACKUP-01",
+  "validation": {
+    "preflight_tests": 16,
+    "preservation_tests": 24,
+    "real_host_lock_contention": "PASS",
+    "recovery_deployment_tests": 20
+  }
+}

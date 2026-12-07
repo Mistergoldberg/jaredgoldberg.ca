@@ -1,0 +1,1462 @@
+{
+  "schemaVersion": 1,
+  "project": "JG-REDESIGN-02B",
+  "seriesTitle": "The Complete Field Guide to How Systems Actually Work",
+  "sourceIndex": "writing/index.html",
+  "indexIntroduction": "An ongoing investigation into the systems we inhabit, the incentives that shape our behaviour, and the things we might build differently.",
+  "indexIntroductionStatus": "user-approved, JG-REDESIGN-01D",
+  "featuredSlug": "if-luck-is-structural",
+  "selectedSlugs": [
+    "real-systems-incentives",
+    "learning-labs-what-education-becomes-after-ai",
+    "the-future-of-work-is-a-design-problem"
+  ],
+  "themes": [
+    {
+      "id": "systems",
+      "label": "Systems & incentives",
+      "evidence": "Recurring source topics: systems thinking, feedback loops, incentives, compounding and networks.",
+      "slugs": [
+        "what-do-the-wealthy",
+        "baseball-bats",
+        "we-behave-like-ants",
+        "what-does-it-all-mean",
+        "compounding-bad-luck",
+        "real-systems-incentives",
+        "run-the-loop-early",
+        "closed-loops-why-communities-leak-value",
+        "maiden-voyage"
+      ]
+    },
+    {
+      "id": "media",
+      "label": "Media & perception",
+      "evidence": "Source topics and passages on media environments, attention, judgment and valuation.",
+      "slugs": [
+        "medium-is-the-message",
+        "the-misaligned-compass",
+        "real-systems-incentives",
+        "why-ai-belongs-inside-financial-literacy"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education & learning",
+      "evidence": "The Civic Response and later education arcs, including financial and systems literacy.",
+      "slugs": [
+        "if-luck-is-structural",
+        "civic-design-failure",
+        "building-infrastructure",
+        "schools-built-for-a-different-economy",
+        "learning-labs-what-education-becomes-after-ai",
+        "what-systems-literacy-looks-like-at-10",
+        "why-ai-belongs-inside-financial-literacy",
+        "run-the-loop-early",
+        "the-maker-market-is-not-a-presentation",
+        "the-money-club-as-a-deployable-education-system",
+        "from-friction-to-first-test",
+        "shopify-for-youth-programs",
+        "maiden-voyage"
+      ]
+    },
+    {
+      "id": "technology",
+      "label": "Technology & AI",
+      "evidence": "Explicit AI, adaptive systems and educational platform topics in the original sources.",
+      "slugs": [
+        "ai-is-not-about-us",
+        "schools-built-for-a-different-economy",
+        "learning-labs-what-education-becomes-after-ai",
+        "why-ai-belongs-inside-financial-literacy",
+        "shopify-for-youth-programs"
+      ]
+    },
+    {
+      "id": "civic",
+      "label": "Civic life & institutions",
+      "evidence": "Original essays on law, obligation, public costs, civic infrastructure and community economies.",
+      "slugs": [
+        "civic-design-failure",
+        "compounding-bad-luck",
+        "building-infrastructure",
+        "debt-slavery-treasury",
+        "why-roman-law-still-runs-the-world",
+        "the-money-club-as-a-deployable-education-system",
+        "shopify-for-youth-programs",
+        "closed-loops-why-communities-leak-value",
+        "dignity-is-a-systems-output"
+      ]
+    },
+    {
+      "id": "work",
+      "label": "Work & dignity",
+      "evidence": "Explicit workplace design, employment, disability inclusion and dignity topics.",
+      "slugs": [
+        "the-future-of-work-is-a-design-problem",
+        "dignity-is-a-systems-output"
+      ]
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-1",
+      "title": "Arc I — The External Machine",
+      "subtitle": "How systems behave before you enter them",
+      "sourceIntroduction": [
+        "How systems behave before you enter them",
+        "These essays establish the underlying mechanics of advantage — how it accumulates, reinforces itself, and becomes difficult to interrupt.",
+        "No villains. No ideology.",
+        "Just structure."
+      ],
+      "slugs": [
+        "what-do-the-wealthy",
+        "baseball-bats",
+        "medium-is-the-message",
+        "we-behave-like-ants",
+        "what-does-it-all-mean"
+      ],
+      "source": "writing/index.html"
+    },
+    {
+      "id": "arc-2",
+      "title": "Arc II — The Civic Response",
+      "subtitle": "What to build once you see the machine",
+      "sourceIntroduction": [
+        "What to build once you see the machine",
+        "If compounding is structural, resilience must be structural too.",
+        "This arc moves from diagnosis to design — education, incentives, and systems that can absorb pressure instead of amplifying it.",
+        "Not charity.",
+        "Design."
+      ],
+      "slugs": [
+        "if-luck-is-structural",
+        "civic-design-failure",
+        "compounding-bad-luck",
+        "real-systems-incentives",
+        "building-infrastructure"
+      ],
+      "source": "writing/index.html"
+    },
+    {
+      "id": "arc-3",
+      "title": "Arc III — The Human Engine",
+      "subtitle": "How the system moves through people",
+      "sourceIntroduction": [
+        "How the system moves through people",
+        "External systems don't act directly.",
+        "They move through perception, obligation, and enforcement.",
+        "This arc opens the internal layer — how decisions form, how participation is structured, and how those structures persist.",
+        "Brain. State. Code."
+      ],
+      "slugs": [
+        "the-misaligned-compass",
+        "debt-slavery-treasury",
+        "why-roman-law-still-runs-the-world"
+      ],
+      "source": "writing/index.html"
+    },
+    {
+      "id": "arc-4",
+      "title": "Arc IV — Education, AI, and Institutional Design",
+      "subtitle": "How learning systems respond when the environment changes",
+      "sourceIntroduction": [
+        "How learning systems respond when the environment changes",
+        "This arc turns from legibility toward education itself — what people need to understand when signals, tools, and adaptive systems accelerate around them.",
+        "The environment changed.",
+        "The curriculum has to catch up."
+      ],
+      "slugs": [
+        "ai-is-not-about-us",
+        "schools-built-for-a-different-economy",
+        "learning-labs-what-education-becomes-after-ai",
+        "what-systems-literacy-looks-like-at-10",
+        "why-ai-belongs-inside-financial-literacy",
+        "run-the-loop-early",
+        "the-maker-market-is-not-a-presentation",
+        "maiden-voyage"
+      ],
+      "source": "writing/index.html"
+    },
+    {
+      "id": "arc-5",
+      "title": "Arc V — Education as an Operating System",
+      "subtitle": "From program to platform to civic infrastructure",
+      "sourceIntroduction": [
+        "From program to platform to civic infrastructure",
+        "A program runs once. A platform runs anywhere. This arc explains the difference — and why it matters for communities, cities, and civic design.",
+        "Not a lesson plan.",
+        "An operating system."
+      ],
+      "slugs": [
+        "the-money-club-as-a-deployable-education-system",
+        "from-friction-to-first-test",
+        "shopify-for-youth-programs",
+        "closed-loops-why-communities-leak-value",
+        "the-future-of-work-is-a-design-problem",
+        "dignity-is-a-systems-output"
+      ],
+      "source": "writing/index.html"
+    }
+  ],
+  "essays": [
+    {
+      "slug": "what-do-the-wealthy",
+      "title": "What Do the Wealthy, the Sun, and Popular Kids Have in Common?",
+      "url": "https://jaredgoldberg.ca/writing/what-do-the-wealthy/",
+      "path": "/writing/what-do-the-wealthy/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Systems thinking",
+        "Network effects",
+        "Compounding advantage",
+        "Structural inequality"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-1",
+      "orderWithinArc": 1,
+      "description": "A systems essay on how gravity, capital, and status compound through feedback loops, turning small advantages into durable concentration.",
+      "introductoryParagraph": "If you want to understand systems—economic, social, cultural—you eventually have to get a little metaphysical.",
+      "source": "writing/what-do-the-wealthy/index.html",
+      "sourceSHA256": "74871fe1d38bd4c76b0f95da42f058a802202fb9e9aafe0d388a48b77f725619",
+      "themes": [
+        "systems"
+      ],
+      "imageId": "hero-what-do-the-wealthy",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../baseball-bats/"
+      ]
+    },
+    {
+      "slug": "baseball-bats",
+      "title": "Baseball Bats and Dominance Hierarchies",
+      "url": "https://jaredgoldberg.ca/writing/baseball-bats/",
+      "path": "/writing/baseball-bats/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Dominance hierarchies",
+        "Power",
+        "Tools",
+        "Compounding advantage"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-1",
+      "orderWithinArc": 2,
+      "description": "A systems essay on how tools, strength, and hierarchy shape advantage, and why power compounds when environments reward force.",
+      "introductoryParagraph": "If you want to understand how power actually works, it helps to start with historians who refused to flatter humanity.",
+      "source": "writing/baseball-bats/index.html",
+      "sourceSHA256": "de8768c602910cebb7d7dc69b9786e5eb5e8f8e5a76756c4c42389348f4d0c1d",
+      "themes": [
+        "systems"
+      ],
+      "imageId": "hero-baseball-bats",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../what-do-the-wealthy/",
+        "../medium-is-the-message/"
+      ]
+    },
+    {
+      "slug": "medium-is-the-message",
+      "title": "Why the Medium Is the Message",
+      "url": "https://jaredgoldberg.ca/writing/medium-is-the-message/",
+      "path": "/writing/medium-is-the-message/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Media theory",
+        "Communication systems",
+        "Perception",
+        "Marshall McLuhan"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-1",
+      "orderWithinArc": 3,
+      "description": "A systems essay on media as environment: how channels shape perception, behavior, and power before any individual message arrives.",
+      "introductoryParagraph": "Epistemology is the branch of philosophy concerned with the nature, origin, and limits of knowledge.",
+      "source": "writing/medium-is-the-message/index.html",
+      "sourceSHA256": "ab0e35e4afaa9cf5e1711bd26ce7579b58ebe0bb76f8aa9e05a993c05ffc6034",
+      "themes": [
+        "media"
+      ],
+      "imageId": "hero-medium-is-the-message",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../baseball-bats/",
+        "../we-behave-like-ants/"
+      ]
+    },
+    {
+      "slug": "we-behave-like-ants",
+      "title": "We Behave Like Ants: Feedback Loops and Collective Failure",
+      "url": "https://jaredgoldberg.ca/writing/we-behave-like-ants/",
+      "path": "/writing/we-behave-like-ants/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Feedback loops",
+        "Collective behavior",
+        "Local incentives",
+        "Systems failure"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-1",
+      "orderWithinArc": 4,
+      "description": "A systems essay on feedback loops, local incentives, and collective failure, using ant behavior to show how systems can drift.",
+      "introductoryParagraph": "I've been wondering whether there's a structural parallel between human behavior under modern capitalism and a well-known ant control mechanism: the sugar-and-borax bait loop.",
+      "source": "writing/we-behave-like-ants/index.html",
+      "sourceSHA256": "57cd88828ad6692f4e2e83d529234a96e817d5dc28ab57281594408c78329448",
+      "themes": [
+        "systems"
+      ],
+      "imageId": "hero-we-behave-like-ants",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../medium-is-the-message/",
+        "../what-does-it-all-mean/"
+      ]
+    },
+    {
+      "slug": "what-does-it-all-mean",
+      "title": "What Does It All Mean?",
+      "url": "https://jaredgoldberg.ca/writing/what-does-it-all-mean/",
+      "path": "/writing/what-does-it-all-mean/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Systems thinking",
+        "Structural advantage",
+        "Incentives",
+        "Feedback loops"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-1",
+      "orderWithinArc": 5,
+      "description": "A systems essay connecting compounding, incentives, media, and feedback loops into a clearer theory of structural advantage.",
+      "introductoryParagraph": "\"Men believe themselves to be free because they are conscious of their actions and ignorant of the causes by which they are determined.\" — Spinoza",
+      "source": "writing/what-does-it-all-mean/index.html",
+      "sourceSHA256": "85cb1e06c3187cb09e44ea25dc0286d58b76502a5b74dddf4d897e0d6dea711c",
+      "themes": [
+        "systems"
+      ],
+      "imageId": "hero-what-does-it-all-mean",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../we-behave-like-ants/",
+        "../if-luck-is-structural/"
+      ]
+    },
+    {
+      "slug": "if-luck-is-structural",
+      "title": "If Luck Is Structural, What Do We Teach Our Kids?",
+      "url": "https://jaredgoldberg.ca/writing/if-luck-is-structural/",
+      "path": "/writing/if-luck-is-structural/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Structural luck",
+        "Education",
+        "Systems literacy",
+        "Children"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-2",
+      "orderWithinArc": 1,
+      "description": "A systems essay on structural luck, education, and what children need to understand before they enter compounding systems.",
+      "introductoryParagraph": "In chapter one we walked through the machinery.",
+      "source": "writing/if-luck-is-structural/index.html",
+      "sourceSHA256": "8b7755b8a17739898a80620782c4b28c191a293b4bb0fdee0919bd614d7c9389",
+      "themes": [
+        "education"
+      ],
+      "imageId": "hero-if-luck-is-structural",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed-01D",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../what-does-it-all-mean/",
+        "../civic-design-failure/"
+      ]
+    },
+    {
+      "slug": "civic-design-failure",
+      "title": "Civic Design Failure: Why We Teach Money Too Late",
+      "url": "https://jaredgoldberg.ca/writing/civic-design-failure/",
+      "path": "/writing/civic-design-failure/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Financial education",
+        "Civic infrastructure",
+        "Systems literacy",
+        "Money"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-2",
+      "orderWithinArc": 2,
+      "description": "A systems essay on financial education as civic infrastructure, and why teaching money late compounds avoidable disadvantage.",
+      "introductoryParagraph": "For the past few essays, we've been mapping structure.",
+      "source": "writing/civic-design-failure/index.html",
+      "sourceSHA256": "ca93bfab4452023f9265e00f5f09c99a8b80b4ee75dc333ae00e7726577aebf0",
+      "themes": [
+        "education",
+        "civic"
+      ],
+      "imageId": "hero-civic-design-failure",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../if-luck-is-structural/",
+        "../compounding-bad-luck/"
+      ]
+    },
+    {
+      "slug": "compounding-bad-luck",
+      "title": "Compounding Bad Luck Is Expensive for You Too",
+      "url": "https://jaredgoldberg.ca/writing/compounding-bad-luck/",
+      "path": "/writing/compounding-bad-luck/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Precarity",
+        "Public cost",
+        "Risk",
+        "Civic systems"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-2",
+      "orderWithinArc": 3,
+      "description": "A systems essay on how personal precarity becomes public cost when unstable systems compound risk across communities.",
+      "introductoryParagraph": "In 2006, Malcolm Gladwell told the story of Murray Barr.",
+      "source": "writing/compounding-bad-luck/index.html",
+      "sourceSHA256": "b34839c491aadbb8290b0868211e4676c5859d1a36a5b8783ab4b163842aa35c",
+      "themes": [
+        "systems",
+        "civic"
+      ],
+      "imageId": "hero-compounding-bad-luck",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../civic-design-failure/",
+        "../real-systems-incentives/"
+      ]
+    },
+    {
+      "slug": "real-systems-incentives",
+      "title": "What Real Systems Taught Me About Incentives",
+      "url": "https://jaredgoldberg.ca/writing/real-systems-incentives/",
+      "path": "/writing/real-systems-incentives/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Incentives",
+        "Institutions",
+        "Operating systems",
+        "System design"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-2",
+      "orderWithinArc": 4,
+      "description": "A systems essay on incentives, institutions, and what real operating environments reveal about behavior and design.",
+      "introductoryParagraph": "Retail is a great laboratory for studying incentives.",
+      "source": "writing/real-systems-incentives/index.html",
+      "sourceSHA256": "cc8ed93780845606349b21354cc685a286913819d9a1faabdb73ea7ce8d0fb21",
+      "themes": [
+        "systems",
+        "media"
+      ],
+      "imageId": "hero-real-systems-incentives",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../compounding-bad-luck/",
+        "../building-infrastructure/"
+      ]
+    },
+    {
+      "slug": "building-infrastructure",
+      "title": "This Summer, We're Building Infrastructure",
+      "url": "https://jaredgoldberg.ca/writing/building-infrastructure/",
+      "path": "/writing/building-infrastructure/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Financial literacy",
+        "Civic infrastructure",
+        "The Money Club",
+        "Participatory learning"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-2",
+      "orderWithinArc": 5,
+      "description": "A systems essay on turning financial literacy into civic infrastructure through The Money Club and participatory learning.",
+      "introductoryParagraph": "Most people sign their first financial contract before they understand what a contract does.",
+      "source": "writing/building-infrastructure/index.html",
+      "sourceSHA256": "2bbaacf2ef7dcee5886242a96b2aa1549b62ff58143846de6755757e8542dd8d",
+      "themes": [
+        "education",
+        "civic"
+      ],
+      "imageId": "hero-building-infrastructure",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../real-systems-incentives/",
+        "../the-misaligned-compass/"
+      ]
+    },
+    {
+      "slug": "the-misaligned-compass",
+      "title": "The Misaligned Compass",
+      "url": "https://jaredgoldberg.ca/writing/the-misaligned-compass/",
+      "path": "/writing/the-misaligned-compass/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Attention",
+        "Judgment",
+        "Valuation",
+        "Emotional signals"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-3",
+      "orderWithinArc": 1,
+      "description": "A systems essay on attention, valuation, and how emotional signals can misdirect judgment inside complex environments.",
+      "introductoryParagraph": "\"Emotion is highly underrated… Cognition attempts to make sense of the world: emotion assigns value.\" — Don Norman, The Design of Everyday Things",
+      "source": "writing/the-misaligned-compass/index.html",
+      "sourceSHA256": "14c44f71171e7dc1d7c3a28a3d477c94a8cb2ac2670c7a2314b4235cde23e372",
+      "themes": [
+        "media"
+      ],
+      "imageId": "hero-the-misaligned-compass",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../building-infrastructure/",
+        "../debt-slavery-treasury/"
+      ]
+    },
+    {
+      "slug": "debt-slavery-treasury",
+      "title": "Debt, Slavery, and the Treasury",
+      "url": "https://jaredgoldberg.ca/writing/debt-slavery-treasury/",
+      "path": "/writing/debt-slavery-treasury/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Debt",
+        "State power",
+        "Money",
+        "Obligation"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-3",
+      "orderWithinArc": 2,
+      "description": "A systems essay on debt, state power, money, and obligation, tracing how economic systems bind people before choice appears.",
+      "introductoryParagraph": "Before markets, there was a machine.",
+      "source": "writing/debt-slavery-treasury/index.html",
+      "sourceSHA256": "6e4bd9eac4eb72b4581a3ee67635a7621328b318f7601ce260c13ba7e2d77bad",
+      "themes": [
+        "civic"
+      ],
+      "imageId": "hero-debt-slavery-treasury",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../the-misaligned-compass/",
+        "../why-roman-law-still-runs-the-world/"
+      ]
+    },
+    {
+      "slug": "why-roman-law-still-runs-the-world",
+      "title": "Why Roman Law Still Runs the World",
+      "url": "https://jaredgoldberg.ca/writing/why-roman-law-still-runs-the-world/",
+      "path": "/writing/why-roman-law-still-runs-the-world/",
+      "datePublished": "2026-04-27",
+      "dateModified": "2026-04-27",
+      "originalCategory": null,
+      "originalTopics": [
+        "Roman law",
+        "Contracts",
+        "Property",
+        "Obligation architecture"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-3",
+      "orderWithinArc": 3,
+      "description": "A systems essay on Roman law, contracts, property, and obligation architecture, showing how old legal structures still shape modern life.",
+      "introductoryParagraph": "Even before you understood the terms, you already signed the contract.",
+      "source": "writing/why-roman-law-still-runs-the-world/index.html",
+      "sourceSHA256": "c0e660a7d1ac0f78ebc489f51e78502038ce77c547196cef5af999b9ddce4968",
+      "themes": [
+        "civic"
+      ],
+      "imageId": "hero-why-roman-law-still-runs-the-world",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../debt-slavery-treasury/",
+        "../ai-is-not-about-us/"
+      ]
+    },
+    {
+      "slug": "ai-is-not-about-us",
+      "title": "AI: This Isn’t About Us",
+      "url": "https://jaredgoldberg.ca/writing/ai-is-not-about-us/",
+      "path": "/writing/ai-is-not-about-us/",
+      "datePublished": "2026-05-02",
+      "dateModified": "2026-05-02",
+      "originalCategory": null,
+      "originalTopics": [
+        "Artificial intelligence",
+        "Education",
+        "Systems literacy",
+        "Future of learning",
+        "Adaptive systems"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 1,
+      "description": "AI is not a break from history. It is the next adaptive layer in a long system of signals, tools, networks, and uneven distribution.",
+      "introductoryParagraph": "AI feels like a break.",
+      "source": "writing/ai-is-not-about-us/index.html",
+      "sourceSHA256": "1daae3eeff5d20471a2cbbd46a502b7dcaed2964105d2316fe667004700ffec9",
+      "themes": [
+        "technology"
+      ],
+      "imageId": "hero-ai-is-not-about-us",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../why-roman-law-still-runs-the-world/",
+        "../schools-built-for-a-different-economy/"
+      ]
+    },
+    {
+      "slug": "schools-built-for-a-different-economy",
+      "title": "Schools Were Built for a Different Economy",
+      "url": "https://jaredgoldberg.ca/writing/schools-built-for-a-different-economy/",
+      "path": "/writing/schools-built-for-a-different-economy/",
+      "datePublished": "2026-05-09",
+      "dateModified": "2026-05-09",
+      "originalCategory": null,
+      "originalTopics": [
+        "Education",
+        "Artificial intelligence",
+        "Institutional design",
+        "Systems literacy",
+        "Future of learning"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 2,
+      "description": "Schools were built for scarce information and stable careers. AI changes the learning environment, making judgment—not content delivery—the real task.",
+      "introductoryParagraph": "Schools are not failing. They are succeeding at a job that no longer exists.",
+      "source": "writing/schools-built-for-a-different-economy/index.html",
+      "sourceSHA256": "96a05921bcc99e3daa3654c1d7237832ea107ae44f2860b8dd03f6ccd5f71a74",
+      "themes": [
+        "education",
+        "technology"
+      ],
+      "imageId": "hero-schools-built-for-a-different-economy",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../ai-is-not-about-us/",
+        "../learning-labs-what-education-becomes-after-ai/"
+      ]
+    },
+    {
+      "slug": "learning-labs-what-education-becomes-after-ai",
+      "title": "Learning Labs: What Education Becomes After AI",
+      "url": "https://jaredgoldberg.ca/writing/learning-labs-what-education-becomes-after-ai/",
+      "path": "/writing/learning-labs-what-education-becomes-after-ai/",
+      "datePublished": "2026-05-16",
+      "dateModified": "2026-05-16",
+      "originalCategory": null,
+      "originalTopics": [
+        "Education",
+        "Artificial intelligence",
+        "Learning environments",
+        "Systems literacy",
+        "Judgment"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 3,
+      "description": "Learning labs replace delayed application with feedback loops where students build, test, reflect, and develop judgment in an AI-shaped environment.",
+      "introductoryParagraph": "Most students experience the same strange moment eventually.",
+      "source": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+      "sourceSHA256": "cc34ab71137bf3378e581ed2bf0563b14b294794850e46b872b859092f842c55",
+      "themes": [
+        "education",
+        "technology"
+      ],
+      "imageId": "hero-learning-labs-what-education-becomes-after-ai",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../schools-built-for-a-different-economy/",
+        "../what-systems-literacy-looks-like-at-10/"
+      ]
+    },
+    {
+      "slug": "what-systems-literacy-looks-like-at-10",
+      "title": "What Systems Literacy Looks Like at 10",
+      "url": "https://jaredgoldberg.ca/writing/what-systems-literacy-looks-like-at-10/",
+      "path": "/writing/what-systems-literacy-looks-like-at-10/",
+      "datePublished": "2026-05-23",
+      "dateModified": "2026-05-23",
+      "originalCategory": null,
+      "originalTopics": [
+        "Systems literacy",
+        "Education",
+        "Artificial intelligence",
+        "Financial literacy",
+        "Learning environments"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 4,
+      "description": "Systems literacy at ten means giving children language for inputs, tradeoffs, feedback, incentives, and audience before adult systems get expensive.",
+      "introductoryParagraph": "Systems literacy does not mean teaching children abstract theory.",
+      "source": "writing/what-systems-literacy-looks-like-at-10/index.html",
+      "sourceSHA256": "971e6676ea298b58a0b0c27173c8d913f466e3aad4f5a6caed5ef30e48d86131",
+      "themes": [
+        "education"
+      ],
+      "imageId": "hero-what-systems-literacy-looks-like-at-10",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../learning-labs-what-education-becomes-after-ai/",
+        "../why-ai-belongs-inside-financial-literacy/"
+      ]
+    },
+    {
+      "slug": "why-ai-belongs-inside-financial-literacy",
+      "title": "Why AI Belongs Inside Financial Literacy",
+      "url": "https://jaredgoldberg.ca/writing/why-ai-belongs-inside-financial-literacy/",
+      "path": "/writing/why-ai-belongs-inside-financial-literacy/",
+      "datePublished": "2026-05-30",
+      "dateModified": "2026-05-30",
+      "originalCategory": null,
+      "originalTopics": [
+        "Artificial intelligence",
+        "Financial literacy",
+        "Systems literacy",
+        "Education",
+        "Judgment"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 5,
+      "description": "AI belongs inside financial literacy because it can make pricing, tradeoffs, debt, and judgment visible before financial consequences arrive.",
+      "introductoryParagraph": "AI should not be taught as a novelty subject.",
+      "source": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+      "sourceSHA256": "2feb2dd184a7e6f2ab78b4446a1b7ed7d02c41e0ddf8f6528578ba075b3ff169",
+      "themes": [
+        "media",
+        "education",
+        "technology"
+      ],
+      "imageId": "hero-why-ai-belongs-inside-financial-literacy",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../what-systems-literacy-looks-like-at-10/",
+        "../run-the-loop-early/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "run-the-loop-early",
+      "title": "Run the Loop Early",
+      "url": "https://jaredgoldberg.ca/writing/run-the-loop-early/",
+      "path": "/writing/run-the-loop-early/",
+      "datePublished": "2026-06-06",
+      "dateModified": "2026-06-06",
+      "originalCategory": null,
+      "originalTopics": [
+        "Feedback loops",
+        "Systems literacy",
+        "Education",
+        "Maker markets",
+        "Experiential learning"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 6,
+      "description": "Children need to practice real feedback loops early, while the stakes are small, so they can learn to read signals, adjust, and adapt under constraint.",
+      "introductoryParagraph": "Why kids need to practice systems before systems get expensive",
+      "source": "writing/run-the-loop-early/index.html",
+      "sourceSHA256": "59f4fe6106280702aa59bb738b879439ecfe8b94f1b35ca817fe29ba1ab2f34a",
+      "themes": [
+        "systems",
+        "education"
+      ],
+      "imageId": "hero-run-the-loop-early",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../why-ai-belongs-inside-financial-literacy/",
+        "../the-maker-market-is-not-a-presentation/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "the-maker-market-is-not-a-presentation",
+      "title": "The Maker Market Is Not a Presentation",
+      "url": "https://jaredgoldberg.ca/writing/the-maker-market-is-not-a-presentation/",
+      "path": "/writing/the-maker-market-is-not-a-presentation/",
+      "datePublished": "2026-06-13",
+      "dateModified": "2026-06-13",
+      "originalCategory": null,
+      "originalTopics": [
+        "Maker markets",
+        "Design thinking",
+        "Virtual currency",
+        "Experiential learning",
+        "Educational platforms"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 7,
+      "description": "The Maker Market uses virtual currency and forced allocation to test student design hypotheses, turning choice, pricing, and feedback into learning data.",
+      "introductoryParagraph": "For several weeks before the market opens, students have been working through a specific sequence.",
+      "source": "writing/the-maker-market-is-not-a-presentation/index.html",
+      "sourceSHA256": "ed9d6b1f4c82c11c5df7ac9cf86b70bc2d378b9c2570018d70b3415a82f7846d",
+      "themes": [
+        "education"
+      ],
+      "imageId": "hero-the-maker-market-is-not-a-presentation",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../run-the-loop-early/",
+        "../the-money-club-as-a-deployable-education-system/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "maiden-voyage",
+      "title": "The Money Club: Maiden Voyage",
+      "url": "https://jaredgoldberg.ca/projects/the-money-club/maiden-voyage/",
+      "path": "/projects/the-money-club/maiden-voyage/",
+      "datePublished": "2026-09-22",
+      "dateModified": "2026-09-22",
+      "originalCategory": null,
+      "originalTopics": [
+        "Financial literacy",
+        "Design thinking",
+        "Artificial intelligence",
+        "Product development",
+        "The Money Club"
+      ],
+      "originalSeries": {
+        "@type": "WebPage",
+        "name": "The Money Club",
+        "url": "https://jaredgoldberg.ca/projects/the-money-club/"
+      },
+      "arcId": "arc-4",
+      "orderWithinArc": 8,
+      "description": "The first Money Club pilot put financial literacy, design thinking, AI, and public speaking inside a real product-development cycle ending at the Maker Market.",
+      "introductoryParagraph": "We built The Money Club to answer one question:",
+      "source": "projects/the-money-club/maiden-voyage/index.html",
+      "sourceSHA256": "88210f7c96006546fe4a19c910e17f04b3053f74900b5ebcf1408d19f1a0ab6e",
+      "themes": [
+        "systems",
+        "education"
+      ],
+      "imageId": "hero-maiden-voyage",
+      "placementStatus": "proposed",
+      "editorialCategory": "Education in practice",
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../",
+        "../../capital-works/"
+      ]
+    },
+    {
+      "slug": "the-money-club-as-a-deployable-education-system",
+      "title": "The Money Club as a Deployable Education System",
+      "url": "https://jaredgoldberg.ca/writing/the-money-club-as-a-deployable-education-system/",
+      "path": "/writing/the-money-club-as-a-deployable-education-system/",
+      "datePublished": "2026-06-20",
+      "dateModified": "2026-06-25",
+      "originalCategory": null,
+      "originalTopics": [
+        "The Money Club",
+        "Education platforms",
+        "Financial literacy",
+        "Civic infrastructure",
+        "Youth programs",
+        "Systems design"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-5",
+      "orderWithinArc": 1,
+      "description": "The Money Club becomes deployable infrastructure when its curriculum, mentor workflows, and feedback loops can run without the founder in the room.",
+      "introductoryParagraph": "Several months ago, this series introduced The Money Club as a simple premise: children should not meet money, systems, incentives, and consequence for the first time as adults.",
+      "source": "writing/the-money-club-as-a-deployable-education-system/index.html",
+      "sourceSHA256": "6ecbbc7fe832979d850c4c1747119cb481519ba145d5aaca2adfb5c1c05db117",
+      "themes": [
+        "education",
+        "civic"
+      ],
+      "imageId": "hero-the-money-club-as-a-deployable-education-system",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../the-maker-market-is-not-a-presentation/",
+        "../from-friction-to-first-test/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "from-friction-to-first-test",
+      "title": "From Friction to First Test",
+      "url": "https://jaredgoldberg.ca/writing/from-friction-to-first-test/",
+      "path": "/writing/from-friction-to-first-test/",
+      "datePublished": "2026-06-27",
+      "dateModified": "2026-07-07",
+      "originalCategory": null,
+      "originalTopics": [
+        "The Money Club",
+        "Financial literacy",
+        "Youth entrepreneurship",
+        "Demand testing",
+        "Systems literacy",
+        "Experiential learning"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-5",
+      "orderWithinArc": 2,
+      "description": "The Money Club operating loop moves students from money to household friction to demand, supply, offers, and a small test of a real venture.",
+      "introductoryParagraph": "Everybody knows the lemonade stand.",
+      "source": "writing/from-friction-to-first-test/index.html",
+      "sourceSHA256": "21eb10d0bb3864f79fa90c3e014b61d3874a607caacffeaf18c9176a9a215dc8",
+      "themes": [
+        "education"
+      ],
+      "imageId": "hero-from-friction-to-first-test",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../the-money-club-as-a-deployable-education-system/",
+        "../shopify-for-youth-programs/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "shopify-for-youth-programs",
+      "title": "Shopify for Youth Programs",
+      "url": "https://jaredgoldberg.ca/writing/shopify-for-youth-programs/",
+      "path": "/writing/shopify-for-youth-programs/",
+      "datePublished": "2026-07-04",
+      "dateModified": "2026-07-21",
+      "originalCategory": null,
+      "originalTopics": [
+        "Youth programs",
+        "Education platforms",
+        "The Money Club",
+        "Civic infrastructure",
+        "Systems design",
+        "Experiential learning"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-5",
+      "orderWithinArc": 3,
+      "description": "A platform for youth programs should centralize repeatable complexity so local operators can preserve judgment, trust, and context at the edge.",
+      "introductoryParagraph": "The goal is not to publish lessons. The goal is to make the loop easier to run.",
+      "source": "writing/shopify-for-youth-programs/index.html",
+      "sourceSHA256": "1591dee16ba897c3967baccfa7d7ef30d7b238e6155529655ff924a5e008ca61",
+      "themes": [
+        "education",
+        "technology",
+        "civic"
+      ],
+      "imageId": "hero-shopify-for-youth-programs",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../from-friction-to-first-test/",
+        "../closed-loops-why-communities-leak-value/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "closed-loops-why-communities-leak-value",
+      "title": "Closed Loops: Why Communities Leak Value",
+      "url": "https://jaredgoldberg.ca/writing/closed-loops-why-communities-leak-value/",
+      "path": "/writing/closed-loops-why-communities-leak-value/",
+      "datePublished": "2026-07-11",
+      "dateModified": "2026-07-28",
+      "originalCategory": null,
+      "originalTopics": [
+        "Local economies",
+        "Value leakage",
+        "Community ownership",
+        "Economic systems",
+        "Financial literacy",
+        "Civic infrastructure"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-5",
+      "orderWithinArc": 4,
+      "description": "Closed loops explain why local transactions often strengthen external ownership, data, purchasing power, and decision rights instead of community capacity.",
+      "introductoryParagraph": "Essay 24 in Arc V: Education as an Operating System.",
+      "source": "writing/closed-loops-why-communities-leak-value/index.html",
+      "sourceSHA256": "d5a04ef2b5ffe1da8a21b65acc0918ec3486c512d44c6cce295d28d3864e654e",
+      "themes": [
+        "systems",
+        "civic"
+      ],
+      "imageId": "hero-closed-loops-why-communities-leak-value",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../shopify-for-youth-programs/",
+        "../the-future-of-work-is-a-design-problem/",
+        "../../projects/the-money-club/"
+      ]
+    },
+    {
+      "slug": "the-future-of-work-is-a-design-problem",
+      "title": "The Future of Work Is a Design Problem",
+      "url": "https://jaredgoldberg.ca/writing/the-future-of-work-is-a-design-problem/",
+      "path": "/writing/the-future-of-work-is-a-design-problem/",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-08-22",
+      "originalCategory": null,
+      "originalTopics": [
+        "Future of work",
+        "Disability inclusion",
+        "Systems design",
+        "Workplace design",
+        "Civic infrastructure",
+        "Capability Works"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-5",
+      "orderWithinArc": 5,
+      "description": "Many people are not outside the economy because they lack value. They are outside because work is badly wired.",
+      "introductoryParagraph": "Many people are not outside the economy because they lack value. They are outside because work is badly wired.",
+      "source": "writing/the-future-of-work-is-a-design-problem/index.html",
+      "sourceSHA256": "1c0d612f40f2ad8c3933e2370589656b2d803246cdde2c2f7c7151ff68cc375f",
+      "themes": [
+        "work"
+      ],
+      "imageId": "hero-the-future-of-work-is-a-design-problem",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Original category not explicitly recorded; do not substitute proposed themes.",
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../closed-loops-why-communities-leak-value/",
+        "../dignity-is-a-systems-output/",
+        "../../projects/capital-works/"
+      ]
+    },
+    {
+      "slug": "dignity-is-a-systems-output",
+      "title": "The Conditions of Dignity Are a Systems Output",
+      "url": "https://jaredgoldberg.ca/writing/dignity-is-a-systems-output/",
+      "path": "/writing/dignity-is-a-systems-output/",
+      "datePublished": "2026-09-14",
+      "dateModified": "2026-09-14",
+      "originalCategory": "Arc V: Education as an Operating System",
+      "originalTopics": [
+        "Human dignity",
+        "Disability employment",
+        "Employment systems",
+        "Transportation access",
+        "ODSP",
+        "Civic infrastructure",
+        "Capability Works",
+        "Systems design"
+      ],
+      "originalSeries": {
+        "@type": "CreativeWorkSeries",
+        "name": "The Complete Field Guide to How Systems Actually Work"
+      },
+      "arcId": "arc-5",
+      "orderWithinArc": 6,
+      "description": "Dignity is inherent; whether it is respected is a systems output. Essay 26 follows Capability Works from inclusive employment to civic infrastructure.",
+      "introductoryParagraph": "From inclusive employment to civic infrastructure: how dignity is respected, or blocked, by the systems around a life.",
+      "source": "writing/dignity-is-a-systems-output/index.html",
+      "sourceSHA256": "d547977d7a485293e9e618fd0a0acf2758182f88bfe8abdfc526d3eba3ad77c9",
+      "themes": [
+        "civic",
+        "work"
+      ],
+      "imageId": "hero-dignity-is-a-systems-output",
+      "placementStatus": "original",
+      "editorialCategory": null,
+      "migrationReadiness": {
+        "template": "passed",
+        "completeSource": true,
+        "hasContinuation": true,
+        "dateAvailable": true
+      },
+      "decisions": [
+        "Illustration title-matched to the user-confirmed Hero-Image-Collection."
+      ],
+      "continuationLinks": [
+        "../the-future-of-work-is-a-design-problem/",
+        "../../projects/capital-works/"
+      ]
+    }
+  ]
+}

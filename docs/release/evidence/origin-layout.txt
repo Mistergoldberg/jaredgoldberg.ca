@@ -1,0 +1,6 @@
+Read-only SSH audit, 2026-12-06
+Document root: /var/www/jaredgoldberg.ca/public_html (physical directory)
+Existing backup: /var/www/jaredgoldberg.ca/backups/20260929T013008Z-91fbd8b/
+Files (full-depth listing): index.html 17906 bytes; about/index.html 14485 bytes; assets/css/components.css 16767 bytes; MANIFEST.sha256 252 bytes
+/var/backups/*jared*: no matches
+certbot.timer: enabled

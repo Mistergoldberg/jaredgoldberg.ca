@@ -1,0 +1,11 @@
+{
+  "status": "proposed editorial browsing groups; not original categories",
+  "themes": [
+    {"id":"systems","label":"Systems & incentives","evidence":"Recurring source topics: systems thinking, feedback loops, incentives, compounding and networks.","slugs":["what-do-the-wealthy","baseball-bats","we-behave-like-ants","what-does-it-all-mean","compounding-bad-luck","real-systems-incentives","run-the-loop-early","closed-loops-why-communities-leak-value"]},
+    {"id":"media","label":"Media & perception","evidence":"Source topics and passages on media environments, attention, judgment and valuation.","slugs":["medium-is-the-message","the-misaligned-compass","real-systems-incentives","why-ai-belongs-inside-financial-literacy"]},
+    {"id":"education","label":"Education & learning","evidence":"The Civic Response and later education arcs, including financial and systems literacy.","slugs":["if-luck-is-structural","civic-design-failure","building-infrastructure","schools-built-for-a-different-economy","learning-labs-what-education-becomes-after-ai","what-systems-literacy-looks-like-at-10","why-ai-belongs-inside-financial-literacy","run-the-loop-early","the-maker-market-is-not-a-presentation","the-money-club-as-a-deployable-education-system","from-friction-to-first-test","shopify-for-youth-programs"]},
+    {"id":"technology","label":"Technology & AI","evidence":"Explicit AI, adaptive systems and educational platform topics in the original sources.","slugs":["ai-is-not-about-us","schools-built-for-a-different-economy","learning-labs-what-education-becomes-after-ai","why-ai-belongs-inside-financial-literacy","shopify-for-youth-programs"]},
+    {"id":"civic","label":"Civic life & institutions","evidence":"Original essays on law, obligation, public costs, civic infrastructure and community economies.","slugs":["civic-design-failure","compounding-bad-luck","building-infrastructure","debt-slavery-treasury","why-roman-law-still-runs-the-world","the-money-club-as-a-deployable-education-system","shopify-for-youth-programs","closed-loops-why-communities-leak-value","dignity-is-a-systems-output"]},
+    {"id":"work","label":"Work & dignity","evidence":"Explicit workplace design, employment, disability inclusion and dignity topics.","slugs":["the-future-of-work-is-a-design-problem","dignity-is-a-systems-output"]}
+  ]
+}

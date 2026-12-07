@@ -1,0 +1,136 @@
+{
+  "tool": "axe-core 4.14.1",
+  "scope": "Automated WCAG A/AA checks; manual screen-reader and physical-device checks outstanding.",
+  "results": [
+    {
+      "path": "/",
+      "width": 390,
+      "violations": [],
+      "passes": 17,
+      "incomplete": []
+    },
+    {
+      "path": "/writing/",
+      "width": 390,
+      "violations": [],
+      "passes": 24,
+      "incomplete": []
+    },
+    {
+      "path": "/writing/if-luck-is-structural/",
+      "width": 390,
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "path": "/about/",
+      "width": 390,
+      "violations": [],
+      "passes": 20,
+      "incomplete": []
+    },
+    {
+      "path": "/contact/",
+      "width": 390,
+      "violations": [],
+      "passes": 15,
+      "incomplete": []
+    },
+    {
+      "path": "/work/loblaw.html",
+      "width": 390,
+      "violations": [],
+      "passes": 21,
+      "incomplete": []
+    },
+    {
+      "path": "/photography/",
+      "width": 390,
+      "violations": [
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "nodes": [
+            {
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        }
+      ],
+      "passes": 21,
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "violations": [],
+      "passes": 17,
+      "incomplete": []
+    },
+    {
+      "path": "/writing/",
+      "width": 1440,
+      "violations": [],
+      "passes": 24,
+      "incomplete": []
+    },
+    {
+      "path": "/writing/if-luck-is-structural/",
+      "width": 1440,
+      "violations": [],
+      "passes": 19,
+      "incomplete": []
+    },
+    {
+      "path": "/about/",
+      "width": 1440,
+      "violations": [],
+      "passes": 20,
+      "incomplete": []
+    },
+    {
+      "path": "/contact/",
+      "width": 1440,
+      "violations": [],
+      "passes": 15,
+      "incomplete": []
+    },
+    {
+      "path": "/work/loblaw.html",
+      "width": 1440,
+      "violations": [],
+      "passes": 21,
+      "incomplete": []
+    },
+    {
+      "path": "/photography/",
+      "width": 1440,
+      "violations": [
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "nodes": [
+            {
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        }
+      ],
+      "passes": 21,
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}

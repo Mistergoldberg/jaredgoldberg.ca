@@ -1,0 +1,3815 @@
+{
+  "phase": "after",
+  "origin": "http://127.0.0.1:4173",
+  "scope": "17 slides at six desktop width/density combinations plus portrait/landscape mobile; reduced motion stabilizes image selection for inspection.",
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 42072
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-1920.avif",
+        "renderedWidth": 273.59375,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 158245
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 158245
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 605923
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 605923
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 218247
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 218247
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 138278
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 138278
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 362788
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 362788
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 64606
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 64606
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 99939
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 99939
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 88518
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 88518
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 62526
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 62526
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 232177
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 232177
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 251084
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 251084
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 90990
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 90990
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 101758
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 101758
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 254691
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 254691
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 100362
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 100362
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 77917
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-1920.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 77917
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 42072
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 273.59375,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 1440,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 900,
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "sizes": "1600px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 42072
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-1920.avif",
+        "renderedWidth": 288,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 158245
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 158245
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 605923
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 605923
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 218247
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 218247
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 138278
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 138278
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 362788
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 362788
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 64606
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 64606
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 99939
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 99939
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 88518
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 88518
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 62526
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 62526
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 232177
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 232177
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 251084
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 251084
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 90990
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 90990
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 101758
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 101758
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 254691
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 254691
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 100362
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 100362
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 77917
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-1920.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 77917
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-1920.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 42072
+      },
+      "dpr": 1
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 288,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "dpr": 2
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 1920,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1080,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080,
+        "sizes": "1920px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 288,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "dpr": 1
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 288,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 287721
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 968607
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 324764
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 267781
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 501324
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 139002
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 197527
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 180429
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 140156
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 376813
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 404983
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 187638
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200872
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 391448
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 200489
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "dpr": 2
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-2560.avif",
+        "renderedWidth": 2560,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 157963
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-2560.avif",
+        "renderedWidth": 352,
+        "renderedHeight": 1440,
+        "naturalWidth": 2560,
+        "naturalHeight": 1440,
+        "sizes": "2560px",
+        "encodedWidth": 2560,
+        "encodedHeight": 1440,
+        "bytes": 97548
+      },
+      "dpr": 2
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/portrait/image-1-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 131400
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-2-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 258948
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/portrait/image-2-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 258948
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-3-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 202505
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/portrait/image-3-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 202505
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-4-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 310402
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/portrait/image-4-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 310402
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-5-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 172640
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/portrait/image-5-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 172640
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-6-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 153727
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/portrait/image-6-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 153727
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-7-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 242096
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/portrait/image-7-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 242096
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-8-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 302245
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/portrait/image-8-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 302245
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-9-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 201152
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/portrait/image-9-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 201152
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-10-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 426560
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/portrait/image-10-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 426560
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-11-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 126787
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/portrait/image-11-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 126787
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-12-1600.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 585,
+        "sizes": "390px",
+        "encodedWidth": 1600,
+        "encodedHeight": 2400,
+        "bytes": 237999
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/portrait/image-12-2160.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 562,
+        "naturalHeight": 844,
+        "sizes": "563px",
+        "encodedWidth": 2160,
+        "encodedHeight": 3240,
+        "bytes": 477984
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-13-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 96428
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/portrait/image-13-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 96428
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-14-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 147519
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/portrait/image-14-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 147519
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-15-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 100290
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/portrait/image-15-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 100290
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-16-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 92557
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/portrait/image-16-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 92557
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-17-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 150458
+      },
+      "dpr": 3
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/portrait/image-17-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 844,
+        "naturalWidth": 475,
+        "naturalHeight": 844,
+        "sizes": "475px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 150458
+      },
+      "preview": {
+        "source": "/photography/dist/portrait/image-1-1440.avif",
+        "renderedWidth": 390,
+        "renderedHeight": 64,
+        "naturalWidth": 390,
+        "naturalHeight": 693,
+        "sizes": "390px",
+        "encodedWidth": 1440,
+        "encodedHeight": 2560,
+        "bytes": 131400
+      },
+      "dpr": 3
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-1",
+      "active": {
+        "source": "/photography/dist/landscape/image-1-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 42072
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-2-1920.avif",
+        "renderedWidth": 211,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 158245
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-2",
+      "active": {
+        "source": "/photography/dist/landscape/image-2-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 158245
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-3-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 605923
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-3",
+      "active": {
+        "source": "/photography/dist/landscape/image-3-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 605923
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-4-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 218247
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-4",
+      "active": {
+        "source": "/photography/dist/landscape/image-4-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 218247
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-5-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 138278
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-5",
+      "active": {
+        "source": "/photography/dist/landscape/image-5-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 138278
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-6-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 362788
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-6",
+      "active": {
+        "source": "/photography/dist/landscape/image-6-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 362788
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-7-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 64606
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-7",
+      "active": {
+        "source": "/photography/dist/landscape/image-7-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 64606
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-8-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 99939
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-8",
+      "active": {
+        "source": "/photography/dist/landscape/image-8-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 99939
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-9-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 88518
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-9",
+      "active": {
+        "source": "/photography/dist/landscape/image-9-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 88518
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-10-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 62526
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-10",
+      "active": {
+        "source": "/photography/dist/landscape/image-10-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 62526
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-11-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 232177
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-11",
+      "active": {
+        "source": "/photography/dist/landscape/image-11-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 232177
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-12-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 251084
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-12",
+      "active": {
+        "source": "/photography/dist/landscape/image-12-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 251084
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-13-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 90990
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-13",
+      "active": {
+        "source": "/photography/dist/landscape/image-13-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 90990
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-14-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 101758
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-14",
+      "active": {
+        "source": "/photography/dist/landscape/image-14-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 101758
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-15-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 254691
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-15",
+      "active": {
+        "source": "/photography/dist/landscape/image-15-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 254691
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-16-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 100362
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-16",
+      "active": {
+        "source": "/photography/dist/landscape/image-16-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 100362
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-17-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 77917
+      },
+      "dpr": 2
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "slide": "photo-17",
+      "active": {
+        "source": "/photography/dist/landscape/image-17-1920.avif",
+        "renderedWidth": 844,
+        "renderedHeight": 400,
+        "naturalWidth": 844,
+        "naturalHeight": 474,
+        "sizes": "844px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 77917
+      },
+      "preview": {
+        "source": "/photography/dist/landscape/image-1-1920.avif",
+        "renderedWidth": 256,
+        "renderedHeight": 400,
+        "naturalWidth": 712,
+        "naturalHeight": 400,
+        "sizes": "712px",
+        "encodedWidth": 1920,
+        "encodedHeight": 1080,
+        "bytes": 42072
+      },
+      "dpr": 2
+    }
+  ]
+}

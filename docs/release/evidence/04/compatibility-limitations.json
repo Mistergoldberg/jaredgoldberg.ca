@@ -1,0 +1,7 @@
+{
+  "firefox": "Failed to install browsers\nError: ERROR: Playwright does not support firefox on mac12-arm64\n",
+  "webkit": "Failed to install browsers\nError: ERROR: Playwright does not support webkit on mac12-arm64\n",
+  "physicalDevices": "Outstanding",
+  "manualScreenReaders": "Outstanding",
+  "SearchConsole": "No authenticated property/export available; existing setup guidance reviewed; no indexing/removal requests."
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-05",
+  "method": "Clean local Git clone with full history; no dependency install or external working collections needed for build and preservation tests.",
+  "commands": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "output": "\n> build\n> node scripts/build.mjs\n\nBuilt JG-REDESIGN-01 preview in dist/ (production sources unchanged).\n"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "output": "\n> test\n> node --test tests/preservation.test.mjs\n\n\u2714 frozen landing and all original published sources remain byte-identical (9.780541ms)\n\u2714 essay preserves exact body markup, metadata, IDs and continuation (1.873041ms)\n\u2714 project selection shares data and can render a curated subset (0.300333ms)\n\u2714 preview has indexing barriers and refuses a production build (29.904834ms)\n\u2714 gallery data/markup stays intact and recovered behavior matches original Git object (7.970417ms)\n\u2714 editorial inventory retains all 26 source titles, dates, URLs and published arc order (5.396875ms)\n\u2714 curated photography bundle is complete without the original working directory (26.5705ms)\n\u2714 image uncertainty and selected-project relationships remain explicit (1.141958ms)\n\u2714 figure component supports intrinsic dimensions and escaped captions/credits (0.151167ms)\n\u2139 tests 9\n\u2139 suites 0\n\u2139 pass 9\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 124.21625\n"
+    }
+  ],
+  "implementationCommit": "240d4a0edf5d61fa525e8c0c5aca9db8ba6880ac",
+  "browserTestCommit": "f228a7c8e7b89199fe675363f7464e576d897917",
+  "browser": {
+    "command": "PREVIEW_URL=http://127.0.0.1:4178 npm run test:browser",
+    "exitCode": 0,
+    "dependencyInstall": "npm ci --ignore-scripts --no-audit --no-fund",
+    "environment": "Node 24.12.0, installed Google Chrome, Playwright 1.63.0; isolated local preview",
+    "results": "docs/audit/browser-results-01b.json",
+    "screenshots": "docs/screenshots/phase-1b/",
+    "pageViewportChecks": 28,
+    "widths": [
+      320,
+      390,
+      768,
+      834,
+      1024,
+      1440,
+      1920
+    ],
+    "checks": [
+      "image and font loading",
+      "local links and fragments",
+      "shared text edges",
+      "unique IDs and single h1",
+      "200% text enlargement",
+      "keyboard skip links and disclosure controls",
+      "theme filtering",
+      "series deep links",
+      "archive without JavaScript",
+      "gallery menu and slide advance",
+      "legacy navigation",
+      "zero browser errors"
+    ],
+    "initialFailure": "Same-page series assertion ran before the asynchronous hashchange handler. Browser test now waits for the open disclosure and then verifies all five links. Full rerun passed."
+  },
+  "securityReview": {
+    "scanner": "Gitleaks 8.30.1, default rules, redacted output; official binary SHA-256 verified",
+    "historyCommand": "gitleaks git . --log-opts=HEAD --redact --no-banner --no-color --report-format=json --report-path=/tmp/jg-history.json",
+    "treeMethod": "git archive HEAD extracted to an isolated directory; gitleaks dir scans committed files without local working collections or dependency folders",
+    "historyScope": "All commits reachable from the redesign branch, including outgoing history",
+    "confirmedCredentials": 0,
+    "unresolvedFindings": 0,
+    "falsePositive": {
+      "rule": "generic-api-key",
+      "path": "docs/audit/baseline.json",
+      "line": 25,
+      "explanation": "The value keyed by assets/css/tokens.css is its SHA-256 preservation checksum. Recomputed from the file and confirmed equal; not an API credential. Raw scanner exit status is 1 for this reviewed finding."
+    },
+    "manualReview": [
+      "Tracked and outgoing file inventory, text checks for secret assignments, private network addresses, signed URLs, and private records. No credentials, private records, or sensitive configuration identified.",
+      "Only empty placeholders in .env.example; no real environment files, credential stores, private keys, dependency directories, or build output tracked.",
+      "Existing Nginx routing and certificate file paths are already in main and unchanged; no certificate or key contents included. No deployment workflows added.",
+      "Local filesystem locations retained in provenance records identify the owner and source library; they contain no credentials or access links.",
+      "Six editorial contact sheets visually inspected: illustrations and proposed associations; no private documents or records identified. Original working collections remain outside Git."
+    ],
+    "imageMetadata": {
+      "imagesInspected": 296,
+      "filesWithExifOrXmp": 6,
+      "result": "Five existing icons contain Adobe ImageReady tool metadata and image dimensions/color-space fields; picarty.jpg contains dimensions/color space only. No GPS, owner, or private text found. Other tracked raster images have no EXIF/XMP/IPTC metadata."
+    },
+    "limits": "Pattern scanning and manual review cannot prove the absence of every possible secret; the only scanner finding was independently verified as a file checksum."
+  },
+  "reviewArtifacts": {
+    "landing": [
+      "scripts/build.mjs",
+      "src/components/editorial.mjs",
+      "src/content/home-intro.html"
+    ],
+    "essay": "src/components/essay.mjs",
+    "styles": "src/styles/",
+    "font": "assets/landing-prototype/raleway.woff2",
+    "images": [
+      "assets/landing-prototype/",
+      "assets/field-guide/",
+      "assets/photography/"
+    ],
+    "designSystem": [
+      "design-system.html",
+      "docs/DESIGN-SYSTEM.md"
+    ],
+    "reviewGuide": "docs/review/01B.md",
+    "localInstructions": "README.md"
+  },
+  "releaseBoundary": {
+    "pullRequestBase": "main",
+    "reason": "Redesign starts from main at 142a22f; the GitHub default branch is an older independent app branch.",
+    "mergeAuthorized": false,
+    "productionDeploymentAuthorized": false,
+    "previewOnly": true
+  }
+}

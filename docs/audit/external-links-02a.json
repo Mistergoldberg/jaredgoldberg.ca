@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "method": "HTTP GET of authored citation/project URLs; original hrefs retained",
+  "results": [
+    {
+      "url": "https://the-money-club.org/",
+      "status": 200,
+      "resolvedURL": "https://the-money-club.org/"
+    },
+    {
+      "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+      "status": 406,
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-3-general-principles.html",
+      "status": 200,
+      "resolvedURL": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-3-general-principles.html"
+    },
+    {
+      "url": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "status": 200,
+      "resolvedURL": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program"
+    },
+    {
+      "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-27-work-and-employment.html",
+      "status": 200,
+      "resolvedURL": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-27-work-and-employment.html"
+    }
+  ]
+}

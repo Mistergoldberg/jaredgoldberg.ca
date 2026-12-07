@@ -1,0 +1,26 @@
+[
+  {
+    "step": "activate",
+    "transaction_id": "e181eac1-d458-4a14-b6c4-fd3a5b780ac6",
+    "candidate": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382:6801e6258e170f2060ab5d46dc8df6a169f20b807cf1750a6764daa7650d867f",
+    "previous": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382:62bb830808d541ea41fc50ab5213f23e425ffbaf919d7ef886b2cb9b6cbe5c61",
+    "status": "PASS",
+    "backup_required": false
+  },
+  {
+    "step": "rollback-rehearsal",
+    "transaction_id": "5e63d890-d0e7-4351-a029-4678da02de50",
+    "candidate": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382:62bb830808d541ea41fc50ab5213f23e425ffbaf919d7ef886b2cb9b6cbe5c61",
+    "previous": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382:6801e6258e170f2060ab5d46dc8df6a169f20b807cf1750a6764daa7650d867f",
+    "status": "PASS",
+    "backup_required": false
+  },
+  {
+    "step": "reactivate",
+    "transaction_id": "7a5474c6-a452-4948-9ed7-51101b0e1f65",
+    "candidate": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382:6801e6258e170f2060ab5d46dc8df6a169f20b807cf1750a6764daa7650d867f",
+    "previous": "3ebe4ce7fc08c2e630fd5af1a78a227b0e402382:62bb830808d541ea41fc50ab5213f23e425ffbaf919d7ef886b2cb9b6cbe5c61",
+    "status": "PASS",
+    "backup_required": false
+  }
+]

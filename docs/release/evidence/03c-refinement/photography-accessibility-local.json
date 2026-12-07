@@ -1,0 +1,25 @@
+{
+  "origin": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "width": 390,
+      "menu": "closed",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "menu": "open",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "menu": "closed",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "menu": "open",
+      "violations": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "dns": {
+    "braelyn.ns.cloudflare.com": "qa.jaredgoldberg.ca.\t300\tIN\tA\t5.161.223.134",
+    "peyton.ns.cloudflare.com": "qa.jaredgoldberg.ca.\t300\tIN\tA\t5.161.223.134"
+  },
+  "origin": {
+    "anonymous": {
+      "status": 401,
+      "headers": {
+        "Content-Type": "text/html",
+        "WWW-Authenticate": "Basic realm=\"Jared Goldberg private review\"",
+        "X-Robots-Tag": "noindex, nofollow",
+        "Cache-Control": "private, no-store",
+        "Content-Security-Policy": "connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+      },
+      "bodySha256": "b040e5d5bbdb37957e773627aa09416c9326eea6d0a0f3b5c504b629b1f22a7a"
+    },
+    "incorrect": {
+      "status": 401,
+      "headers": {
+        "Content-Type": "text/html",
+        "WWW-Authenticate": "Basic realm=\"Jared Goldberg private review\"",
+        "X-Robots-Tag": "noindex, nofollow",
+        "Cache-Control": "private, no-store",
+        "Content-Security-Policy": "connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+      },
+      "bodySha256": "b040e5d5bbdb37957e773627aa09416c9326eea6d0a0f3b5c504b629b1f22a7a"
+    },
+    "authenticated": {
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html",
+        "X-Robots-Tag": "noindex, nofollow",
+        "Cache-Control": "private, no-store",
+        "Content-Security-Policy": "connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+      },
+      "bodySha256": "73248b2ee99040183924fd7ffbcf30b430f6455f3da50415c2200db45d6ce1a1"
+    }
+  },
+  "certificate": "notBefore=Dec  7 13:44:51 2026 GMT\nnotAfter=Mar  7 13:44:50 2027 GMT\nsubject=CN = qa.jaredgoldberg.ca\nissuer=C = US, O = Let's Encrypt, CN = YE1\nsha256 Fingerprint=06:31:F0:70:78:48:CE:6B:61:70:AB:1A:67:76:15:E7:9A:FE:D5:32:46:72:CA:B4:9C:08:AB:F5:7A:5A:20:67\nX509v3 Subject Alternative Name: \n    DNS:qa.jaredgoldberg.ca\n",
+  "renewalTimer": "enabled",
+  "qaVhostSha256": "dad5337acb0e6b48ecb8dedcecd52832b6afb4267954dad241e0d8825a7b9762",
+  "tools": {
+    "qa_host.py": "a901b594c8f8d96ee2276bb179fad785d1c7570c12a0b2996ff7a3c2d80e9de8",
+    "release_gate.py": "b0481b2d88e29709be97dcd7a69d5ec52bca43f5a73e01e1de68fc7675036188"
+  }
+}

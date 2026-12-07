@@ -1,0 +1,168 @@
+{
+  "status": "Explicit, evidence-backed editorial connections. Image confirmation is separately governed by image-associations.json. Unassigned essays use general Selected Projects and reading from their original arc.",
+  "essays": {
+    "if-luck-is-structural": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "civic-design-failure",
+        "real-systems-incentives"
+      ],
+      "introduction": "This essay asks how we make systems more legible. The Money Club explores that question through making, selling, and learning how money works.",
+      "evidence": "Essay sections A Different Question and What Literacy Actually Means call for systems and financial literacy. The existing Money Club project introduction describes children making and selling things to understand economics. Related essays belong to the same published Civic Response arc.",
+      "confirmation": "pending"
+    },
+    "medium-is-the-message": {
+      "projects": [
+        "project-picarty"
+      ],
+      "relatedWriting": [
+        "the-misaligned-compass",
+        "real-systems-incentives"
+      ],
+      "evidence": "Source-supported thematic connection: the source examines media participation; the shared Picarty description explicitly turns passive consumers into active participants. No historical collaboration or publication claim.",
+      "confirmation": "pending"
+    },
+    "building-infrastructure": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "if-luck-is-structural",
+        "civic-design-failure"
+      ],
+      "evidence": {
+        "source": "writing/building-infrastructure/index.html",
+        "excerpt": "The Money Club.Org is the first working version of this idea: a Toronto youth program where financial literacy, design thinking, AI, pricing, feedback, and presentation are learned inside one structured loop.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "learning-labs-what-education-becomes-after-ai": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "ai-is-not-about-us",
+        "schools-built-for-a-different-economy"
+      ],
+      "evidence": {
+        "source": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+        "excerpt": "That is the real context behind projects like The Money Club.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "the-money-club-as-a-deployable-education-system": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "from-friction-to-first-test",
+        "shopify-for-youth-programs"
+      ],
+      "evidence": {
+        "source": "writing/the-money-club-as-a-deployable-education-system/index.html",
+        "excerpt": "Several months ago, this series introduced The Money Club as a simple premise: children should not meet money, systems, incentives, and consequence for the first time as adults.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "from-friction-to-first-test": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "the-money-club-as-a-deployable-education-system",
+        "shopify-for-youth-programs"
+      ],
+      "evidence": {
+        "source": "writing/from-friction-to-first-test/index.html",
+        "excerpt": "The Money Club starts earlier.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "shopify-for-youth-programs": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "the-money-club-as-a-deployable-education-system",
+        "from-friction-to-first-test"
+      ],
+      "evidence": {
+        "source": "writing/shopify-for-youth-programs/index.html",
+        "excerpt": "The Money Club does not need identical projects in Toronto, Calgary, Nairobi, and Halifax. It needs students in each place to move through the same disciplined encounter with reality: find friction, examine behaviour, follow demand, understand costs, shape an offer, test it, read the response, and adjust.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "closed-loops-why-communities-leak-value": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "the-money-club-as-a-deployable-education-system",
+        "from-friction-to-first-test"
+      ],
+      "evidence": {
+        "source": "writing/closed-loops-why-communities-leak-value/index.html",
+        "excerpt": "This is where The Money Club fits.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "the-future-of-work-is-a-design-problem": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "the-money-club-as-a-deployable-education-system",
+        "from-friction-to-first-test"
+      ],
+      "evidence": {
+        "source": "writing/the-future-of-work-is-a-design-problem/index.html",
+        "excerpt": "The Money Club teaches young people to find friction, follow the money, test demand, and build a response.",
+        "relationship": "The essay explicitly discusses The Money Club; project description is supplied solely by projects.json."
+      },
+      "confirmation": "source-supported; introduced in 02A"
+    },
+    "maiden-voyage": {
+      "projects": [
+        "project-money-club"
+      ],
+      "relatedWriting": [
+        "the-maker-market-is-not-a-presentation",
+        "the-money-club-as-a-deployable-education-system"
+      ],
+      "confirmation": "proposed",
+      "evidence": {
+        "source": "projects/the-money-club/maiden-voyage/index.html",
+        "excerpt": "The Money Club is a nonprofit program that teaches financial literacy, design thinking, AI and public speaking through one simple method:",
+        "rationale": "Original source identifies The Money Club and describes its Maker Market and learning cycle. Proposed contextual project and related reading; no invented chapter relationships."
+      }
+    }
+  },
+  "investigations": {
+    "arc-4": {
+      "projects": [
+        "project-money-club"
+      ],
+      "evidence": "The published arc explores systems literacy, financial education and maker markets, all present in the existing Money Club project description.",
+      "confirmation": "pending"
+    },
+    "arc-5": {
+      "projects": [
+        "project-money-club"
+      ],
+      "evidence": "Several existing essay titles explicitly name The Money Club and examine its platform/civic infrastructure role.",
+      "confirmation": "pending"
+    }
+  },
+  "unassignedProjects": {
+    "project-duchamped": "No art/value essay was identified in this 26-essay collection that justifies a confirmed specific relationship. Revisit with source material.",
+    "project-photography": "China/consumer-culture professional essays exist under work/, outside this essay inventory. Evaluate those sources in their portfolio increment; do not fabricate a writing relationship."
+  }
+}

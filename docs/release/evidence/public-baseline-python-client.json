@@ -1,0 +1,174 @@
+[
+  {
+    "path": "about/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "contact/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "projects/capital-works/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "projects/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "projects/the-money-club/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "projects/the-money-club/maiden-voyage/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "work/canadian-tire.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "work/china.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "work/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "work/loblaw.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "work/walmart.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/ai-is-not-about-us/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/baseball-bats/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/building-infrastructure/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/civic-design-failure/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/closed-loops-why-communities-leak-value/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/compounding-bad-luck/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/debt-slavery-treasury/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/dignity-is-a-systems-output/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/from-friction-to-first-test/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/if-luck-is-structural/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/medium-is-the-message/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/real-systems-incentives/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/run-the-loop-early/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/schools-built-for-a-different-economy/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/shopify-for-youth-programs/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/the-future-of-work-is-a-design-problem/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/the-maker-market-is-not-a-presentation/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/the-misaligned-compass/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/the-money-club-as-a-deployable-education-system/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/we-behave-like-ants/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/what-do-the-wealthy/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/what-does-it-all-mean/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/what-systems-literacy-looks-like-at-10/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "writing/why-roman-law-still-runs-the-world/index.html",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "robots.txt",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "sitemap.xml",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "assets/js/wiki.js",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "assets/js/analytics-placeholders.js",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

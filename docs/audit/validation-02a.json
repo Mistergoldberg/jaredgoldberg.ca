@@ -1,0 +1,15 @@
+{
+  "project": "JG-REDESIGN-02A",
+  "date": "2026-12-06",
+  "commit": "cfffacb27997294369cd5bd184a833b0c2739035",
+  "cleanFullHistoryCheckout": true,
+  "nodeModulesPresent": false,
+  "externalCollectionRequired": false,
+  "build": "passed",
+  "preservationTests": 19,
+  "allEssays": 26,
+  "batchCommits": 5,
+  "browserReceipt": "browser-results-02a.json",
+  "essayBrowserReceipt": "essay-batch-all-02a.json",
+  "frozenAndPublishedSources": "unchanged"
+}

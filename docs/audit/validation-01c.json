@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-05",
+  "implementationCommit": "21f6cbcbb8f370765112aedf6a2898d07e8f952b",
+  "method": "Clean full-history local Git clone; no node_modules, external photography or money working folders, npm install or sibling repository needed for build and preservation tests.",
+  "commands": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "output": "\n> build\n> node scripts/build.mjs\n\nBuilt JG-REDESIGN-01 preview in dist/ (production sources unchanged).\n"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "output": "\n> test\n> node --test tests/preservation.test.mjs\n\n\u2714 frozen landing and all original published sources remain byte-identical (10.360666ms)\n\u2714 essay preserves exact body markup, metadata, IDs and continuation (2.327459ms)\n\u2714 project selection shares data and can render a curated subset (0.366417ms)\n\u2714 preview has indexing barriers and refuses a production build (32.282583ms)\n\u2714 gallery data/markup stays intact and recovered behavior matches original Git object (7.701ms)\n\u2714 editorial inventory retains all 26 source titles, dates, URLs and published arc order (5.708917ms)\n\u2714 curated photography bundle is complete without the original working directory (26.356917ms)\n\u2714 image uncertainty and selected-project relationships remain explicit (1.162875ms)\n\u2714 figure component supports intrinsic dimensions and escaped captions/credits (0.157625ms)\n\u2714 quiet essay headings preserve every source byte beneath presentation wrappers (0.636791ms)\n\u2714 professional case retains all source sections, prose and metadata; index excerpts come from sources (2.800458ms)\n\u2714 resolved prototype provenance matches the independently supplied Git blob hash (5.425583ms)\n\u2139 tests 12\n\u2139 suites 0\n\u2139 pass 12\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 138.210542\n"
+    }
+  ],
+  "browser": {
+    "command": "npm run test:browser",
+    "exitCode": 0,
+    "engine": "Installed Google Chrome via pinned Playwright 1.63.0",
+    "results": "docs/audit/browser-results-01c.json",
+    "pageViewportChecks": 42,
+    "viewports": [
+      320,
+      390,
+      768,
+      834,
+      1024,
+      1440,
+      1920
+    ],
+    "viewportMobileScreenshots": {
+      "width": 390,
+      "height": 844,
+      "folder": "docs/screenshots/phase-1c/"
+    },
+    "checks": [
+      "no horizontal overflow",
+      "images and local Raleway loaded",
+      "one h1 and unique IDs",
+      "local links and fragments",
+      "aligned landing, essay and case prose edges",
+      "200% text including expanded professional introduction",
+      "keyboard skip links and case section links",
+      "shared navigation on redesigned, legacy and gallery pages",
+      "five professional experiences and eight source case sections",
+      "quiet essay headings and contents",
+      "theme filtering and original arc disclosures",
+      "no-JavaScript archive",
+      "photography menu and slide advance",
+      "no browser errors"
+    ]
+  },
+  "provenance": {
+    "attachmentEvidence": "Independent ChatGPT attachment comparison reported by Jared in the 01C brief",
+    "localVerification": "git hash-object landing-prototype.html",
+    "gitBlob": "59a3e89ac97885928a8ee17554ba1e4241503d35",
+    "matches": true,
+    "referenceModified": false
+  },
+  "preserved": [
+    "frozen reference and assets",
+    "all production HTML, metadata and deployment configuration",
+    "26 essay sources and five original arcs",
+    "four existing Field Guide image associations",
+    "independent gallery runtime and assets",
+    "original Work index prose and all eight China case prose sections"
+  ],
+  "limits": [
+    "Final creative acceptance remains with Jared.",
+    "The professional hero association and related writing remain proposed; its client is unspecified.",
+    "Source qualitative outcomes are retained, not independently verified or expanded into new metrics.",
+    "Physical-device, cross-browser and production release verification remain future work."
+  ]
+}

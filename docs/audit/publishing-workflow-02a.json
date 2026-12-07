@@ -1,0 +1,22 @@
+{
+  "project": "JG-REDESIGN-02A",
+  "date": "2026-12-06",
+  "cleanCheckout": {
+    "fullHistory": true,
+    "externalOriginalsRequiredForBuild": false,
+    "nodeModulesRequiredForBuildOrTests": false,
+    "build": "passed",
+    "preservationTests": 19
+  },
+  "publishingFixture": {
+    "isolated": true,
+    "sourceRegistration": "passed",
+    "titleMatchedImageImport": "passed",
+    "sourceAudit": "passed",
+    "inventory": "passed",
+    "sharedTemplateRender": "passed",
+    "preservationTests": 19,
+    "productionSourcesModified": false,
+    "fixtureCommitted": false
+  }
+}

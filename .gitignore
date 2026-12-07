@@ -36,3 +36,17 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+
+# Local build coordination
+.build.lock
+
+# External working collections; curated runtime assets are tracked separately
+/money/
+/photography/
+
+# Recovery material belongs outside the checkout; these are additional safeguards.
+*.age
+*.agekey
+__pycache__/
+/backup-private/
+/recovery-private/

@@ -1,0 +1,154 @@
+{
+  "project": "JG-REDESIGN-02C",
+  "date": "2026-12-06",
+  "commit": "fec6a5a235792dc5f29dabda99ed2e1098ae7c12",
+  "baseline": "536ebdb",
+  "cleanFullHistoryCheckout": true,
+  "nodeModulesPresent": false,
+  "externalImageLibraryRequired": false,
+  "build": "passed",
+  "preservationTests": 23,
+  "layoutChecks": 70,
+  "professionalViewportChecks": 12,
+  "illustratedCardPlacements": 40,
+  "heroViewportChecks": 54,
+  "essayBrowserChecks": 27,
+  "aboutFocusedChecks": "passed",
+  "unchangedGeneratedPages": [
+    {
+      "path": "index.html",
+      "identical": true
+    },
+    {
+      "path": "about/index.html",
+      "identical": true
+    },
+    {
+      "path": "work/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/foreword/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/what-do-the-wealthy/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/baseball-bats/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/medium-is-the-message/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/we-behave-like-ants/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/what-does-it-all-mean/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/if-luck-is-structural/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/civic-design-failure/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/compounding-bad-luck/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/real-systems-incentives/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/building-infrastructure/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/the-misaligned-compass/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/debt-slavery-treasury/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/why-roman-law-still-runs-the-world/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/ai-is-not-about-us/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/schools-built-for-a-different-economy/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/learning-labs-what-education-becomes-after-ai/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/what-systems-literacy-looks-like-at-10/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/why-ai-belongs-inside-financial-literacy/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/run-the-loop-early/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/the-maker-market-is-not-a-presentation/index.html",
+      "identical": true
+    },
+    {
+      "path": "projects/the-money-club/maiden-voyage/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/the-money-club-as-a-deployable-education-system/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/from-friction-to-first-test/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/shopify-for-youth-programs/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/closed-loops-why-communities-leak-value/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/the-future-of-work-is-a-design-problem/index.html",
+      "identical": true
+    },
+    {
+      "path": "writing/dignity-is-a-systems-output/index.html",
+      "identical": true
+    }
+  ],
+  "intentionalPageChanges": [
+    "work/china.html: shared professional navigation and restored adventure fragment only",
+    "work/loblaw.html: source-preserving shared template",
+    "work/walmart.html: source-preserving shared template",
+    "work/canadian-tire.html: source-preserving shared template"
+  ],
+  "frozenAndPublishedSources": "unchanged"
+}

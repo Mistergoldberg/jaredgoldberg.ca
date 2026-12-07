@@ -1,0 +1,77 @@
+{
+  "batch": "04-learning",
+  "results": [
+    {
+      "slug": "ai-is-not-about-us",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 4,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "learning-labs-what-education-becomes-after-ai",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 7,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "why-ai-belongs-inside-financial-literacy",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 10,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "run-the-loop-early",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 10,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    },
+    {
+      "slug": "the-maker-market-is-not-a-presentation",
+      "passed": true,
+      "widths": [
+        390,
+        1440
+      ],
+      "textEnlargement": "200%",
+      "headings": 6,
+      "sourceMetadataAndContinuation": true,
+      "localLinks": true,
+      "keyboard": true,
+      "authoritativeHero": true
+    }
+  ],
+  "browserErrors": [],
+  "externalLinks": []
+}

@@ -1,0 +1,30 @@
+{
+  "project": "JG-REDESIGN-01D",
+  "date": "2026-12-06",
+  "implementationCommit": "7c54db1feb464a8e485e164143a5f08ba2713570",
+  "cleanCheckout": {
+    "fullHistory": true,
+    "nodeModulesPresent": false,
+    "externalImageLibraryRequired": false,
+    "build": "passed",
+    "preservationTests": 16,
+    "failures": 0
+  },
+  "authoritativeCollection": {
+    "verifiedSourceHashes": 26,
+    "missing": 0,
+    "duplicates": 0,
+    "unmatched": [
+      "Maiden Voyage, The-Money-Club.Org.png"
+    ]
+  },
+  "imageDerivatives": {
+    "count": 102,
+    "bytes": 10686838,
+    "cropped": false,
+    "upscaled": false
+  },
+  "browserResults": "browser-results-01d.json",
+  "screenshots": "../screenshots/phase-1d",
+  "publication": "preview only; no merge or deployment"
+}

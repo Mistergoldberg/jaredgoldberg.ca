@@ -1,0 +1,20 @@
+176ba05a105b75aeadaa82011c982b7e0d43d946bf08ab1ea62dc6166cdad65b  /etc/nginx/sites-available/jaredgoldberg.ca
+ls: cannot access '/var/backups/jaredgoldberg.ca': No such file or directory
+ls: cannot access '/var/backups/jaredgoldberg.ca/*': No such file or directory
+notBefore=Oct 24 12:05:57 2026 GMT
+notAfter=Jan 22 12:05:56 2027 GMT
+issuer=C = US, O = Let's Encrypt, CN = YE1
+X509v3 Subject Alternative Name: 
+    DNS:jaredgoldberg.ca, DNS:www.jaredgoldberg.ca
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for 0.0.0.0:443 in /etc/nginx/sites-enabled/duchamped.com:22
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/insertcatchytitlehere.com:10
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for 0.0.0.0:443 in /etc/nginx/sites-enabled/jaredgoldberg.org:10
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/jaredgoldberg.org:11
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for 0.0.0.0:443 in /etc/nginx/sites-enabled/jaredthejew.com:9
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/jaredthejew.com:10
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for 0.0.0.0:443 in /etc/nginx/sites-enabled/qa.jaredgoldberg.org:17
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/qa.jaredgoldberg.org:18
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for 0.0.0.0:443 in /etc/nginx/sites-enabled/qa.picarty.com:11
+2026/12/06 17:30:09 [warn] 513520#513520: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/qa.picarty.com:12
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
