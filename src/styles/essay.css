@@ -12,7 +12,8 @@
   .editorial .essay-aside a { display:block; padding-block:var(--jg-space-2); font-size:var(--jg-type-label); text-decoration:none; }
   .editorial .essay-aside a:hover { text-decoration:underline; }
   .editorial .essay-series { font-size:var(--jg-type-label); color:var(--jg-muted); }
-  .editorial .essay-reading { grid-column:5 / span 7; min-inline-size:0; }
+  /* Share the hero media's outer edge at every desktop width. */
+  .editorial .essay-reading { grid-column:5 / -1; min-inline-size:0; }
   .editorial .essay-body { font-size:1.25rem; line-height:1.75; }
   .editorial .essay-body section + section { margin-block-start:var(--jg-space-12); }
   .editorial .essay-body h2 { font-size:clamp(1.75rem,3vw,2.125rem); margin-block-end:var(--jg-space-6); }
@@ -36,7 +37,6 @@
   .editorial .projects--compact .eyebrow { font-size:.875rem; }
 }
 @layer jg-responsive {
-  @media (min-width:100rem) { .editorial .essay-reading { grid-column:5 / span 6; } }
   @media (max-width:64rem) { .editorial .projects--compact .project { grid-column:span 6; } }
   @media (max-width:48rem) {
     .editorial .essay-hero,.editorial .essay-layout { grid-template-columns:minmax(0,1fr); padding-block:var(--jg-space-8); }

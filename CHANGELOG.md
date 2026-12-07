@@ -1,5 +1,10 @@
 # Changelog
 
+## JGCA-04 — Essay alignment · December 7, 2026
+
+- Extended the shared essay reading column to the hero media's outer right edge at every desktop width, removing the narrower wide-screen override. Mobile stacking and source text are unchanged.
+- Updated the design-system rule; QA skipped at the owner's request. Git update only; production remains v1.0.3.
+
 ## JGCA-03 — December 7, 2026 · v1.0.3
 
 - Changed shared site and photography accent colours to `#ff0033`.

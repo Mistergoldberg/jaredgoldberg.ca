@@ -12,6 +12,8 @@ Status: **CLOSED — ordinary website maintenance**, JG-CLOSEOUT-01, 2026-12-07.
 
 ## Current maintenance scope
 
+JGCA-04 — shared essay alignment: extend every `.essay-reading` column to the same outer right edge as the hero media, including wide viewports; retain the contents column, mobile stacking and original text. Inherits `/Volumes/Development-QA/DEVELOPMENT-OPERATING-FRAMEWORK.md` (read from the canonical share). Scope is shared CSS and design documentation; owner authorized the update and Git push on `redesign/JG-REDESIGN-01`, with QA skipped. This increment does not deploy production or alter infrastructure.
+
 1. **Complete:** Jared disabled Cloudflare-injected analytics through his authenticated dashboard.
 2. **Complete:** Jared confirmed purging only `https://jaredgoldberg.ca/assets/js/wiki.js?v=20260707-menu-compass`. Fresh checks of all 41 sitemap pages plus /money/ show zero analytics attempts; the script hash is correct and CSP is unchanged.
 3. Review the verified .ca Google Search Console property for indexing, sitemap status and unexpected URL errors; distinguish Google's reports from public HTTP/sitemap checks.
