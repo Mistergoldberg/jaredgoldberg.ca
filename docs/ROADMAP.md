@@ -1,10 +1,10 @@
 # JG-REDESIGN-01 roadmap
 
-Status: **CLOSED — ordinary website maintenance**, JG-CLOSEOUT-01, 2026-12-07. Jared accepted the redesign and production launch as complete. Production v1.0.0 and protected QA remain in place. See [closeout record](JG-CLOSEOUT-01.md) for the narrow remaining account-dependent cleanup.
+Status: **CLOSED — ordinary website maintenance**, JG-CLOSEOUT-01, 2026-12-07. Jared accepted the redesign and production launch as complete. The accepted redesign remains closed; production is now v1.0.1 following the scoped JGCA-01 update, and protected QA remains in place. See [closeout record](JG-CLOSEOUT-01.md) for the narrow remaining account-dependent cleanup.
 
 ## JGCA — current development cycle
 
-JGCA-01 (2026-12-07): owner-requested homepage portrait replacement with `Jared-Profile-4-3.jpg` and site-wide accent `#871721`. Direct production rollout is authorized; browser QA and test suites are waived for this increment. Retain the established build/package and deployment integrity checks. See [JGCA-01 release record](JGCA-01.md).
+**Deployed: v1.0.1**, JGCA-01 (2026-12-07): owner-requested homepage portrait replacement with `Jared-Profile-4-3.jpg` and site-wide accent `#871721`. Direct production rollout is authorized; browser QA and test suites are waived for this increment. Retain the established build/package and deployment integrity checks. See [JGCA-01 release record](JGCA-01.md).
 
 ## Current maintenance scope
 

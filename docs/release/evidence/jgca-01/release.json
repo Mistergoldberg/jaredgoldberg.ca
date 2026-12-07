@@ -1,0 +1,27 @@
+{
+  "sourceCommit": "205abec42f0865e3fd6b7d0534d3fd6ad43152cb",
+  "packageSHA256": "b3eae292d079a6e700de7d6092a2d96c3af9c3b94ce7d41c2b9b0777eb653da0",
+  "manifestSHA256": "03686f8ad80fb6a76ee1d5169521c947c95b6f3733efc27a7dd0b676e79f2de7",
+  "files": 496,
+  "reproducible": true,
+  "cycle": "JGCA-01",
+  "tag": "v1.0.1",
+  "activation": {
+    "transaction_id": "aa84682c-492c-4b66-8b9b-6a9f975faacf",
+    "candidate": "205abec42f0865e3fd6b7d0534d3fd6ad43152cb:03686f8ad80fb6a76ee1d5169521c947c95b6f3733efc27a7dd0b676e79f2de7",
+    "previous": "14b44d16969484cf803a1b9377b638d6f2bba326:3caa1d5880d4746986eee8dc766f5ebb9feec0f5709a82dfa58073d5e3748f49",
+    "status": "PASS",
+    "backup_required": false,
+    "deployedAt": "2026-12-07T19:57:17.033793+00:00"
+  },
+  "verification": {
+    "originAndPublicFileChecks": "PASS (496 files, existing deployment gate)",
+    "publicHomepageMatchesArtifact": true,
+    "homepageCSPUnchanged": true,
+    "homepageInjectedAnalyticsBeacon": false,
+    "qaAnonymousStatus": 401,
+    "qaReleaseUnchanged": "4a441e32afff-89fcde901e6d",
+    "browserQA": "Skipped at owner request",
+    "testSuites": "Skipped at owner request"
+  }
+}

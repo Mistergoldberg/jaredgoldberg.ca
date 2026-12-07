@@ -8,4 +8,11 @@
 - Work branch: `JGCA/01-portrait-accent`, based on main and incorporating the existing closeout documentation commits.
 - Owner requested rollout without QA testing. No browser QA, test suites or staging deployment are run for this increment. Existing build baseline guards, deterministic packaging and production activation checks remain in use.
 
-Deployment status: prepared; exact source and activation receipt will be recorded after rollout.
+Deployment status: **LIVE**, v1.0.1, 2026-12-07 at 14:57 EST.
+
+- Deployed source: `205abec42f0865e3fd6b7d0534d3fd6ad43152cb` (main merge).
+- Immutable release: `205abec42f08-b3eae292d079`.
+- Two clean builds/packages produced the same checksum. Existing activation checks passed for all 496 artifact files at origin and public edge.
+- Public homepage matches the release bytes, references the supplied portrait and retains the existing CSP without a Cloudflare analytics beacon.
+- Protected QA remains on `4a441e32afff-89fcde901e6d`, with anonymous access returning 401. No staging rollout or browser/test-suite QA was performed.
+- [Machine-readable release receipt](release/evidence/jgca-01/release.json). The subsequent documentation commit records deployment evidence; the release tag identifies the deployed source above.

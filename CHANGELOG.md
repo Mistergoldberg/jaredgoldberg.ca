@@ -1,5 +1,12 @@
 # Changelog
 
+## JGCA-01 — December 7, 2026 · v1.0.1
+
+- Replaced the homepage hero with the supplied `Jared-Profile-4-3.jpg`.
+- Updated shared site accents and photography branding to `#871721`; used a white photography wordmark background for legibility.
+- Deployed source `205abec` through the existing production release process. Both builds produced the same package and origin/public integrity checks passed.
+- Skipped QA testing at the owner's request. Protected QA, CSP, analytics suppression and frozen references remain unchanged.
+
 ## JG-CLOSEOUT-01 — December 7, 2026
 
 - Recorded acceptance of the completed redesign/production launch and transition to ordinary maintenance.
