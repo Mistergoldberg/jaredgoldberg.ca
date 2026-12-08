@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "e76ae59e601cd093c951f38de34f1c0e7f4fa0e8",
+  "packageSHA256": "69e10383b264b0a4e289b6aefca113f1d3c6d67bbb17db1c983858eb18d7a289",
+  "manifestSHA256": "4ea0a0752cdf896dbf0db2810ba24f3ada36f91a8870168bdb866b803823e739",
+  "files": 502,
+  "reproducible": true,
+  "tag": "v1.0.5",
+  "scope": "Mobile About: portrait above identity label; label uses existing About Jared typography; duplicate mobile caption hidden. Desktop unchanged.",
+  "activation": {
+    "transaction_id": "1f6a5780-10e5-4ad1-80b8-7ef5308ac9e2",
+    "candidate": "e76ae59e601cd093c951f38de34f1c0e7f4fa0e8:4ea0a0752cdf896dbf0db2810ba24f3ada36f91a8870168bdb866b803823e739",
+    "previous": "72006873ab2a8eb8087d70950f5b10f0aa2a8fc1:5ff88f3870242a9d99d76216181a048fa61fa0c5e816af96bf2da3136d299aa2",
+    "status": "PASS",
+    "backup_required": false,
+    "deployedAt": "2026-12-08T04:05:22.579619+00:00"
+  },
+  "verification": {
+    "originAndPublicFileChecks": "PASS (502 files, existing deployment gate)",
+    "browserQAAndTestSuites": "Skipped at owner request"
+  }
+}
