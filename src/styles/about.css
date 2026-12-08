@@ -2,6 +2,7 @@
  .editorial .about-hero {display:grid;grid-template-columns:7fr 5fr;gap:var(--jg-grid-gap);align-items:center;padding-block:var(--jg-space-16) var(--jg-section-space);}
  .editorial .about-hero h1 {font-size:clamp(2.375rem,4.1vw,3.75rem);line-height:1.12;margin-block:var(--jg-space-6);}
  .editorial .about-hero .eyebrow,.editorial .about-question>.eyebrow {color:var(--jg-accent);}
+ .editorial .about-label-mobile {display:none;}
  .editorial .about-subhead {font-size:var(--jg-type-lead);color:var(--jg-muted);}
  .editorial .about-portrait {margin:0;padding-inline:var(--jg-space-4);}
  .editorial .about-portrait img {width:100%;height:auto;}
@@ -40,7 +41,9 @@
  @media(max-width:48rem){
   .editorial :where(.about-hero,.about-question,.about-section-label,.about-story,.about-china,.about-inquiry-grid,.about-education,.about-method,.about-index){grid-template-columns:minmax(0,1fr);gap:var(--jg-space-6);}
   .editorial .about-hero {padding-block-start:var(--jg-space-8);}
-  .editorial .about-portrait {padding:var(--jg-space-4) 0 0;max-width:28rem;justify-self:center;}
+  .editorial .about-portrait {grid-row:1;padding:var(--jg-space-4) 0 0;max-width:28rem;justify-self:center;}
+  .editorial .about-label-desktop,.editorial .about-portrait figcaption {display:none;}
+  .editorial .about-label-mobile {display:inline;}
   .editorial .about-china .about-prose {grid-row:1;}
   .editorial .about-method li {gap:var(--jg-space-3);}
  }
