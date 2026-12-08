@@ -2,7 +2,8 @@
 @font-face{font-family:"JG Raleway";src:url("../landing-prototype/raleway.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
 .page-photography{font-family:"JG Raleway",sans-serif;touch-action:pan-x pan-y pinch-zoom}
 .page-photography .portfolio-menu-trigger{pointer-events:auto;text-transform:none;display:inline-flex;align-items:center;min-height:44px;margin-inline-end:auto;padding:8px 12px;border:0;border-radius:0;background:#fff;color:#191919;font:750 22px/1.25 "JG Raleway",sans-serif;letter-spacing:-.045em;cursor:pointer}
-.portfolio-menu-trigger span{color:#ff0033}
+.portfolio-menu-wordmark span{color:#ff0033}
+.portfolio-menu-icon{display:none;color:#ff0033}
 .page-photography .menu-panel,.page-photography .menu-panel__sheet,.page-photography .menu-panel__nav,.page-photography .menu-panel__nav *{touch-action:pan-y pinch-zoom}
 .page-photography .menu-panel__link,.page-photography .menu-panel__close{font-family:"JG Raleway",sans-serif}
 .page-photography .menu-panel__link{text-transform:none;font-size:clamp(24px,3vw,38px);font-weight:600;letter-spacing:-.035em;line-height:1.3}
@@ -10,7 +11,11 @@
 .page-photography :is(button,a):focus-visible{outline:3px solid #fff;outline-offset:4px}
 .page-photography .menu-panel :is(button,a):focus-visible{outline:3px solid #ff0033;outline-offset:4px}
 .page-photography .project-stage__preview picture{display:block;width:100%;height:100%}
-@media(max-width:767px){.page-photography .portfolio-menu-trigger{pointer-events:auto;text-transform:none;font-size:20px}}
+@media(max-width:1024px){
+ .page-photography .portfolio-menu-trigger{min-width:44px;justify-content:center;padding:10px}
+ .portfolio-menu-wordmark{display:none}
+ .portfolio-menu-icon{display:block}
+}
 @media(prefers-reduced-motion:reduce){.page-photography *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 .page-photography .menu-panel__sheet{left:0;right:auto;border-left:0;border-right:var(--stroke-1) solid rgba(248,247,243,.14);transform:translateX(-104%)}

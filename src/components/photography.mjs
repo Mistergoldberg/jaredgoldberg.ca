@@ -3,7 +3,7 @@ export function photographyPage(source,assets,additions){
  let html=source;
  for(const [original,derivative]of Object.entries(assets.fallbacks))html=html.replaceAll(original,derivative);
  html=html.replace(/<nav class="menu-panel__nav"[\s\S]*?<\/nav>/,`<nav class="menu-panel__nav" aria-label="Primary"><ul class="menu-panel__links">${[{label:'Home',href:'/'},...navigation].map(n=>`<li><a class="menu-panel__link" href="${n.href}"><span class="menu-panel__text">${n.label}</span></a></li>`).join('')}</ul></nav>`);
- html=html.replace(/<button\s+class="menu-trigger type-nav"[\s\S]*?<\/button>/,'<button class="portfolio-menu-trigger" type="button" data-menu-toggle aria-label="Jared Goldberg, open navigation" aria-controls="site-menu-panel" aria-expanded="false">jaredgoldberg<span>.ca</span></button>');
+ html=html.replace(/<button\s+class="menu-trigger type-nav"[\s\S]*?<\/button>/,'<button class="portfolio-menu-trigger" type="button" data-menu-toggle aria-label="Jared Goldberg, open navigation" aria-controls="site-menu-panel" aria-expanded="false"><span class="portfolio-menu-wordmark">jaredgoldberg<span>.ca</span></span><svg class="portfolio-menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>');
  html=html.replace(', maximum-scale=1, user-scalable=no','').replace(' data-zoom-lock="true"','');
  html=html.replace(/(<main[^>]*>)/,'$1<h1 class="u-sr-only">Behind the Camera</h1>');
  html=html.replace('data-stage-progress aria-live="polite"','data-stage-progress aria-live="off"');
