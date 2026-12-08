@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "9fa299e37ea5560682e0ac157b2d808566db4a0f",
+  "packageSHA256": "9252a83bf2145bac386ef294e6f65909e10913ccbd83f9b9f7559c82330be241",
+  "manifestSHA256": "b9a600f5a32936773605c80fdfd067803f749eb3c7610612bcbbfb6997e4befd",
+  "files": 502,
+  "reproducible": true,
+  "tag": "v1.0.7",
+  "scope": "Photography mobile/tablet menu: transparent button background and three white lines with a subtle drop shadow; desktop wordmark and menu behavior preserved.",
+  "activation": {
+    "transaction_id": "f81d627b-cbb2-4e2b-856b-095196597a0f",
+    "candidate": "9fa299e37ea5560682e0ac157b2d808566db4a0f:b9a600f5a32936773605c80fdfd067803f749eb3c7610612bcbbfb6997e4befd",
+    "previous": "671572f0f532a830a83caff0098ed4b105f26d97:030a66410eb71a549b73764e37213bdaa868c63654c2e11259228c561256d897",
+    "status": "PASS",
+    "backup_required": false,
+    "deployedAt": "2026-12-08T04:38:12.650034+00:00"
+  },
+  "verification": {
+    "originAndPublicFileChecks": "PASS (502 files, existing deployment gate)",
+    "browserQAAndTestSuites": "Skipped at owner request"
+  }
+}
