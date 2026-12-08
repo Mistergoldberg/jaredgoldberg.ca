@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "671572f0f532a830a83caff0098ed4b105f26d97",
+  "packageSHA256": "ab649df76eac919cd1cec81fcbd3d5005eebff607b9fee947312b5374bc8fd61",
+  "manifestSHA256": "030a66410eb71a549b73764e37213bdaa868c63654c2e11259228c561256d897",
+  "files": 502,
+  "reproducible": true,
+  "tag": "v1.0.6",
+  "scope": "Photography navigation: three-line accent-red menu icon replaces wordmark at viewport widths up to 1024px; desktop wordmark and menu behavior preserved.",
+  "activation": {
+    "transaction_id": "7217dce5-e379-4442-b579-0d8be0886b17",
+    "candidate": "671572f0f532a830a83caff0098ed4b105f26d97:030a66410eb71a549b73764e37213bdaa868c63654c2e11259228c561256d897",
+    "previous": "e76ae59e601cd093c951f38de34f1c0e7f4fa0e8:4ea0a0752cdf896dbf0db2810ba24f3ada36f91a8870168bdb866b803823e739",
+    "status": "PASS",
+    "backup_required": false,
+    "deployedAt": "2026-12-08T04:12:24.483892+00:00"
+  },
+  "verification": {
+    "originAndPublicFileChecks": "PASS (502 files, existing deployment gate)",
+    "browserQAAndTestSuites": "Skipped at owner request"
+  }
+}
